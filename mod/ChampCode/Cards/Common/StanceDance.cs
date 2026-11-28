@@ -12,6 +12,7 @@ public class StanceDance : ChampCardModel
 {
     public StanceDance() : base(0, CardType.Skill, CardRarity.Common, TargetType.Self)
     {
+        WithKeyword(CardKeyword.Exhaust);
         WithTip(ChampKeyword.TriggerSkillBonus);
         // WithTip(ChampTip.Stance);
     }
