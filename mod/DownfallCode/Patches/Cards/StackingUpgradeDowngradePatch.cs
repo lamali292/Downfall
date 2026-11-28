@@ -1,3 +1,4 @@
+﻿using Downfall.DownfallCode.Compatibility;
 using Downfall.DownfallCode.Interfaces;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Models;
@@ -22,10 +23,13 @@ public static class StackingUpgradeDowngradePatch
     public static void Postfix(CardModel __instance, int __state)
     {
         if (__instance is not IStackingUpgradeCard) return;
-        for (var i = 0; i < __state - 1; i++)
-        {
-            __instance.UpgradeInternal();
-            __instance.FinalizeUpgradeInternal();
-        }
+        // Newer game builds already remove only one level themselves (DowngradeInternal(int amount = 1)
+        // replays the rest), older ones reset to +0. Only top up what is still missing so neither
+        // version ends up with levels replayed twice.
+        var target = __state - 1;
+        if (__instance.CurrentUpgradeLevel >= target) return;
+        while (__instance.CurrentUpgradeLevel < target)
+            __instance.UpgradeInternalCompat();
+        __instance.FinalizeUpgradeInternal();
     }
 }
