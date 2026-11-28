@@ -173,7 +173,7 @@ public abstract class DownfallCardModel
     {
         return WithCardTip<T>((hoverCard, card) =>
         {
-            hoverCard.UpgradeInternal();
+            hoverCard.UpgradeInternalCompat();
             modifyTipCard?.Invoke(hoverCard, card);
         });
     }

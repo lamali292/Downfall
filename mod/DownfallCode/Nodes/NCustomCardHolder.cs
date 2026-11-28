@@ -1,3 +1,4 @@
+using Downfall.DownfallCode.Compatibility;
 using System.Data;
 using Godot;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -88,7 +89,7 @@ public partial class NCustomCardHolder : NCardHolder, IPoolable
         _baseCard = model;
         if (model is not { IsUpgradable: true }) return;
         _upgradedCard = (CardModel)model.MutableClone();
-        _upgradedCard.UpgradeInternal();
+        _upgradedCard.UpgradeInternalCompat();
         if (!IsNodeReady()) return;
         var previewingUpgrade = _isPreviewingUpgrade;
         _isPreviewingUpgrade = false;

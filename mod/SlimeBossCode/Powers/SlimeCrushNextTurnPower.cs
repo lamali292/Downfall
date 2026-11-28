@@ -1,3 +1,4 @@
+using Downfall.DownfallCode.Compatibility;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -19,7 +20,7 @@ public class SlimeCrushNextTurnPower() : SlimeBossPowerModel(PowerType.Buff, Pow
     {
         if (player.Creature != Owner) return;
         var card = combatState.CreateCard<SlimeCrush>(player);
-        if (CreateUpgraded) card.UpgradeInternal();
+        if (CreateUpgraded) card.UpgradeInternalCompat();
         await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, player);
         await PowerCmd.Remove(this);
     }

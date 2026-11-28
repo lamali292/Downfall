@@ -1,4 +1,5 @@
-﻿using Automaton.AutomatonCode.Cards.Token;
+﻿using Downfall.DownfallCode.Compatibility;
+using Automaton.AutomatonCode.Cards.Token;
 using Automaton.AutomatonCode.Core;
 using Automaton.AutomatonCode.CustomEnums;
 using BaseLib.Utils;
@@ -55,7 +56,7 @@ public class Branch : AutomatonCardModel
     private void Action(CardModel card)
     {
         if (IsUpgraded)
-            card.UpgradeInternal();
+            card.UpgradeInternalCompat();
         var a = (EnchantmentModel?)Enchantment?.MutableClone();
         if (a == null) return;
         if (a.CanEnchant(card)) 

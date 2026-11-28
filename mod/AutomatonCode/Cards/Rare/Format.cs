@@ -1,4 +1,5 @@
-﻿using Automaton.AutomatonCode.Cards.Common;
+﻿using Downfall.DownfallCode.Compatibility;
+using Automaton.AutomatonCode.Cards.Common;
 using Automaton.AutomatonCode.Core;
 using Automaton.AutomatonCode.CustomEnums;
 using BaseLib.Utils;
@@ -32,7 +33,7 @@ public class Format : AutomatonCardModel
         for (var i = 0; i < x; i++)
         {
             var fragment = Owner.Creature.CombatState!.CreateCard<Fragment>(Owner);
-            fragment.UpgradeInternal();
+            fragment.UpgradeInternalCompat();
             await AutomatonCmd.EncodeCard(fragment, ctx);
         }
 
