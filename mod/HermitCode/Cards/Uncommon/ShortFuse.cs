@@ -12,7 +12,7 @@ public sealed class ShortFuse : HermitCardModel
 {
     public ShortFuse() : base(3, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
-        WithDamage(14, 4);
+        WithDamage(16, 4);
         WithEnergyTip();
     }
 
