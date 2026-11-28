@@ -10,7 +10,7 @@ public sealed class Purgatory : HermitCardModel
 {
     public Purgatory() : base(3, CardType.Attack, CardRarity.Rare, TargetType.AllEnemies)
     {
-        WithDamage(28, 6);
+        WithDamage(30, 10);
         WithKeyword(CardKeyword.Ethereal);
     }
 
