@@ -1,4 +1,4 @@
-using BaseLib.Utils;
+﻿using BaseLib.Utils;
 using Downfall.DownfallCode.Artists;
 using Downfall.DownfallCode.Powers;
 using Hexaghost.HexaghostCode.Core;
@@ -11,11 +11,11 @@ namespace Hexaghost.HexaghostCode.Cards.Uncommon;
 [Pool(typeof(HexaghostCardPool))]
 public class ChargedBarrage : HexaghostCardModel
 {
-    public ChargedBarrage() : base(2, CardType.Skill, CardRarity.Uncommon, TargetType.AnyEnemy)
+    public ChargedBarrage() : base(1, CardType.Skill, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
-        WithPower<SoulBurnPower>(12, 4);
+        WithPower<SoulBurnPower>(6, 2);
         WithTip(HexaghostTip.Ignite);
-        WithCalculatedVar("Ignited", 0, static (card, _) => HexaghostCmd.GetIgnitedCount(card.Owner, card));
+        WithCalculatedVar("Ignited", 1, static (card, _) => HexaghostCmd.GetIgnitedCount(card.Owner, card));
     }
 
     protected override Artist Artist => Artist.Get<Inmo>();
