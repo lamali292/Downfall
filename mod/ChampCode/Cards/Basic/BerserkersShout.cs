@@ -12,7 +12,7 @@ public class BerserkersShout : ChampCardModel
 {
     public BerserkersShout() : base(0, CardType.Skill, CardRarity.Basic, TargetType.Self)
     {
-        WithPower<VigorPower>(2, 2);
+        WithPower<VigorPower>(2, 1);
         WithBerserkerTip();
     }
 
