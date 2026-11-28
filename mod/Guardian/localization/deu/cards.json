@@ -161,5 +161,10 @@
     "GUARDIAN-MULTI_TROPS.title": "Multi-Krähenfüße",
     "GUARDIAN-MULTI_TROPS.description": "ALLE Spieler erhalten {ThornsPower:diff()} [gold]Stacheln[/gold].",
     "GUARDIAN-BASTION.title": "Bastion",
-    "GUARDIAN-BASTION.description": "Immer wenn du [gold]abhärtest[/gold], erhalten alle Verbündeten {BastionPower:diff()} [gold]Block[/gold]."
+    "GUARDIAN-BASTION.description": "Immer wenn du [gold]abhärtest[/gold], erhalten alle Verbündeten {BastionPower:diff()} [gold]Block[/gold].",
+    "GUARDIAN-BAUBLE_BURST.description": "Füge {Damage:diff()} Schaden {HitCount:diff()} Mal zu.\nFühre {GemReplay:diff()} Mal aus:",
+    "GUARDIAN-HARDEN.description": "Erhalte {PlatingPower:diff()} [gold]Panzerung[/gold].\n[gold]Tick[/gold]: Erhalte {ThornsPower:diff()} [gold]Stacheln[/gold].",
+    "GUARDIAN-LASER_TURRET.description": "Füge {Damage:diff()} Schaden zu.\nLege diese Karte in [gold]Stasis[/gold].\n[gold]Stasis[/gold] dauert 4 Züge.\n[gold]Tick[/gold]: Füge einem zufälligen Gegner {TickDamage:diff()} Schaden zu.",
+    "GUARDIAN-REPULSOR_GUARDIAN.description": "Wenn du in jedem Zug zum ersten Mal einen Status oder [gold]Fluch[/gold] ziehst, [gold]erschöpfe[/gold] ihn und ziehe eine Karte.",
+    "GUARDIAN-TWIN_SLAM.description": "Füge {Damage:diff()} Schaden {HitCount:choose(2):zweimal|{HitCount:diff()} Mal} zu.\nFühre {GemReplay:diff()} Mal aus:"
 }

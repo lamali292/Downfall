@@ -28,5 +28,6 @@
     "HEXAGHOST-THE_BROKEN_SEAL.title": "Das gebrochene Siegel",
     "HEXAGHOST-THE_BROKEN_SEAL.description": "Erhöhe beim Aufheben deine max. TP um [blue]6[/blue] und heile dann alle deine TP. Beginne jeden Kampf mit [blue]1[/blue] [gold]Stärke[/gold], [gold]Geschicklichkeit[/gold] und [gold]Intensität[/gold]. Du kannst [gold]Das gebrochene Siegel[/gold] und andere [gold]Siegel[/gold] nicht erneut erhalten.",
     "HEXAGHOST-THE_BROKEN_SEAL.flavor": "Grenzenlose, ungezügelte, unlöschbare Macht.",
-    "SEA_GLASS.HEXAGHOST-HEXAGHOST.title": "Phantomglas"
+    "SEA_GLASS.HEXAGHOST-HEXAGHOST.title": "Phantomglas",
+    "HEXAGHOST-RECYCLER.description": "Das erste Mal pro Kampf, wenn eine [gold]Nachleben[/gold]-Karte durch [gold]Flüchtig[/gold] [gold]Erschöpft[/gold] wird, erhalte eine Kopie davon auf deine [gold]Hand[/gold]."
 }

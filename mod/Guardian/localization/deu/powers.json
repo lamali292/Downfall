@@ -72,5 +72,6 @@
     "GUARDIAN-STUNNED_POWER.smartDescription": "Du kannst in diesem Zug keine Karten spielen, keine Karten ziehen und keine Energie erhalten.",
     "GUARDIAN-NEXT_TURN_STUNNED_POWER.title": "Im nächsten Zug betäubt",
     "GUARDIAN-NEXT_TURN_STUNNED_POWER.description": "Überspringe deinen nächsten Zug.",
-    "GUARDIAN-NEXT_TURN_STUNNED_POWER.smartDescription": "Überspringe [blue]{Amount}[/blue] deiner nächsten Züge."
+    "GUARDIAN-NEXT_TURN_STUNNED_POWER.smartDescription": "Überspringe [blue]{Amount}[/blue] deiner nächsten Züge.",
+    "GUARDIAN-TIME_SIFTER_POWER.smartDescription": "[gold]Beschleunige[/gold] immer zu Beginn deines Zuges{Amount:plural:| [blue]{Amount}[/blue] Mal}. "
 }

@@ -72,5 +72,10 @@
     "HEXAGHOST-PREMONITION_POWER.title": "Vorahnung",
     "HEXAGHOST-SOULFIRE_POWER.title": "Seelenfeuer",
     "HEXAGHOST-SOULFIRE_POWER.description": "Immer wenn du mit einer Karte [gold]Seelenfeuer[/gold] anwendest, erhalte [gold]Block[/gold].",
-    "HEXAGHOST-SOULFIRE_POWER.smartDescription": "Immer wenn du mit einer Karte [gold]Seelenfeuer[/gold] anwendest, erhalte [blue]{Amount}[/blue] [gold]Block[/gold]."
+    "HEXAGHOST-SOULFIRE_POWER.smartDescription": "Immer wenn du mit einer Karte [gold]Seelenfeuer[/gold] anwendest, erhalte [blue]{Amount}[/blue] [gold]Block[/gold].",
+    "HEXAGHOST-PREMONITION_POWER.description": "Immer wenn eine [gold]Flüchtige[/gold] Karte [gold]Erschöpft[/gold] wird, erhalte [gold]Stärke[/gold].",
+    "HEXAGHOST-PREMONITION_POWER.smartDescription": "Immer wenn eine [gold]Flüchtige[/gold] Karte [gold]Erschöpft[/gold] wird, erhalte [blue]{Amount}[/blue] [gold]Stärke[/gold].",
+    "HEXAGHOST-IGNIS_POWER.title": "Ignis",
+    "HEXAGHOST-IGNIS_POWER.description": "In diesem Zug wird deine nächste [gold]Flüchtige[/gold] Karte einmal zusätzlich gespielt.",
+    "HEXAGHOST-IGNIS_POWER.smartDescription": "In diesem Zug {Amount:plural:wird deine nächste [gold]Flüchtige[/gold] Karte|werden deine nächsten [blue]{}[/blue] [gold]Flüchtigen[/gold] Karten} einmal zusätzlich gespielt."
 }

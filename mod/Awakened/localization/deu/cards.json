@@ -212,5 +212,6 @@
     "AWAKENED-BLESS.title": "Segen",
     "AWAKENED-BLESS.description": "Gib einem Mitspieler {StrengthPower:diff()} [gold]Stärke[/gold].\nVerliere {StrengthLoss:diff()} [gold]Stärke[/gold].",
     "AWAKENED-FEATHER_DANCE.title": "Federtanz",
-    "AWAKENED-FEATHER_DANCE.description": "ALLE Spieler erhalten {Cards:diff()} [gold]Federstiche[/gold] auf ihre [gold]Hand[/gold]."
+    "AWAKENED-FEATHER_DANCE.description": "ALLE Spieler erhalten {Cards:diff()} [gold]Federstiche[/gold] auf ihre [gold]Hand[/gold].",
+    "AWAKENED-MIDDEN_HEAP.description": "Erhalte {Block:diff()} [gold]Block[/gold].\nNimm {Cards:diff()} Status- oder [gold]Fluch[/gold]{Cards:plural:karte|karten} aus deinem [gold]Nachziehstapel[/gold] oder [gold]Abwurfstapel[/gold] auf deine [gold]Hand[/gold]."
 }

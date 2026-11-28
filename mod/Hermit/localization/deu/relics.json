@@ -40,5 +40,6 @@
     "SEA_GLASS.HERMIT-HERMIT.title": "Vagabundenglas",
     "HERMIT-SCORCHED_LOCKET.title": "Versengtes Medaillon",
     "HERMIT-SCORCHED_LOCKET.description": "Erhalte zu Beginn jedes Kampfes ein [purple]Brodelnd[/purple] [gold]Andenken[/gold] auf deine [gold]Hand[/gold].",
-    "HERMIT-SCORCHED_LOCKET.flavor": "Das Medaillon beginnt von innen zu brennen und stößt schwarzen Rauch aus. Es hört nie auf."
+    "HERMIT-SCORCHED_LOCKET.flavor": "Das Medaillon beginnt von innen zu brennen und stößt schwarzen Rauch aus. Es hört nie auf.",
+    "HERMIT-HORSESHOE.description": "[gold]Schläge[/gold] fügen jetzt ALLEN Gegnern Schaden zu."
 }

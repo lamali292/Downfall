@@ -179,5 +179,10 @@
     "AUTOMATON-BLUESCREEN.title": "Bluescreen",
     "AUTOMATON-BLUESCREEN.description": "Gib einem Mitspieler {Block:diff()} [gold]Block[/gold].\nLege einen [gold]Fehler[/gold] oben auf deinen [gold]Nachziehstapel[/gold].",
     "AUTOMATON-CORE_STRIKE.title": "Kernschlag",
-    "AUTOMATON-CORE_DEFEND.title": "Kernverteidigung"
+    "AUTOMATON-CORE_DEFEND.title": "Kernverteidigung",
+    "AUTOMATON-BURN_OUT.description": "Immer wenn du einen Status oder [gold]Fluch[/gold] [gold]lagerst[/gold], füge ALLEN Gegnern {BurnOutPower:diff()} Schaden zu und [gold]erschöpfe[/gold] ihn stattdessen.",
+    "AUTOMATON-ITS_A_FEATURE.description": "Immer wenn du einen Status oder [gold]Fluch[/gold] ziehst, erhalte in diesem Zug {ItsAFeaturePower:diff()} [gold]Stärke[/gold] und [gold]Geschicklichkeit[/gold]",
+    "AUTOMATON-CLEAN_UP.description": "[gold]Erschöpfe[/gold] {Cards:diff()} {Cards:plural:Karte|Karten}.\nFüge {Damage:diff()} Schaden zu.\nFalls ein Status oder [gold]Fluch[/gold] [gold]Erschöpft[/gold] wurde, füge erneut {Damage:diff()} Schaden zu.",
+    "AUTOMATON-CLANG.description": "Füge {Damage:diff()} Schaden zu.\nKann nur gespielt werden, wenn sich ein Status oder [gold]Fluch[/gold] auf deiner [gold]Hand[/gold] befindet.",
+    "AUTOMATON-RECYCLE_BIN.description": "Erhalte am Ende deines Zuges {RecycleBinPower:diff()} [gold]Block[/gold] für jeden Status oder [gold]Fluch[/gold] auf deiner [gold]Hand[/gold]."
 }

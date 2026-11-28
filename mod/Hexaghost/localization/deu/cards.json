@@ -193,5 +193,17 @@
     "HEXAGHOST-LEVITATE.title": "Levitieren",
     "HEXAGHOST-LEVITATE.description": "[afterlife]Gib einem Mitspieler[/afterlife] {Block:diff()} [afterlife]Block.[/afterlife]",
     "HEXAGHOST-SOULFIRE.title": "Seelenfeuer",
-    "HEXAGHOST-SOULFIRE.description": "Immer wenn du mit einer Karte [gold]Seelenfeuer[/gold] anwendest, erhalte {SoulfirePower:diff()} [gold]Block[/gold]."
+    "HEXAGHOST-SOULFIRE.description": "Immer wenn du mit einer Karte [gold]Seelenfeuer[/gold] anwendest, erhalte {SoulfirePower:diff()} [gold]Block[/gold].",
+    "HEXAGHOST-BURNING_QUESTION.description": "Wähle eins:\nErhalte {IntensityPower:diff()} [gold]Intensität[/gold].\nErhalte {PlatingPower:diff()} [gold]Panzerung[/gold].\nErhalte am Ende des Kampfes {RoyaltiesPower:diff()} [gold]Gold[/gold].",
+    "HEXAGHOST-BURNING_QUESTION_CHOICE2.description": "Erhalte {PlatingPower:diff()} [gold]Panzerung[/gold].",
+    "HEXAGHOST-CHARGED_BARRAGE.description": "Wende {SoulBurnPower:diff()} [gold]Seelenfeuer[/gold] an.\nWiederhole dies für jede [gold]Angezündete[/gold] Geisterflamme.{InCombat:cond:\n(Wendet {Ignited:diff()} {Ignited:pplural:Mal|Mal} an)|}",
+    "HEXAGHOST-DIVIDER.description": "Füge {Damage:diff()} Schaden für jede [gold]Angezündete[/gold] Geisterflamme zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|}",
+    "HEXAGHOST-FLOATWORK.description": "Erhalte {DexterityPower:diff()} [gold]Geschicklichkeit[/gold].\n[afterlife]Erhalte[/afterlife] {PlatingPower:diff()} [afterlife]Panzerung.[/afterlife]",
+    "HEXAGHOST-HAUNTED_HAND.description": "[afterlife]Ziehe[/afterlife] {Cards:diff()} [afterlife]Karten.[/afterlife]",
+    "HEXAGHOST-PREMONITION.description": "Immer wenn eine [gold]Flüchtige[/gold] Karte [gold]Erschöpft[/gold] wird, erhalte {PremonitionPower:diff()} [gold]Stärke[/gold].",
+    "HEXAGHOST-SEVENTH_EYE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\nWirf {Discard:diff()} {Discard:plural:Karte|Karten} ab.",
+    "HEXAGHOST-STEP_THROUGH.description": "Füge {Damage:diff()} Schaden zu.\nZiehe 1 Karte für jede [gold]Angezündete[/gold] Geisterflamme.{InCombat:cond:\n(Zieht {Ignited:diff()} {Ignited:pplural:Karte|Karten})|}",
+    "HEXAGHOST-STOKE_THE_FIRE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\n[gold]Verbessere[/gold] für jede [gold]Angezündete[/gold] Geisterflamme eine zufällige Karte auf deiner [gold]Hand[/gold].{InCombat:cond:\n(Verbessert {Ignited:diff()} {Ignited:pplural:Karte|Karten})|}",
+    "HEXAGHOST-IGNIS.title": "Ignis",
+    "HEXAGHOST-IGNIS.description": "Wende {SoulBurnPower:diff()} [gold]Seelenfeuer[/gold] an.\nIn diesem Zug wird deine nächste [gold]Flüchtige[/gold] Karte einmal zusätzlich gespielt."
 }

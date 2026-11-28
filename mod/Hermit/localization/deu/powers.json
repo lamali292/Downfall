@@ -82,5 +82,15 @@
     "HERMIT-LONG_SHADOWS_POWER.smartDescription": "Immer wenn du einen [red]Fluch[/red] ziehst, ziehe {Amount:plural:eine Karte|[blue]{}[/blue] Karten}.",
     "HERMIT-NO_HOLDS_BARRED_POWER.title": "Ungezügelt",
     "HERMIT-NO_HOLDS_BARRED_POWER.description": "Erhalte im nächsten Zug weniger {energyPrefix:energyIcons(1)}.",
-    "HERMIT-NO_HOLDS_BARRED_POWER.smartDescription": "Erhalte im nächsten Zug [blue]{Amount}[/blue] {energyPrefix:energyIcons(1)} weniger."
+    "HERMIT-NO_HOLDS_BARRED_POWER.smartDescription": "Erhalte im nächsten Zug [blue]{Amount}[/blue] {energyPrefix:energyIcons(1)} weniger.",
+    "HERMIT-HIGH_NOON_POWER.description": "[gold]Schläge[/gold] erhalten [gold]Erneut Spielen[/gold]. ",
+    "HERMIT-HIGH_NOON_POWER.smartDescription": "[gold]Schläge[/gold] erhalten [gold]Erneut Spielen[/gold] [blue]{Amount}[/blue]. ",
+    "HERMIT-MAINTENANCE_STRIKE_POWER.description": "[gold]Schläge[/gold] fügen mehr Schaden zu.",
+    "HERMIT-MAINTENANCE_STRIKE_POWER.smartDescription": "[gold]Schläge[/gold] fügen [blue]{Amount}[/blue] Schaden mehr zu.",
+    "HERMIT-MAGAZINE_POWER.description": "[gold]Schläge[/gold] und [gold]Verteidigungen[/gold] erhalten [gold]Behalten[/gold].\nDer erste [gold]Schlag[/gold], den du in jedem Zug spielst, fügt mehr Schaden zu. ",
+    "HERMIT-MAGAZINE_POWER.smartDescription": "[gold]Schläge[/gold] und [gold]Verteidigungen[/gold] erhalten [gold]Behalten[/gold].\nDer erste [gold]Schlag[/gold], den du in jedem Zug spielst, fügt [blue]{Amount}[/blue] Schaden mehr zu. ",
+    "HERMIT-HIGH_NOON_DEFEND_POWER.description": "[gold]Verteidigungen[/gold] erhalten [gold]Erneut Spielen[/gold]. ",
+    "HERMIT-HIGH_NOON_DEFEND_POWER.smartDescription": "[gold]Verteidigungen[/gold] erhalten [gold]Erneut Spielen[/gold] [blue]{Amount}[/blue]. ",
+    "HERMIT-SCOPE_OUT_POWER.description": "[gold]Schläge[/gold] fügen jetzt ALLEN Gegnern Schaden zu.",
+    "HERMIT-SCOPE_OUT_POWER.smartDescription": "[gold]Schläge[/gold] fügen jetzt ALLEN Gegnern Schaden zu."
 }
