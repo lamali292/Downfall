@@ -1,4 +1,6 @@
 ﻿using Downfall.DownfallCode.Abstract;
+using HarmonyLib;
+using MegaCrit.Sts2.Core.Models;
 using Downfall.DownfallCode.Compatibility;
 using Downfall.DownfallCode.Patches;
 using Downfall.DownfallCode.Patches.KaleidoscopePatch;
@@ -25,7 +27,6 @@ public class DownfallPatchManager
             .Add(typeof(AddArtistHoverTipPatch))
             .Add(typeof(RichTextEffectRegistryPatch))
             .Add(typeof(MaxUpgradeLevelPatch))
-            .Add(typeof(StackingUpgradeDowngradePatch))
             .Add(typeof(AddExtraHpBarPatch))
             .Add(typeof(CustomIntentLabelPatch))
             .Add(typeof(CardOverlayPatch))
@@ -68,6 +69,10 @@ public class DownfallPatchManager
             .Add(typeof(RelicCollectionFilterPatch))
             .Add(typeof(PotionLabFilterPatch))
             .Add(typeof(SingleplayerCardsFilterPatch));
+
+        // Newer game builds (DowngradeInternal(int downgradeAmount)) already remove just one level themselves.
+        if (AccessTools.Method(typeof(CardModel), nameof(CardModel.DowngradeInternal))?.GetParameters().Length == 0)
+            patcher.Add(typeof(StackingUpgradeDowngradePatch));
 
         patcher.Add(typeof(KaleidoscopePoolFilter))
             .Add(typeof(RunConfigSyncHook))
