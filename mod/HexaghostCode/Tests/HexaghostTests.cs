@@ -119,7 +119,7 @@ public class HexaghostTests
     [CardTest(typeof(Hexaghost.HexaghostCode.Core.Hexaghost))]
     public async Task AfterlifeBlockIncludesEnchantmentBonus(TestContext ctx)
     {
-        var card = await ctx.AddCardToHand<PowerFromBeyond>();
+        var card = await ctx.AddCardToHand<Hexaguard>();
         CardCmd.Enchant<Nimble>(card, 2);
         ctx.Player.Creature.LoseBlockInternal(ctx.Player.Creature.Block);
 
@@ -132,7 +132,7 @@ public class HexaghostTests
     [CardTest(typeof(Hexaghost.HexaghostCode.Core.Hexaghost))]
     public async Task AfterlifeBlockWithoutEnchantmentIsUnchanged(TestContext ctx)
     {
-        var card = await ctx.AddCardToHand<PowerFromBeyond>();
+        var card = await ctx.AddCardToHand<Hexaguard>();
         ctx.Player.Creature.LoseBlockInternal(ctx.Player.Creature.Block);
 
         await CardCmd.Exhaust(new BlockingPlayerChoiceContext(), card, true);
@@ -146,7 +146,7 @@ public class HexaghostTests
     public async Task AfterlifeBlockTriggersVambrace(TestContext ctx)
     {
         await RelicCmd.Obtain(ModelDb.Relic<Vambrace>().ToMutable(), ctx.Player);
-        var card = await ctx.AddCardToHand<PowerFromBeyond>();
+        var card = await ctx.AddCardToHand<Hexaguard>();
         ctx.Player.Creature.LoseBlockInternal(ctx.Player.Creature.Block);
 
         await CardCmd.Exhaust(new BlockingPlayerChoiceContext(), card, true);
