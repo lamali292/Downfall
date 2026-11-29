@@ -24,5 +24,7 @@ public class GlitteringGambit : SneckoCardModel, IHasGift
 
     public override bool CanBeGeneratedInCombat => false;
 
+    public override bool IsAllowedInBlitz => false;
+
     public Gift? Gift { get; set; }
 }

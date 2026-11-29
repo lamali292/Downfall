@@ -30,6 +30,8 @@ public sealed class DeadOrAlive : HermitCardModel
 
     public override bool CanBeGeneratedInCombat => false;
 
+    public override bool IsAllowedInBlitz => false;
+
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay play)
     {
         var times = ResolveEnergyXValue();

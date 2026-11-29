@@ -25,6 +25,8 @@ public class BurningQuestion : HexaghostCardModel
 
     public override bool CanBeGeneratedInCombat => false;
 
+    public override bool IsAllowedInBlitz => false;
+
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
         CardModel[] choices =
