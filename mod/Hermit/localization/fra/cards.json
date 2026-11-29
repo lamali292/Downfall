@@ -30,7 +30,7 @@
     "HERMIT-PURGATORY.description": "Infligez {Damage:diff()} dégâts à TOUS les ennemis.",
     "HERMIT-SHADOW_CLOAK.title": "Cape Obscure",
     "HERMIT-FATAL_DESIRE.title": "Désir Fatal",
-    "HERMIT-FATAL_DESIRE.description": "Au début de votre tour, piochez {MachineLearningPower:diff()} cartes et ajoutez une [red]Blessure[/red] à votre [gold]Main[/gold].",
+    "HERMIT-FATAL_DESIRE.description": "Au début de votre tour, ajoutez {Cards:diff()} [red]{Cards:plural:Blessure|Blessures}[/red] à votre [gold]Main[/gold] et piochez {FatalDesirePower:diff()} {FatalDesirePower:plural:carte supplémentaire|cartes supplémentaires}.",
     "HERMIT-GAMBIT.title": "All In",
     "HERMIT-GAMBIT.description": "Placez {Cards:diff()} Attaques aléatoires de votre [gold]Défausse[/gold] à votre [gold]Main[/gold].\nElles coûtent 1 {energyPrefix:energyIcons(1)} de moins ce tour.",
     "HERMIT-ROUGHHOUSE.title": "Baston",

@@ -32,7 +32,7 @@
     "HERMIT-SHADOW_CLOAK.title": "Теневой плащ",
     "HERMIT-SHADOW_CLOAK.description": "Дает {ShadowCloakPower:diff()} [gold]защиты[/gold], когда вы добираете или [gold]сжигаете[/gold] [red]Проклятие[/red].",
     "HERMIT-FATAL_DESIRE.title": "Роковое желание",
-    "HERMIT-FATAL_DESIRE.description": "Вы добираете {MachineLearningPower:diff()} {MachineLearningPower:plural(ru):карту|карты|карт} и добавляете в [gold]руку[/gold] [red]«Травму»[/red] в начале хода.",
+    "HERMIT-FATAL_DESIRE.description": "В начале хода вы добавляете в [gold]руку[/gold] {Cards:diff()} {Cards:plural(ru):[red]«Травму»[/red]|[red]«Травмы»[/red]|[red]«Травм»[/red]} и добираете {FatalDesirePower:diff()} {FatalDesirePower:plural(ru):дополнительную карту|дополнительные карты|дополнительных карт}.",
     "HERMIT-GAMBIT.title": "Гамбит",
     "HERMIT-GAMBIT.description": "Вы кладете {Cards:diff()} {Cards:plural(ru):случайную Атаку|случайные Атаки|случайных Атак} из [gold]стопки сброса[/gold] в [gold]руку[/gold].\nОни стоят на 1 {energyPrefix:energyIcons(1)} меньше в этом ходу.",
     "HERMIT-ROUGHHOUSE.title": "Хулиганство",

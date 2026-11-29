@@ -32,7 +32,7 @@
     "HERMIT-SHADOW_CLOAK.title": "シャドウクローク",
     "HERMIT-SHADOW_CLOAK.description": "[gold]呪い[/gold]を引くか[gold]廃棄[/gold]するたび、{ShadowCloakPower:diff()}[gold]ブロック[/gold]を得る。",
     "HERMIT-FATAL_DESIRE.title": "フェイタルデザイア",
-    "HERMIT-FATAL_DESIRE.description": "ターン開始時、カードを{MachineLearningPower:diff()}枚引き、[red]怪我[/red]を1枚[gold]手札[/gold]に加える。",
+    "HERMIT-FATAL_DESIRE.description": "ターン開始時、[red]怪我[/red]を{Cards:diff()}枚[gold]手札[/gold]に加え、追加でカードを{FatalDesirePower:diff()}枚引く。",
     "HERMIT-GAMBIT.title": "オールイン",
     "HERMIT-GAMBIT.description": "[gold]捨て札[/gold]からランダムなアタックを{Cards:diff()}枚[gold]手札[/gold]に加える。\nこのターン、それらのコストが{energyPrefix:energyIcons(1)}減少する。",
     "HERMIT-ROUGHHOUSE.title": "乱闘",

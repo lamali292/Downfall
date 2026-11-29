@@ -30,7 +30,7 @@
     "HERMIT-PURGATORY.description": "对所有敌人造成{Damage:diff()}点伤害。",
     "HERMIT-SHADOW_CLOAK.title": "暗影斗篷",
     "HERMIT-FATAL_DESIRE.title": "自弑之欲",
-    "HERMIT-FATAL_DESIRE.description": "回合开始时，抽{MachineLearningPower:diff()}张牌并将一张[red]受伤[/red]加入你的[gold]手牌[/gold]。",
+    "HERMIT-FATAL_DESIRE.description": "回合开始时，将{Cards:diff()}张[red]受伤[/red]加入你的[gold]手牌[/gold]，并额外抽{FatalDesirePower:diff()}张牌。",
     "HERMIT-GAMBIT.title": "开场白",
     "HERMIT-GAMBIT.description": "将[gold]弃牌堆[/gold]中{Cards:diff()}张随机攻击牌加入你的[gold]手牌[/gold]。\n本回合内其耗能减少{energyPrefix:energyIcons(1)}。",
     "HERMIT-ROUGHHOUSE.title": "肉搏",

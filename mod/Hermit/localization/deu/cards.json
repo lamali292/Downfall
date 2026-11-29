@@ -30,7 +30,7 @@
     "HERMIT-PURGATORY.description": "Füge ALLEN Gegnern {Damage:diff()} Schaden zu.",
     "HERMIT-SHADOW_CLOAK.title": "Schattenmantel",
     "HERMIT-FATAL_DESIRE.title": "Todestrieb",
-    "HERMIT-FATAL_DESIRE.description": "Ziehe zu Beginn deines Zuges {MachineLearningPower:diff()} Karten und erhalte eine [red]Verletzung[/red] auf deine [gold]Hand[/gold].",
+    "HERMIT-FATAL_DESIRE.description": "Erhalte zu Beginn deines Zuges {Cards:diff()} [red]{Cards:plural:Verletzung|Verletzungen}[/red] auf deine [gold]Hand[/gold] und ziehe {FatalDesirePower:diff()} {FatalDesirePower:plural:Karte|Karten} mehr.",
     "HERMIT-GAMBIT.title": "All In",
     "HERMIT-GAMBIT.description": "Nimm {Cards:diff()} zufällige Angriffe aus deinem [gold]Abwurfstapel[/gold] auf deine [gold]Hand[/gold].\nSie kosten in diesem Zug 1 {energyPrefix:energyIcons(1)} weniger.",
     "HERMIT-ROUGHHOUSE.title": "Misshandeln",

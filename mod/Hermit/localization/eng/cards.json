@@ -32,7 +32,7 @@
   "HERMIT-SHADOW_CLOAK.title": "Shadow Cloak",
   "HERMIT-SHADOW_CLOAK.description": "Whenever you draw or [gold]Exhaust[/gold] a [gold]Curse[/gold], gain {ShadowCloakPower:diff()} [gold]Block[/gold].",
   "HERMIT-FATAL_DESIRE.title": "Fatal Desire",
-  "HERMIT-FATAL_DESIRE.description": "At the start of your turn, draw {MachineLearningPower:diff()} cards and add an [red]Injury[/red] into your [gold]Hand[/gold].",
+  "HERMIT-FATAL_DESIRE.description": "At the start of your turn, add {Cards:diff()} [red]{Cards:plural:Injury|Injuries}[/red] into your [gold]Hand[/gold] and draw {FatalDesirePower:diff()} additional {FatalDesirePower:plural:card|cards}.",
   "HERMIT-GAMBIT.title": "All In",
   "HERMIT-GAMBIT.description": "Put {Cards:diff()} random Attacks from your [gold]Discard Pile[/gold] into your [gold]Hand[/gold].\nThey cost 1 less {energyPrefix:energyIcons(1)} this turn.",
   "HERMIT-ROUGHHOUSE.title": "Roughhouse",
