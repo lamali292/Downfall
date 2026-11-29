@@ -1,6 +1,7 @@
 {
     "DOWNFALL.mod_title": "Downfall",
     "DOWNFALL-UI.title": "UI",
+    "DOWNFALL-INTERNAL.title": "Intern",
     "DOWNFALL-SYNC.title": "Sync",
     "DOWNFALL-HIDE_SECTION.title": "Charaktere deaktivieren",
     "DOWNFALL-CHARACTER_MISMATCH.title": "Downfall : fehlende Übereinstimmung",
@@ -36,15 +37,14 @@
     "DOWNFALL-HIDE_SLIMEBOSS.hover.desc": "Deaktiviert den Schleimboss vollständig. Der Charakter wird nicht geladen und erscheint nirgendwo. Ein Neustart ist erforderlich, damit die Änderung wirkt.",
     "DOWNFALL-HIDE_SNECKO.title": "Snecko deaktivieren",
     "DOWNFALL-HIDE_SNECKO.hover.desc": "Deaktiviert das Snecko vollständig. Der Charakter wird nicht geladen und erscheint nirgendwo. Ein Neustart ist erforderlich, damit die Änderung wirkt.",
-    "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.title": "Kunsteinsendungs-Button anzeigen",
-    "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.hover.desc": "Zeigt den Button „Downfall-Kunsteinsendung“ im Hauptmenü an oder blendet ihn aus.",
-    "DOWNFALL-UPLOAD_METRICS.title": "Spieldaten hochladen",
-    "DOWNFALL-UPLOAD_METRICS.hover.desc": "Spieldaten werden gesendet, um Fehler zu beheben und die Mod auszubalancieren. Sie werden nur gesendet, wenn du einen Downfall-Charakter spielst.\n\nEs werden KEINE Informationen gesammelt, die dich als Person identifizieren können.",
-    "DOWNFALL-VOTING_SCREEN.ROW_TITLE": "Abstimmung",
-    "DOWNFALL-INTERNAL.title": "Intern",
     "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.title": "Kompendium-Suchwerkzeuge",
     "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.hover.desc": "Interne Werkzeuge, um bei der Entwicklung von Downfall Inhalte zu finden: eine Seitenleiste mit Suche sowie Charakter- und Seltenheitsfilter in der Reliktsammlung und im Tranklabor und ein Kontrollkästchen „Einzelspieler-Karten“ in der Kartenbibliothek. Für normales Spielen nicht nötig. Wird beim nächsten Öffnen dieser Bildschirme wirksam.",
+    "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.title": "Kunsteinsendungs-Button anzeigen",
+    "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.hover.desc": "Zeigt den Button „Downfall-Kunsteinsendung“ im Hauptmenü an oder blendet ihn aus.",
     "DOWNFALL-AFTERLIFE_COLOR.title": "Textfarbe von Nachleben",
     "DOWNFALL-RESET_COLOR.title": "Zurücksetzen",
-    "DOWNFALL-AFTERLIFE_COLOR.hover.desc": "Die Farbe des Schlüsselworts „Nachleben“ und seines Textes auf Karten."
+    "DOWNFALL-AFTERLIFE_COLOR.hover.desc": "Die Farbe des Schlüsselworts „Nachleben“ und seines Textes auf Karten.",
+    "DOWNFALL-UPLOAD_METRICS.title": "Spieldaten hochladen",
+    "DOWNFALL-UPLOAD_METRICS.hover.desc": "Spieldaten werden gesendet, um Fehler zu beheben und die Mod auszubalancieren. Sie werden nur gesendet, wenn du einen Downfall-Charakter spielst.\n\nEs werden KEINE Informationen gesammelt, die dich als Person identifizieren können.",
+    "DOWNFALL-VOTING_SCREEN.ROW_TITLE": "Abstimmung"
 }

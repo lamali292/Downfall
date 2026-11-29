@@ -1,4 +1,5 @@
 {
+    "HERMIT-HERMIT.shortTitle": "Einsiedler",
     "HERMIT-HERMIT.title": "Der Einsiedler",
     "HERMIT-HERMIT.titleObject": "Den Einsiedler",
     "HERMIT-HERMIT.description": "Ein einsamer untoter Revolverheld von einem fernen Ort.\nHeimgesucht vom unentrinnbaren Schatten der Vergangenheit.",
@@ -12,6 +13,5 @@
     "HERMIT-HERMIT.cardsModifierTitle": "Einsiedler-Karten",
     "HERMIT-HERMIT.cardsModifierDescription": "Einsiedler-Karten tauchen nun in Belohnungen und Läden auf.",
     "HERMIT-HERMIT.banter.alive.endTurnPing": "Tick tack...",
-    "HERMIT-HERMIT.banter.dead.endTurnPing": "...",
-    "HERMIT-HERMIT.shortTitle": "Einsiedler"
+    "HERMIT-HERMIT.banter.dead.endTurnPing": "..."
 }
