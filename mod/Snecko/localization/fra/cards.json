@@ -67,7 +67,7 @@
     "SNECKO-MAKESHIFT_BLADE.title": "Lame de Fortune",
     "SNECKO-MARKED_CARD.description": "[gold]Confondez[/gold] {Muddle:plural:une carte|{Muddle:diff()} cartes}.\n{Muddle:plural:Elle sera toujours moins chère|Elles seront toujours moins chères}.",
     "SNECKO-MARKED_CARD.title": "Carte Marquée",
-    "SNECKO-MEDUSA.description": "Infligez {Damage:diff()} dégâts.\nSi l'ennemi possède un débuff, cette carte touche deux fois.",
+    "SNECKO-MEDUSA.description": "Infligez {Damage:diff()} dégâts.\nSi l'ennemi possède un débuff, cette carte touche {HitCount:choose(2):deux fois|{HitCount:diff()} fois}.",
     "SNECKO-MEDUSA.title": "Méduse",
     "SNECKO-MESMERIZE.description": "TOUS les ennemis perdent {MesmerizePower:diff()} de [gold]Force[/gold] ce tour.\n[gold]Confondez[/gold] une carte.",
     "SNECKO-MESMERIZE.title": "Envoûtement",

@@ -71,7 +71,7 @@
   "SNECKO-MAKESHIFT_BLADE.title": "Makeshift Blade",
   "SNECKO-MARKED_CARD.description": "[gold]Muddle[/gold] {Muddle:plural:a card|{Muddle:diff()} cards}.\n{Muddle:plural:It|They} will always be cheaper.",
   "SNECKO-MARKED_CARD.title": "Marked Card",
-  "SNECKO-MEDUSA.description": "Deal {Damage:diff()} damage.\nIf the enemy is debuffed, hits twice.",
+  "SNECKO-MEDUSA.description": "Deal {Damage:diff()} damage.\nIf the enemy is debuffed, hits {HitCount:choose(2):twice|{HitCount:diff()} times}.",
   "SNECKO-MEDUSA.title": "Medusa",
   "SNECKO-MESMERIZE.description": "ALL enemies lose {MesmerizePower:diff()} [gold]Strength[/gold] this turn.\n[gold]Muddle[/gold] a card.",
   "SNECKO-MESMERIZE.title": "Mesmerize",

@@ -71,7 +71,7 @@
     "SNECKO-MAKESHIFT_BLADE.title": "Nachtreten",
     "SNECKO-MARKED_CARD.description": "[gold]Irre[/gold] {Muddle:plural:eine Karte|{Muddle:diff()} Karten}.\n{Muddle:plural:Sie wird|Sie werden} immer günstiger.",
     "SNECKO-MARKED_CARD.title": "Falschspielen",
-    "SNECKO-MEDUSA.description": "Füge {Damage:diff()} Schaden zu.\nTrifft zweimal, falls der Gegner einen Debuff hat.",
+    "SNECKO-MEDUSA.description": "Füge {Damage:diff()} Schaden zu.\nTrifft {HitCount:choose(2):zweimal|{HitCount:diff()} Mal}, falls der Gegner einen Debuff hat.",
     "SNECKO-MEDUSA.title": "Giftschlange",
     "SNECKO-MESMERIZE.description": "ALLE Gegner verlieren für diesen Zug {MesmerizePower:diff()} [gold]Stärke[/gold].\n[gold]Irre[/gold] eine Karte.",
     "SNECKO-MESMERIZE.title": "Hypnotisieren",

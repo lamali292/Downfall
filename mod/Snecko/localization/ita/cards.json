@@ -60,7 +60,7 @@
     "SNECKO-MAKESHIFT_BLADE.title": "Lama di Fortuna",
     "SNECKO-MARKED_CARD.description": "[gold]Confondi[/gold] {Muddle:plural:a card|{Muddle:diff()} cards}.\n{Muddle:plural:It|They} will always be cheaper.",
     "SNECKO-MARKED_CARD.title": "Carta Segnata",
-    "SNECKO-MEDUSA.description": "Infliggi {Damage:diff()} danno.\nSe il nemico ha effetti negativi, colpisce due volte.",
+    "SNECKO-MEDUSA.description": "Infliggi {Damage:diff()} danno.\nSe il nemico ha effetti negativi, colpisce {HitCount:choose(2):due volte|{HitCount:diff()} volte}.",
     "SNECKO-MEDUSA.title": "Medusa",
     "SNECKO-MESMERIZE.description": "TUTTI i nemici perdono {MesmerizePower:diff()} [gold]Forza[/gold] questo turno.\n[gold]Mescola[/gold] una carta.",
     "SNECKO-MESMERIZE.title": "Ipnotizza",
