@@ -20,7 +20,7 @@
     "AUTOMATON-BRONZE_ORB.description": "Наносит {Damage:diff()} урона.\nСледующая разыгранная в этом ходу карта Атаки или Навыка кладется в [gold]Запас[/gold].",
     "AUTOMATON-BRONZE_ORB.title": "Бронзовая сфера",
     "AUTOMATON-BUGGY_MESS.title": "Куча багов",
-    "AUTOMATON-BUG_BARRAGE.description": "Добавляет в [gold]руку[/gold] {Cards:diff()} [gold]{Cards:plural(ru):«Баг»|«Бага»|«Багов»}[/gold].\nВы сбрасываете ВСЕ Статусы, затем добираете столько же карт.\nНаносит {Damage:diff()} урона за каждую сброшенную карту.",
+    "AUTOMATON-BUG_BARRAGE.description": "Добавляет в [gold]руку[/gold] {Cards:diff()} [gold]{Cards:plural(ru):«Баг»|«Бага»|«Багов»}[/gold].\nВы сбрасываете ВСЕ Статусы, затем добираете столько же карт.\nНаносит {Damage:diff()} урона за каждую сброшенную карту.{InCombat:cond:\n(Наносит урон {Hits:diff()} {Hits:plural(ru):раз|раза|раз})|}",
     "AUTOMATON-BUG_BARRAGE.title": "Преграда от багов",
     "AUTOMATON-BURN_OUT.description": "Когда вы кладете Статус или [red]Проклятие[/red] в [gold]Запас[/gold], наносит {BurnOutPower:diff()} урона ВСЕМ врагам и [gold]сжигает[/gold] его.",
     "AUTOMATON-BURN_OUT.title": "Выжечь",

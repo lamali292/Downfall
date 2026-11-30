@@ -20,7 +20,7 @@
     "AUTOMATON-BRONZE_ORB.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Lagere[/gold] die nächste Angriffs- oder Fertigkeitskarte, die du in diesem Zug spielst.",
     "AUTOMATON-BRONZE_ORB.title": "Orb-Strahl",
     "AUTOMATON-BUGGY_MESS.title": "Verbuggter Code",
-    "AUTOMATON-BUG_BARRAGE.description": "Erhalte {Cards:diff()} [gold]Fehler[/gold] auf deine [gold]Hand[/gold].\nWirf jeden Status auf deiner [gold]Hand[/gold] ab, ziehe dann ebenso viele Karten und füge dabei für jede {Damage:diff()} Schaden zu.",
+    "AUTOMATON-BUG_BARRAGE.description": "Erhalte {Cards:diff()} [gold]Fehler[/gold] auf deine [gold]Hand[/gold].\nWirf jeden Status auf deiner [gold]Hand[/gold] ab, ziehe dann ebenso viele Karten und füge dabei für jede {Damage:diff()} Schaden zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|}",
     "AUTOMATON-BUG_BARRAGE.title": "Bugbefall",
     "AUTOMATON-BURN_OUT.description": "Immer wenn du einen Status oder [gold]Fluch[/gold] [gold]lagerst[/gold], füge ALLEN Gegnern {BurnOutPower:diff()} Schaden zu und [gold]erschöpfe[/gold] ihn stattdessen.",
     "AUTOMATON-BURN_OUT.title": "Burnout",

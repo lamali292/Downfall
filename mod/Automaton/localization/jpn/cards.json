@@ -20,7 +20,7 @@
     "AUTOMATON-BRONZE_ORB.description": "{Damage:diff()}ダメージを与える。\nこのターン、次にプレイするアタックまたはスキルを[gold]格納[/gold]する。",
     "AUTOMATON-BRONZE_ORB.title": "ブロンズオーブ",
     "AUTOMATON-BUGGY_MESS.title": "バグの塊",
-    "AUTOMATON-BUG_BARRAGE.description": "[gold]エラー[/gold]を{Cards:diff()}枚[gold]手札[/gold]に加える。\n[gold]手札[/gold]の状態異常をすべて捨て、その枚数だけカードを引き、1枚につき{Damage:diff()}ダメージを与える。",
+    "AUTOMATON-BUG_BARRAGE.description": "[gold]エラー[/gold]を{Cards:diff()}枚[gold]手札[/gold]に加える。\n[gold]手札[/gold]の状態異常をすべて捨て、その枚数だけカードを引き、1枚につき{Damage:diff()}ダメージを与える。{InCombat:cond:\n(攻撃回数は{Hits:diff()}回)|}",
     "AUTOMATON-BUG_BARRAGE.title": "バグ弾幕",
     "AUTOMATON-BURN_OUT.description": "状態異常か[gold]呪い[/gold]を[gold]格納[/gold]するたび、それを[gold]廃棄[/gold]してすべての敵に{BurnOutPower:diff()}ダメージを与える。",
     "AUTOMATON-BURN_OUT.title": "バーンアウト",
