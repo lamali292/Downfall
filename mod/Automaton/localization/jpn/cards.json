@@ -164,7 +164,7 @@
     "AUTOMATON-RECYCLE_BIN.title": "ごみ箱",
     "AUTOMATON-RECYCLE_BIN.description": "ターン終了時、[gold]手札[/gold]の状態異常か[gold]呪い[/gold]1枚につき{RecycleBinPower:diff()}[gold]ブロック[/gold]を得る。",
     "AUTOMATON-RECREATE.title": "再作成",
-    "AUTOMATON-RECREATE.description": "毎ターン最初に作成した状態異常は[gold]燃料[/gold]に[gold]変化[/gold]する。",
+    "AUTOMATON-RECREATE.description": "毎ターン、最初に作成した状態異常は[gold]燃料[/gold]に[gold]変化[/gold]する。",
     "AUTOMATON-FLAWLESS_ARTIFACT.title": "完璧なアーティファクト",
     "AUTOMATON-FLAWLESS_ARTIFACT.description": "[gold]{IfUpgraded:show:コンストラクター+|コンストラクター}[/gold]、[gold]{IfUpgraded:show:セパレータ+|セパレータ}[/gold]、[gold]{IfUpgraded:show:ターミネーター+|ターミネーター}[/gold]を1枚ずつ[gold]手札[/gold]に加える。",
     "AUTOMATON-FORK.title": "フォーク",
