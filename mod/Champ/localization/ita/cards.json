@@ -20,7 +20,7 @@
     "CHAMP-CHALLENGE.description": "Ottieni {Block:diff()} [gold]Blocco[/gold].\nInfliggi {Damage:diff()} di danno.\nSe il bersaglio ha [gold]Forza[/gold], ripeti questi effetti una volta.",
     "CHAMP-CHALLENGE.title": "Sfida",
     "CHAMP-CHAMP_CARD_MODEL.title": "Modello Carta Campione",
-    "CHAMP-CHEAP_SHOT.description": "Infliggi {Damage:diff()} danno.\nSe il nemico è un Boss, infliggi danno altre {HitsExtra:diff()} volte. Se no, [gold]Stordiscilo[/gold].",
+    "CHAMP-CHEAP_SHOT.description": "Infliggi {Damage:diff()} danno.\nSe il nemico è un Boss, colpisce {HitCount:diff()} volte. Se no, [gold]Stordiscilo[/gold].",
     "CHAMP-CHEAP_SHOT.title": "Colpo Sporco",
     "CHAMP-CIRCUMVENT.description": "Ottieni {Block:diff()} [gold]Blocco[/gold].\nPesca {Cards:diff()} carte.\nSe non sei in [gold]Difensiva[/gold], Scarta {Cards:diff()} carte.",
     "CHAMP-CIRCUMVENT.title": "Eludere",

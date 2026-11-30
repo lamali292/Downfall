@@ -20,7 +20,7 @@
     "CHAMP-CHALLENGE.description": "{Block:diff()} [gold]방어도[/gold]를 얻습니다.\n{Damage:diff()} 피해를 줍니다.\n대상이 [gold]힘[/gold]을 가지고 있다면, 이 효과들을 한 번 더 반복합니다.",
     "CHAMP-CHALLENGE.title": "도전장",
     "CHAMP-CHAMP_CARD_MODEL.title": "투사 카드 모델",
-    "CHAMP-CHEAP_SHOT.description": "{Damage:diff()} 피해를 줍니다.\n적이 보스라면 피해를 {HitsExtra:diff()}번 더 줍니다. 보스가 아니라면 적을 [gold]기절[/gold]시킵니다.",
+    "CHAMP-CHEAP_SHOT.description": "{Damage:diff()} 피해를 줍니다.\n적이 보스라면 {HitCount:diff()}번 적중합니다. 보스가 아니라면 적을 [gold]기절[/gold]시킵니다.",
     "CHAMP-CHEAP_SHOT.title": "치사한 한 방",
     "CHAMP-CIRCUMVENT.description": "{Block:diff()} [gold]방어도[/gold]를 얻습니다.\n카드를 {Cards:diff()}장 뽑습니다.\n[gold]철벽[/gold] 태세가 아니라면, 카드를 {Cards:diff()}장 버립니다.",
     "CHAMP-CIRCUMVENT.title": "회피",
