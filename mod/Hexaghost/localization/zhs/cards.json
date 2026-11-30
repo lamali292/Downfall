@@ -133,7 +133,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "造成{Damage:diff()}点伤害X次。\n给予{WeakPower:diff()}层[gold]虚弱[/gold]X次。",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "燃烬雨",
     "HEXAGHOST-REVERSAL.title": "焰返",
-    "HEXAGHOST-REVERSAL.description": "造成{Damage:diff()}点伤害。\n如果当前[gold]鬼火[/gold]已[gold]点燃[/gold]，[gold]熄灭[/gold]它并额外攻击{HitsExtra:diff()}次。",
+    "HEXAGHOST-REVERSAL.description": "造成{Damage:diff()}点伤害。\n如果当前[gold]鬼火[/gold]已[gold]点燃[/gold]，攻击{HitCount:diff()}次并[gold]熄灭[/gold]它。",
     "HEXAGHOST-REWIND.description": "将[gold]弃牌堆[/gold]中的{Cards:diff()}张牌放入你的[gold]手牌[/gold]。",
     "HEXAGHOST-REWIND.title": "重返",
     "HEXAGHOST-SEAR.description": "造成{Damage:diff()}点伤害。\n[afterlife]给予[/afterlife]{SoulBurnPower:diff()}[afterlife]层灼魂。[/afterlife]",

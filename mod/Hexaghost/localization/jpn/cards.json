@@ -136,7 +136,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "{Damage:diff()}ダメージをX回与える。\n[gold]脱力[/gold]{WeakPower:diff()}をX回付与する。\n",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "劫火の雨",
     "HEXAGHOST-REVERSAL.title": "返し火",
-    "HEXAGHOST-REVERSAL.description": "{Damage:diff()}ダメージを与える。\n現在のゴーストフレイムが[gold]発火状態[/gold]の場合、追加で{HitsExtra:diff()}回攻撃して[gold]滅却[/gold]する。{InCombat:cond:\n(攻撃回数は{Hits:diff()}回)|}",
+    "HEXAGHOST-REVERSAL.description": "{Damage:diff()}ダメージを与える。\n現在のゴーストフレイムが[gold]発火状態[/gold]の場合、{HitCount:diff()}回攻撃し、[gold]滅却[/gold]する。",
     "HEXAGHOST-REWIND.description": "[gold]捨て札[/gold]からカードを{Cards:diff()}枚[gold]手札[/gold]に加える。",
     "HEXAGHOST-REWIND.title": "巻き戻し",
     "HEXAGHOST-SEAR.description": "{Damage:diff()}ダメージを与える。\n{SoulBurnPower:diff()}[afterlife]ソウルバーンを付与する。[/afterlife]",

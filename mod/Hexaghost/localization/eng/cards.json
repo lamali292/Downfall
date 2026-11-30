@@ -136,7 +136,7 @@
   "HEXAGHOST-RAIN_OF_EMBERS.description": "Deal {Damage:diff()} damage X times.\nApply {WeakPower:diff()} [gold]Weak[/gold] X times.",
   "HEXAGHOST-RAIN_OF_EMBERS.title": "Rain of Embers",
   "HEXAGHOST-REVERSAL.title": "Reversal",
-  "HEXAGHOST-REVERSAL.description": "Deal {Damage:diff()} damage.\nIf the current Ghostflame is [gold]Ignited[/gold], [gold]Extinguish[/gold] it and deal damage {HitsExtra:diff()} more {HitsExtra:plural:time|times}.{InCombat:cond:\n(Hits {Hits:diff()} {Hits:pplural:time|times})|}",
+  "HEXAGHOST-REVERSAL.description": "Deal {Damage:diff()} damage.\nIf the current Ghostflame is [gold]Ignited[/gold], hits {HitCount:diff()} times and [gold]Extinguishes[/gold] it.",
   "HEXAGHOST-REWIND.description": "Put {Cards:plural:a card|{Cards:diff()} cards} from your [gold]Discard Pile[/gold] into your [gold]Hand[/gold]. ",
   "HEXAGHOST-REWIND.title": "Rewind",
   "HEXAGHOST-SEAR.description": "Deal {Damage:diff()} damage.\n[afterlife]Apply[/afterlife] {SoulBurnPower:diff()} [afterlife]Soulburn.[/afterlife]",

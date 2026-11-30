@@ -136,7 +136,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "Наносит {Damage:diff()} урона X раз.\nНакладывает {WeakPower:diff()} [gold]слабости[/gold] X раз.",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "Град углей",
     "HEXAGHOST-REVERSAL.title": "Реверс",
-    "HEXAGHOST-REVERSAL.description": "Наносит {Damage:diff()} урона.\nЕсли [gold]Активный[/gold] Огонек [gold]Зажжен[/gold], [gold]Тушит[/gold] его и наносит урон еще {HitsExtra:diff()} {HitsExtra:plural(ru):раз|раза|раз}.{InCombat:cond:\n(Наносит урон {Hits:diff()} {Hits:plural(ru):раз|раза|раз})|}",
+    "HEXAGHOST-REVERSAL.description": "Наносит {Damage:diff()} урона.\nЕсли [gold]Активный[/gold] Огонек [gold]Зажжен[/gold], наносит урон {HitCount:diff()} {HitCount:plural(ru):раз|раза|раз} и [gold]тушит[/gold] его.",
     "HEXAGHOST-REWIND.description": "Вы кладете {Cards:diff()} {Cards:plural(ru):карту|карты|карт} из [gold]стопки добора[/gold] в [gold]руку[/gold].",
     "HEXAGHOST-REWIND.title": "Перемотать назад",
     "HEXAGHOST-SEAR.description": "Наносит {Damage:diff()} урона.\\n[afterlife]Накладывает {SoulBurnPower:diff()} Ожога души.[/afterlife]",

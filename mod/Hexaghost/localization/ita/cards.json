@@ -115,7 +115,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "Infliggi {Damage:diff()} di danno X volte.\nApplichi {WeakPower:diff()} di [gold]Debolezza[/gold] X times.",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "Pioggia di Brace",
     "HEXAGHOST-REVERSAL.title": "Inversione",
-    "HEXAGHOST-REVERSAL.description": "Infliggi {Damage:diff()} di danno.\nIf the current Ghostflame is [gold]Accesa[/gold], [gold]Estingui[/gold] esso and deal damage {HitsExtra:diff()} more {HitsExtra:plural:time|times}.",
+    "HEXAGHOST-REVERSAL.description": "Infliggi {Damage:diff()} di danno.\nIf the current Ghostflame is [gold]Accesa[/gold], deal damage {HitCount:diff()} times and [gold]Estingui[/gold] esso.",
     "HEXAGHOST-REWIND.description": "Put {Cards:plural:a card|{Cards:diff()} cards} from your [gold]Mazzo degli Scarti[/gold] into your [gold]Mano[/gold]. ",
     "HEXAGHOST-REWIND.title": "Riavvolgi",
     "HEXAGHOST-SEAR.description": "Infliggi {Damage:diff()} di danno.\n[afterlife]Applichi[/afterlife] {SoulBurnPower:diff()} [afterlife]Soulburn.[/afterlife]",

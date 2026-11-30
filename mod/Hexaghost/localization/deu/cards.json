@@ -136,7 +136,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "Füge X Mal {Damage:diff()} Schaden zu.\nWende X Mal {WeakPower:diff()} [gold]Schwach[/gold] an.",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "Ascheregen",
     "HEXAGHOST-REVERSAL.title": "Umkehr",
-    "HEXAGHOST-REVERSAL.description": "Füge {Damage:diff()} Schaden zu.\nFalls die aktuelle Geisterflamme [gold]Angezündet[/gold] ist, [gold]lösche[/gold] sie und füge {HitsExtra:diff()} {HitsExtra:plural:weiteres Mal|weitere Male} Schaden zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|}",
+    "HEXAGHOST-REVERSAL.description": "Füge {Damage:diff()} Schaden zu.\nFalls die aktuelle Geisterflamme [gold]Angezündet[/gold] ist, trifft sie {HitCount:diff()} Mal und [gold]löscht[/gold] die Flamme.",
     "HEXAGHOST-REWIND.description": "Nimm {Cards:plural:eine Karte|{Cards:diff()} Karten} aus deinem [gold]Abwurfstapel[/gold] auf deine [gold]Hand[/gold].",
     "HEXAGHOST-REWIND.title": "Zurückspulen",
     "HEXAGHOST-SEAR.description": "Füge {Damage:diff()} Schaden zu.\n[afterlife]Wende[/afterlife] {SoulBurnPower:diff()} [afterlife]Seelenfeuer an.[/afterlife]",

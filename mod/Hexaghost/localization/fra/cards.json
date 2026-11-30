@@ -128,7 +128,7 @@
     "HEXAGHOST-RAIN_OF_EMBERS.description": "Infligez {Damage:diff()} dégâts X fois.\nAppliquez {WeakPower:diff()} de [gold]Faiblesse[/gold] X fois.",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "Pluie de Braises",
     "HEXAGHOST-REVERSAL.title": "Renversement",
-    "HEXAGHOST-REVERSAL.description": "Infligez {Damage:diff()} dégâts.\nSi le Feu Follet actuel est [gold]Enflammé[/gold], [gold]Éteignez-la[/gold] et infligez ces dégâts {HitsExtra:diff()} fois de plus.",
+    "HEXAGHOST-REVERSAL.description": "Infligez {Damage:diff()} dégâts.\nSi le Feu Follet actuel est [gold]Enflammé[/gold], infligez ces dégâts {HitCount:diff()} fois et [gold]Éteignez-la[/gold].",
     "HEXAGHOST-REWIND.description": "Placez {Cards:plural:une carte|{Cards:diff()} cartes} de votre [gold]Défausse[/gold] dans votre [gold]Main[/gold]. ",
     "HEXAGHOST-REWIND.title": "Rembobinage",
     "HEXAGHOST-SEAR.description": "Infligez {Damage:diff()} dégâts.\n[afterlife]Appliquez[/afterlife] {SoulBurnPower:diff()} de [afterlife]Calcination.[/afterlife]",
