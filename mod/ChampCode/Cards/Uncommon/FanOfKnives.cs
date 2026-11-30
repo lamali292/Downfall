@@ -22,7 +22,12 @@ public class FanOfKnives : ChampCardModel
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
         // One multi-hit attack (not a second CardAttack) so Vigor and Thumbscrew treat the extra hit as part of it.
-        var count = Owner.ShouldBerserkerComboTrigger ? DynamicVars.HitCountCompat.IntValue : 1;
+        var count = 1;
+        await ChampCmd.BerserkerCombo(cardPlay, () =>
+        {
+            count = DynamicVars.HitCountCompat.IntValue;
+            return Task.CompletedTask;
+        });
         await CommonActions.CardAttack(this, cardPlay, count).Execute(ctx);
     }
 }

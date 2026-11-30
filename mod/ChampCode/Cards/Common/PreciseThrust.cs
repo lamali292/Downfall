@@ -23,7 +23,12 @@ public class PreciseThrust : ChampCardModel
         // We have to use `hitCount` here instead of calling `CardAttack` another time
         // under ChampCmd.BerserkerCombo, because calling `CardAttack` twice
         // triggers `VigorPower` for the first time only.
-        var count = Owner.ShouldBerserkerComboTrigger ? DynamicVars.HitCountCompat.IntValue : 1;
+        var count = 1;
+        await ChampCmd.BerserkerCombo(cardPlay, () =>
+        {
+            count = DynamicVars.HitCountCompat.IntValue;
+            return Task.CompletedTask;
+        });
         await CommonActions.CardAttack(this, cardPlay, count).Execute(ctx);
         await ChampCmd.DefensiveCombo(cardPlay, () => CommonActions.CardBlock(this, cardPlay));
     }
