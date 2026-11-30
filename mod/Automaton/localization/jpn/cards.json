@@ -140,7 +140,7 @@
     "AUTOMATON-FORCE_PUSH.title": "フォースプッシュ",
     "AUTOMATON-FORCE_PUSH.description": "{Damage:diff()}ダメージを与える。\nカードを{Cards:diff()}枚引く。",
     "AUTOMATON-CLEAN_UP.title": "クリーンアップ",
-    "AUTOMATON-CLEAN_UP.description": "カードを{Cards:diff()}枚[gold]廃棄[/gold]する。\n{Damage:diff()}ダメージを与える。\n状態異常か[gold]呪い[/gold]を[gold]廃棄[/gold]した場合、再び{Damage:diff()}ダメージを与える。{InCombat:cond:\n(攻撃回数は{Hits:diff()}回)|}",
+    "AUTOMATON-CLEAN_UP.description": "カードを{Cards:diff()}枚[gold]廃棄[/gold]する。\n{Damage:diff()}ダメージを与える。\n状態異常か[gold]呪い[/gold]を[gold]廃棄[/gold]した場合、{HitCount:diff()}回ダメージを与える。",
     "AUTOMATON-VERIFY.title": "検証",
     "AUTOMATON-VERIFY.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\n[gold]捨て札[/gold]のカードを1枚[gold]格納[/gold]する。",
     "AUTOMATON-ERROR.title": "エラー",

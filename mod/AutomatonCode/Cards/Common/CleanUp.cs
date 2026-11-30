@@ -4,7 +4,6 @@ using Downfall.DownfallCode.Artists;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
-using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.Models;
 
@@ -18,14 +17,9 @@ public class CleanUp : AutomatonCardModel
         WithDamage(5, 2);
         WithTip(CardKeyword.Exhaust);
         WithCards(1);
-        WithCalculatedHitCountVar("Hits", 1, Calc);
-    }
-
-    // The card exhausted is only chosen on play, so the preview assumes the best case: a Status/Curse in hand
-    // that could be picked for the second hit.
-    private static decimal Calc(CardModel card, Creature? _)
-    {
-        return card.Owner.Hand.Any(c => c != card && IsJunk(c)) ? 1 : 0;
+        // Like the base game's Dismantle: the var is the conditional hit count ("hits twice"), so the text shows
+        // Thumbscrew's bonus on it. The card to exhaust is chosen on play, so there is no total to preview before.
+        WithHitCount(2);
     }
 
     private static bool IsJunk(CardModel card)
@@ -45,7 +39,7 @@ public class CleanUp : AutomatonCardModel
         if (card != null)
         {
             await CardCmd.Exhaust(ctx, card);
-            hitCount = IsJunk(card) ? 2 : 1;
+            hitCount = IsJunk(card) ? DynamicVars.HitCountCompat.IntValue : 1;
         }
 
         await CommonActions.CardAttack(this, cardPlay, hitCount).Execute(ctx);
