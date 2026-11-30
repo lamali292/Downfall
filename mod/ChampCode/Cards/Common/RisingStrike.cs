@@ -4,7 +4,9 @@ using Champ.ChampCode.CustomEnums;
 using Downfall.DownfallCode.Artists;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 
 namespace Champ.ChampCode.Cards.Common;
 
@@ -16,6 +18,12 @@ public class RisingStrike : ChampCardModel
         WithDamage(7, 3);
         WithTags(CardTag.Strike);
         WithTip(ChampTip.Finisher);
+        WithCalculatedHitCountVar("Hits", 1, Calc);
+    }
+
+    private static decimal Calc(CardModel card, Creature? _)
+    {
+        return card is { CombatState: not null } and RisingStrike { WasLastCardPlayedFinisher: true } ? 1 : 0;
     }
 
     protected override Artist Artist => Artist.Get<Opal>();
@@ -30,6 +38,7 @@ public class RisingStrike : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay).WithHitCount(WasLastCardPlayedFinisher ? 2 : 1).Execute(ctx);
+        var hits = (int)DynamicVars["Hits"].Calculate(cardPlay.Target);
+        await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }
