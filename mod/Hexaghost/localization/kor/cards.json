@@ -107,7 +107,7 @@
     "HEXAGHOST-RADIANT_REVERB.title": "잔광",
     "HEXAGHOST-RAIN_OF_EMBERS.title": "불씨의 비",
     "HEXAGHOST-REVERSAL.title": "반전",
-    "HEXAGHOST-REVERSAL.description": "피해를 {Damage:diff()} 줍니다.\n현재 유령불꽃이 [gold]점화[/gold]되어 있다면, [gold]소화[/gold]하고 피해를 {Repeat:diff()}번 더 줍니다.",
+    "HEXAGHOST-REVERSAL.description": "피해를 {Damage:diff()} 줍니다.\n현재 유령불꽃이 [gold]점화[/gold]되어 있다면, [gold]소화[/gold]하고 피해를 {HitsExtra:diff()}번 더 줍니다.",
     "HEXAGHOST-REWIND.description": "[gold]버린 카드 더미[/gold]에서 카드를 {Cards:diff()}장 [gold]손[/gold]으로 가져옵니다.",
     "HEXAGHOST-REWIND.title": "되감기",
     "HEXAGHOST-SEAR.description": "피해를 {Damage:diff()} 줍니다.\n[afterlife]영혼화상을[/afterlife] {SoulBurnPower:diff()} [afterlife]부여합니다.[/afterlife]",
