@@ -144,7 +144,7 @@
     "AUTOMATON-FORCE_PUSH.title": "Force-Push",
     "AUTOMATON-FORCE_PUSH.description": "Füge {Damage:diff()} Schaden zu.\nZiehe {Cards:diff()} Karten.",
     "AUTOMATON-CLEAN_UP.title": "Aufräumen",
-    "AUTOMATON-CLEAN_UP.description": "[gold]Erschöpfe[/gold] {Cards:diff()} {Cards:plural:Karte|Karten}.\nFüge {Damage:diff()} Schaden zu.\nFalls ein Status oder [gold]Fluch[/gold] [gold]Erschöpft[/gold] wurde, füge erneut {Damage:diff()} Schaden zu.",
+    "AUTOMATON-CLEAN_UP.description": "[gold]Erschöpfe[/gold] {Cards:diff()} {Cards:plural:Karte|Karten}.\nFüge {Damage:diff()} Schaden zu.\nFalls ein Status oder [gold]Fluch[/gold] [gold]Erschöpft[/gold] wurde, füge erneut {Damage:diff()} Schaden zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|}",
     "AUTOMATON-VERIFY.title": "Verifizieren",
     "AUTOMATON-VERIFY.description": "Erhalte {Block:diff()} [gold]Block[/gold].\n[gold]Lagere[/gold] eine Karte aus deinem [gold]Abwurfstapel[/gold].",
     "AUTOMATON-ERROR.title": "Fehler",
