@@ -122,7 +122,7 @@
     "CHAMP-PERFECTER_STRIKE.title": "Perfektionsschlag",
     "CHAMP-PILEDRIVER.description": "Füge {Damage:diff()} Schaden zu.\nWende {VulnerablePower:diff()} [gold]Verwundbar[/gold] an.\nWende {WeakPower:diff()} [gold]Schwach[/gold] an.",
     "CHAMP-PILEDRIVER.title": "Piledriver",
-    "CHAMP-PRECISE_THRUST.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Offensiv-Combo[/gold]: \nFüge {Damage:diff()} Schaden zu.\n[gold]Defensiv-Combo[/gold]: \nErhalte {Block:diff()} [gold]Block[/gold].",
+    "CHAMP-PRECISE_THRUST.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Offensiv-Combo[/gold]: \nTrifft {HitCount:choose(2):zweimal|{HitCount:diff()} Mal}.\n[gold]Defensiv-Combo[/gold]: \nErhalte {Block:diff()} [gold]Block[/gold].",
     "CHAMP-PRECISE_THRUST.title": "Präziser Stoß",
     "CHAMP-PREEMPTIVE_STRIKE.description": "Füge ALLEN Gegnern Schaden in Höhe deines [gold]Konters[/gold] zu. \nFalls du nicht in der [gold]Defensivhaltung[/gold] bist, verliere die Hälfte deines [gold]Konters[/gold].{InCombat:cond:\n(Füge {CalculatedDamage:diff()} Schaden zu)|}",
     "CHAMP-PREEMPTIVE_STRIKE.title": "Präventivschlag",

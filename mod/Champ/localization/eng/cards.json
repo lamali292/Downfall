@@ -123,7 +123,7 @@
   "CHAMP-PERFECTER_STRIKE.title": "Perfecter Strike",
   "CHAMP-PILEDRIVER.description": "Deal {Damage:diff()} damage.\nApply {VulnerablePower:diff()} [gold]Vulnerable[/gold].\nApply {WeakPower:diff()} [gold]Weak[/gold].",
   "CHAMP-PILEDRIVER.title": "Piledriver",
-  "CHAMP-PRECISE_THRUST.description": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nDeal {Damage:diff()} damage.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
+  "CHAMP-PRECISE_THRUST.description": "Deal {Damage:diff()} damage.\n[gold]Berserker Combo[/gold]: \nHits {HitCount:choose(2):twice|{HitCount:diff()} times}.\n[gold]Defensive Combo[/gold]: \nGain {Block:diff()} [gold]Block[/gold].",
   "CHAMP-PRECISE_THRUST.title": "Precise Thrust",
   "CHAMP-PREEMPTIVE_STRIKE.description": "Deal damage equal to your [gold]Counter[/gold] to ALL enemies. \nIf not in [gold]Defensive[/gold], lose half of your [gold]Counter[/gold].{InCombat:cond:\n(Deal {CalculatedDamage:diff()} damage)|}",
   "CHAMP-PREEMPTIVE_STRIKE.title": "Preemptive Strike",

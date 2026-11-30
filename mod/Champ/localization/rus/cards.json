@@ -122,7 +122,7 @@
     "CHAMP-PERFECTER_STRIKE.title": "Выверенный удар",
     "CHAMP-PILEDRIVER.description": "Наносит {Damage:diff()} урона.\nНакладывает {VulnerablePower:diff()} [gold]уязвимости[/gold] и {WeakPower:diff()} [gold]слабости[/gold].",
     "CHAMP-PILEDRIVER.title": "Кувалда",
-    "CHAMP-PRECISE_THRUST.description": "Наносит {Damage:diff()} урона.\n[gold]Комбо Берсерка[/gold]:\nНаносит {Damage:diff()} урона.\n[gold]Комбо Рыцаря[/gold]:\nДает {Block:diff()} [gold]защиты[/gold].",
+    "CHAMP-PRECISE_THRUST.description": "Наносит {Damage:diff()} урона.\n[gold]Комбо Берсерка[/gold]:\nНаносит урон {HitCount:choose(2):два раза|{HitCount:diff()} {HitCount:plural(ru):раз|раза|раз}}.\n[gold]Комбо Рыцаря[/gold]:\nДает {Block:diff()} [gold]защиты[/gold].",
     "CHAMP-PRECISE_THRUST.title": "Точный укол",
     "CHAMP-PREEMPTIVE_STRIKE.description": "Наносит урон, равный вашей [gold]Контратаке[/gold], ВСЕМ врагам.\nЕсли вы не в [gold]Стойке Рыцаря[/gold], отнимает половину вашей [gold]Контратаки[/gold].{InCombat:cond:\n(Наносит {CalculatedDamage:diff()} урона)|}",
     "CHAMP-PREEMPTIVE_STRIKE.title": "Удар на упреждение",

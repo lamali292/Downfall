@@ -100,7 +100,7 @@
     "CHAMP-PERFECTER_STRIKE.title": "완벽한 타격",
     "CHAMP-PILEDRIVER.description": "{Damage:diff()} 피해를 줍니다.\n{VulnerablePower:diff()} [gold]취약[/gold]을 적용합니다.\n{WeakPower:diff()} [gold]약화[/gold]를 적용합니다.",
     "CHAMP-PILEDRIVER.title": "파일드라이버",
-    "CHAMP-PRECISE_THRUST.description": "{Damage:diff()} 피해를 줍니다.\n[gold]광란 연계[/gold]: \n{Damage:diff()} 피해를 줍니다.\n[gold]철벽 연계[/gold]: \n{Block:diff()} [gold]방어도[/gold]를 얻습니다.",
+    "CHAMP-PRECISE_THRUST.description": "{Damage:diff()} 피해를 줍니다.\n[gold]광란 연계[/gold]: \n{HitCount:choose(2):2번|{HitCount:diff()}번} 적중합니다.\n[gold]철벽 연계[/gold]: \n{Block:diff()} [gold]방어도[/gold]를 얻습니다.",
     "CHAMP-PRECISE_THRUST.title": "정밀 찌르기",
     "CHAMP-PREEMPTIVE_STRIKE.description": "모든 적에게 내 [gold]반격[/gold] 수치만큼 피해를 줍니다.\n[gold]철벽[/gold] 태세가 아니라면, 내 [gold]반격[/gold] 수치의 절반을 잃습니다.{InCombat:cond:\n({CalculatedDamage:diff()} 피해를 줌)|}",
     "CHAMP-PREEMPTIVE_STRIKE.title": "선제 타격",
