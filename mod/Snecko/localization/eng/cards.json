@@ -81,7 +81,7 @@
   "SNECKO-MUD_SHIELD.title": "Mud Shield",
   "SNECKO-NOPE.description": "Gain {Block:diff()} [gold]Block[/gold].\n[gold]Exhaust[/gold] a card.\nIf it had a color, gain a random card of the same class.",
   "SNECKO-NOPE.title": "Nope",
-  "SNECKO-OTHERWORLDLY_SLASH.description": "Deal {Damage:diff()} damage.\nIf you played an [gold]Offclass[/gold] card this turn, deal {Damage:diff()} damage again.{InCombat:cond:|\n[gold]Gift[/gold]: Common.}",
+  "SNECKO-OTHERWORLDLY_SLASH.description": "Deal {Damage:diff()} damage.\nIf you played an [gold]Offclass[/gold] card this turn, deal {Damage:diff()} damage again.{InCombat:cond:\n(Hits {Hits:diff()} {Hits:pplural:time|times})|\n[gold]Gift[/gold]: Common.}",
   "SNECKO-OTHERWORLDLY_SLASH.title": "Otherworldly Slash",
   "SNECKO-OVERWHELMING.description": "The first time you play an [gold]Offclass[/gold] card each turn, draw a card.",
   "SNECKO-OVERWHELMING.title": "Overwhelming",

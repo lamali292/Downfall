@@ -3,7 +3,9 @@ using Downfall.DownfallCode.Commands;
 using Downfall.DownfallCode.CustomEnums;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 using Snecko.SneckoCode.Core;
 using Snecko.SneckoCode.Interfaces;
 
@@ -20,8 +22,13 @@ public class OtherworldlySlash : SneckoCardModel, IHasGift
         });
         WithTip(DownfallTip.Offclass);
         WithDamage(7, 2);
+        WithCalculatedHitCountVar("Hits", 1, Calc);
     }
 
+    private static decimal Calc(CardModel card, Creature? _)
+    {
+        return card is { CombatState: not null } and OtherworldlySlash { PlayedOffClassThisTurn: true } ? 1 : 0;
+    }
 
     protected override bool ShouldGlowGoldInternal => PlayedOffClassThisTurn;
 
@@ -32,9 +39,7 @@ public class OtherworldlySlash : SneckoCardModel, IHasGift
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        if (PlayedOffClassThisTurn)
-            await CommonActions.CardAttack(this, cardPlay, 2).Execute(ctx);
-        else
-            await CommonActions.CardAttack(this, cardPlay).Execute(ctx);
+        var hits = (int)DynamicVars["Hits"].Calculate(cardPlay.Target);
+        await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }

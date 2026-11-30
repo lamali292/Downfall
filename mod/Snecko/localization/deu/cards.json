@@ -81,7 +81,7 @@
     "SNECKO-MUD_SHIELD.title": "Irrlichtschild",
     "SNECKO-NOPE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\n[gold]Erschöpfe[/gold] eine Karte.\nFalls sie eine Farbe hatte, erhalte eine zufällige Karte derselben Klasse.",
     "SNECKO-NOPE.title": "Transformation",
-    "SNECKO-OTHERWORLDLY_SLASH.description": "Füge {Damage:diff()} Schaden zu.\nFalls du in diesem Zug eine [gold]Fremde[/gold] Karte gespielt hast, füge erneut {Damage:diff()} Schaden zu.{InCombat:cond:|\n[gold]Extra[/gold]: Gewöhnlich.}",
+    "SNECKO-OTHERWORLDLY_SLASH.description": "Füge {Damage:diff()} Schaden zu.\nFalls du in diesem Zug eine [gold]Fremde[/gold] Karte gespielt hast, füge erneut {Damage:diff()} Schaden zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|\n[gold]Extra[/gold]: Gewöhnlich.}",
     "SNECKO-OTHERWORLDLY_SLASH.title": "Exotischer Hieb",
     "SNECKO-OVERWHELMING.description": "Wenn du in einem Zug zum ersten Mal eine [gold]Fremde[/gold] Karte spielst, ziehe eine Karte.",
     "SNECKO-OVERWHELMING.title": "Überläufer",
