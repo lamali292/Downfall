@@ -45,7 +45,7 @@
     "GUARDIAN-GEM_FINDER.title": "Искатель cамоцветов",
     "GUARDIAN-GIGA_BEAM.description": "Наносит {Damage:diff()} урона ВСЕМ врагам.\n[gold]Сила[/gold] влияет на эту карту {StrengthEffect:diff()} {StrengthEffect:plural(ru):раз|раза|раз}.\nВы пропускаете следующий ход.",
     "GUARDIAN-GIGA_BEAM.title": "Гига-луч",
-    "GUARDIAN-GUARDIAN_WHIRL.description": "Наносит {Damage:diff()} урона ВСЕМ врагам дважды.\nЕсли у вас не менее {Threshold:diff()} [gold]защиты[/gold], наносит урон еще 2 раза.",
+    "GUARDIAN-GUARDIAN_WHIRL.description": "Наносит {Damage:diff()} урона ВСЕМ врагам дважды.\nЕсли у вас не менее {Threshold:diff()} [gold]защиты[/gold], наносит урон еще {HitsExtra:diff()} {HitsExtra:plural(ru):раз|раза|раз}.{InCombat:cond:\n(Наносит урон {Hits:diff()} {Hits:plural(ru):раз|раза|раз})|}",
     "GUARDIAN-GUARDIAN_WHIRL.title": "Вихрь Стража",
     "GUARDIAN-HARDEN.description": "Дает {PlatingPower:diff()} [gold]панциря[/gold].\n[gold]Тик[/gold]: дает {ThornsPower:diff()} [gold]{ThornsPower:plural(ru):шип|шипа|шипов}[/gold].",
     "GUARDIAN-HARDEN.title": "Затвердевание",

@@ -45,7 +45,7 @@
     "GUARDIAN-GEM_FINDER.title": "ジェム探査",
     "GUARDIAN-GIGA_BEAM.description": "すべての敵に{Damage:diff()}ダメージを与える。\nこのカードには[gold]筋力[/gold]の効果が{StrengthEffect:diff()}回適用される。\n次のあなたのターンはスキップされる。",
     "GUARDIAN-GIGA_BEAM.title": "ギガビーム",
-    "GUARDIAN-GUARDIAN_WHIRL.description": "すべての敵に{Damage:diff()}ダメージを2回与える。\n[gold]ブロック[/gold]値が{Threshold:diff()}以上の場合、追加で2回攻撃する。",
+    "GUARDIAN-GUARDIAN_WHIRL.description": "すべての敵に{Damage:diff()}ダメージを2回与える。\n[gold]ブロック[/gold]値が{Threshold:diff()}以上の場合、追加で{HitsExtra:diff()}回攻撃する。{InCombat:cond:\n(攻撃回数は{Hits:diff()}回)|}",
     "GUARDIAN-GUARDIAN_WHIRL.title": "旋風刃",
     "GUARDIAN-HARDEN.description": "[gold]プレート[/gold]{PlatingPower:diff()}を得る。\n[gold]ティック[/gold]：[gold]トゲ[/gold]{ThornsPower:diff()}を得る。",
     "GUARDIAN-HARDEN.title": "硬化",

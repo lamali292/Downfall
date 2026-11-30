@@ -45,7 +45,7 @@
     "GUARDIAN-GEM_FINDER.title": "Juwelendetektor",
     "GUARDIAN-GIGA_BEAM.description": "Füge ALLEN Gegnern {Damage:diff()} Schaden zu.\n[gold]Stärke[/gold] wirkt {StrengthEffect:diff()} Mal auf diese Karte.\nÜberspringe deinen nächsten Zug.",
     "GUARDIAN-GIGA_BEAM.title": "Gigastrahl",
-    "GUARDIAN-GUARDIAN_WHIRL.description": "Füge ALLEN Gegnern zweimal {Damage:diff()} Schaden zu.\nFalls du {Threshold:diff()} oder mehr [gold]Block[/gold] hast, füge noch 2 Mal Schaden zu.",
+    "GUARDIAN-GUARDIAN_WHIRL.description": "Füge ALLEN Gegnern zweimal {Damage:diff()} Schaden zu.\nFalls du {Threshold:diff()} oder mehr [gold]Block[/gold] hast, füge noch {HitsExtra:diff()} Mal Schaden zu.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:pplural:Mal|Mal})|}",
     "GUARDIAN-GUARDIAN_WHIRL.title": "Wächter-Wirbel",
     "GUARDIAN-HARDEN.description": "Erhalte {PlatingPower:diff()} [gold]Panzerung[/gold].\n[gold]Tick[/gold]: Erhalte {ThornsPower:diff()} [gold]Stacheln[/gold].",
     "GUARDIAN-HARDEN.title": "Erhärten",
