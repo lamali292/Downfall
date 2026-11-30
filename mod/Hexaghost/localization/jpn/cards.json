@@ -27,7 +27,7 @@
     "HEXAGHOST-CATCH_UP.title": "挽回",
     "HEXAGHOST-CAUTERIZE.title": "焼灼",
     "HEXAGHOST-CAUTERIZE.description": "{Damage:diff()}ダメージをX回与える。\n与えたダメージに等しい[gold]ソウルバーン[/gold]を付与する。",
-    "HEXAGHOST-CHARGED_BARRAGE.description": "[gold]ソウルバーン[/gold]{SoulBurnPower:diff()}を付与する。\n[gold]発火状態[/gold]のゴーストフレイム1つにつき繰り返す。{InCombat:cond:\n({Ignited:diff()}回付与する)|}",
+    "HEXAGHOST-CHARGED_BARRAGE.description": "[gold]ソウルバーン[/gold]{SoulBurnPower:diff()}を付与する。\n[gold]発火状態[/gold]のゴーストフレイム1つにつき、1回繰り返す。{InCombat:cond:\n({Ignited:diff()}回付与する)|}",
     "HEXAGHOST-CHARGED_BARRAGE.title": "弾幕発射",
     "HEXAGHOST-DEFEND_HEXAGHOST.description": "{Block:diff()}[gold]ブロック[/gold]を得る。",
     "HEXAGHOST-DEFEND_HEXAGHOST.title": "防御",
