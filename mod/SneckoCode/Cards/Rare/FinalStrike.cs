@@ -20,7 +20,7 @@ public class FinalStrike : SneckoCardModel, IHasGift
         });
         WithTags(CardTag.Strike);
         WithDamage(6, 3);
-        WithCalculatedVar("UniqueStrikesPlayed", 0, UniqueStrikesPlayed);
+        WithCalculatedHitCountVar("UniqueStrikesPlayed", 0, UniqueStrikesPlayed);
     }
 
     public Gift? Gift { get; set; }

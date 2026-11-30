@@ -21,7 +21,7 @@ public class ComboString : SneckoCardModel, IHasGift
             Rarity = CardRarity.Uncommon
         });
         WithDamage(7, 2);
-        WithCalculatedVar("Repeat", 0, CalcDamage);
+        WithCalculatedHitCountVar("Repeat", 0, CalcDamage);
         WithTip(DownfallTip.Offclass);
     }
 
