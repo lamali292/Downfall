@@ -70,7 +70,7 @@
     "CHAMP-FACE_SLAP.title": "平手打ち",
     "CHAMP-FANCY_FOOTWORK.description": "現在と別の[gold]スタンス[/gold]に入る。\nこのターン、次に[gold]フィニッシャー[/gold]をプレイした時、すべての敵に{FancyFootworkPower:diff()}ダメージを与える。",
     "CHAMP-FANCY_FOOTWORK.title": "派手なフットワーク",
-    "CHAMP-FAN_OF_KNIVES.description": "すべての敵に{Damage:diff()}ダメージを与える。\n[gold]狂化コンボ[/gold]：\n2回攻撃になる。",
+    "CHAMP-FAN_OF_KNIVES.description": "すべての敵に{Damage:diff()}ダメージを与える。\n[gold]狂化コンボ[/gold]：\n{HitCount:diff()}回攻撃になる。",
     "CHAMP-FAN_OF_KNIVES.title": "扇形投擲",
     "CHAMP-FLASH_STRIKE.description": "{Damage:diff()}ダメージを与える。\n[gold]守護コンボ[/gold]：\n[gold]カウンター[/gold]{CounterPower:diff()}を得る。",
     "CHAMP-FLASH_STRIKE.title": "フラッシュストライク",
