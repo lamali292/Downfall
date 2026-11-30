@@ -90,11 +90,22 @@ public abstract class DownfallCardModel
     protected ConstructedCardModel WithCalculatedHitCountVar(string name, int baseVal,
         Func<CardModel, Creature?, decimal> bonus, int upgrade = 0, int bonusUpgrade = 0)
     {
+        return WithCalculatedHitCountVar(name, baseVal, 1, bonus, upgrade, bonusUpgrade);
+    }
+
+    /// <summary>
+    ///     Hit count = baseVal + (multVal * mult), like BaseLib's <c>WithCalculatedDamage(baseVal, multVal, mult)</c>.
+    ///     <paramref name="multVal"/> is kept in the "&lt;name&gt;Extra" var (e.g. <c>{HitsExtra}</c>), so a card whose
+    ///     condition adds a fixed number of hits has <paramref name="mult"/> return 1 or 0 and no extra var of its own.
+    /// </summary>
+    protected ConstructedCardModel WithCalculatedHitCountVar(string name, int baseVal, int multVal,
+        Func<CardModel, Creature?, decimal> mult, int upgrade = 0, int bonusUpgrade = 0)
+    {
         var hits = new DownfallCalculatedHitCountVar(name);
-        hits.WithMultiplier(bonus);
+        hits.WithMultiplier(mult);
         return WithVars(
             new DynamicVar($"{name}Base", baseVal).WithUpgrade(upgrade),
-            new DynamicVar($"{name}Extra", 1).WithUpgrade(bonusUpgrade),
+            new DynamicVar($"{name}Extra", multVal).WithUpgrade(bonusUpgrade),
             hits);
     }
 
