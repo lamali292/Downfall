@@ -81,7 +81,7 @@
     "SNECKO-MUD_SHIELD.title": "マッドシールド",
     "SNECKO-NOPE.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nカードを1枚[gold]廃棄[/gold]する。\nそれが色を持っていた場合、同じクラスのランダムなカードを1枚[gold]手札[/gold]に加える。",
     "SNECKO-NOPE.title": "これじゃない",
-    "SNECKO-OTHERWORLDLY_SLASH.description": "{Damage:diff()}ダメージを与える。\nこのターンに[gold]他クラス[/gold]カードをプレイしていた場合、{HitCount:diff()}回ダメージを与える。{InCombat:cond:|\n[gold]ギフト[/gold]：コモン。}",
+    "SNECKO-OTHERWORLDLY_SLASH.description": "{Damage:diff()}ダメージを与える。\nこのターンに[gold]他クラス[/gold]カードをプレイしていた場合、{HitCount:diff()}回攻撃する。{InCombat:cond:|\n[gold]ギフト[/gold]：コモン。}",
     "SNECKO-OTHERWORLDLY_SLASH.title": "異次元スラッシュ",
     "SNECKO-OVERWHELMING.description": "毎ターン最初に[gold]他クラス[/gold]カードをプレイした時、カードを1枚引く。",
     "SNECKO-OVERWHELMING.title": "圧倒",
