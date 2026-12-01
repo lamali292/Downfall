@@ -7,5 +7,6 @@
     "HERMIT-STRIKE.title": "Schlag",
     "HERMIT-STRIKE.description": "Karten, die „Schlag“ enthalten.",
     "HERMIT-CONCENTRATE.title": "Konzentrieren",
-    "HERMIT-CONCENTRATE.description": "Die nächste [gold]Volltreffer[/gold]-Karte, die in diesem Zug gespielt wird, löst ihren Effekt unabhängig von ihrer Position aus."
+    "HERMIT-CONCENTRATE.description": "Die nächste [gold]Volltreffer[/gold]-Karte, die in diesem Zug gespielt wird, löst ihren Effekt unabhängig von ihrer Position aus.",
+    "HERMIT-BOUNTY.description": "Normaler Gegner: [blue]20[/blue] Gold.\nElite-Gegner: [blue]40[/blue] Gold.\nBoss: [blue]100[/blue] Gold."
 }

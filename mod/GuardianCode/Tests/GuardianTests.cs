@@ -257,8 +257,8 @@ public class GuardianTests
         var reference = (RefractedBeam)await ctx.AddCardToHand<RefractedBeam>();
         CardCmd.Upgrade(reference);
 
-        Assert.AreEqual(reference.DynamicVars.Repeat.IntValue, card.DynamicVars.Repeat.IntValue,
-            "The downgraded card's Repeat value should match a genuinely-once-upgraded card's, not be stale.");
+        Assert.AreEqual(reference.DynamicVars.HitCountCompat.IntValue, card.DynamicVars.HitCountCompat.IntValue,
+            "The downgraded card's hit count should match a genuinely-once-upgraded card's, not be stale.");
         Assert.AreEqual(reference.GemSlots, card.GemSlots,
             "The downgraded card's GemSlots should match a genuinely-once-upgraded card's, not be stale.");
     }

@@ -1,3 +1,15 @@
 {
-    "DOWNFALL-PLAQUE": "{original} | {type}"
+    "DOWNFALL-PLAQUE": "{original} | {type}",
+    "DOWNFALL-FILTER_RARITY_COMMON": "Gewöhnlich",
+    "DOWNFALL-FILTER_RARITY_RARE": "Selten",
+    "DOWNFALL-FILTER_RARITY_SHOP": "Laden",
+    "DOWNFALL-FILTER_RARITY_STARTER": "Start",
+    "DOWNFALL-FILTER_RARITY_UNCOMMON": "Ungewöhnlich",
+    "DOWNFALL-LIBRARY_SINGLEPLAYER_CARDS": "Einzelspieler-Karten",
+    "DOWNFALL-POTION_POOL_OTHER": "Alle anderen Tränke.",
+    "DOWNFALL-POTION_POOL_SHARED": "Tränke, die alle Charaktere gemeinsam haben.",
+    "DOWNFALL-POTION_POOL_SPECIAL": "Tränke, die über Ereignisse erhalten oder auf andere Weisen erschaffen werden.",
+    "DOWNFALL-RELIC_POOL_EVENT": "Relikte, die über Ereignisse erhalten werden.",
+    "DOWNFALL-RELIC_POOL_OTHER": "Alle anderen Relikte.",
+    "DOWNFALL-RELIC_POOL_SHARED": "Relikte, die alle Charaktere gemeinsam haben."
 }

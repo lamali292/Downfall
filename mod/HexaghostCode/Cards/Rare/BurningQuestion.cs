@@ -1,3 +1,4 @@
+using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Powers;
 using Hexaghost.HexaghostCode.Core;
@@ -24,6 +25,8 @@ public class BurningQuestion : HexaghostCardModel
 
     public override bool CanBeGeneratedInCombat => false;
 
+    public override bool IsAllowedInBlitz => false;
+
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
         CardModel[] choices =
@@ -34,7 +37,7 @@ public class BurningQuestion : HexaghostCardModel
         ];
         if (IsUpgraded)
             foreach (var cardModel in choices)
-                cardModel.UpgradeInternal();
+                cardModel.UpgradeInternalCompat();
 
         var chosen = await CardSelectCmd.FromChooseACardScreen(ctx, choices, Owner);
         if (chosen is not BurningQuestionChoiceBase choice) return;

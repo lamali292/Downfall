@@ -47,7 +47,7 @@ public static class SneckoCmd
         var cards = CardFactory.CreateForReward(player, amount, options).Select(e => e.Card).ToList();
         if (gift.IsUpgraded)
             foreach (var card in cards)
-                card.UpgradeInternal();
+                card.UpgradeInternalCompat();
 
         var cardReward = GameApiCompat.CreateCardReward(cards, CardCreationSource.Other, player, options);
         // Gold is its own reward so it can be taken without picking a card (and vice versa).

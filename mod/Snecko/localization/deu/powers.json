@@ -72,5 +72,9 @@
     "SNECKO-MUDDY_POWER.title": "Matschig",
     "SNECKO-MUDDY_POWER.description": "Zu Beginn deines nächsten Zuges [gold]irre[/gold] deine [gold]Hand[/gold].",
     "SNECKO-VENOMOLOGY_POWER.title": "Toxinologie",
-    "SNECKO-MUDDY_POWER.smartDescription": "Zu Beginn {Amount:plural:deines nächsten Zuges|deiner nächsten [blue]{}[/blue] Züge} [gold]irre[/gold] deine [gold]Hand[/gold]."
+    "SNECKO-MUDDY_POWER.smartDescription": "Zu Beginn {Amount:plural:deines nächsten Zuges|deiner nächsten [blue]{}[/blue] Züge} [gold]irre[/gold] deine [gold]Hand[/gold].",
+    "SNECKO-SAVE_FOR_LATER_POWER.description": "Am Ende dieses Zuges darfst du eine Karte [gold]behalten[/gold].",
+    "SNECKO-SAVE_FOR_LATER_POWER.smartDescription": "Am Ende dieses Zuges darfst du {Amount:plural:eine Karte|bis zu [blue]{Amount}[/blue] Karten} [gold]behalten[/gold].",
+    "SNECKO-VENOMOLOGY_POWER.description": "Immer wenn du in diesem Zug ungeblockten Angriffsschaden zufügst, wende [gold]Toxin[/gold] an.",
+    "SNECKO-VENOMOLOGY_POWER.smartDescription": "Immer wenn du in diesem Zug ungeblockten Angriffsschaden zufügst, wende [blue]{Amount}[/blue] [gold]Toxin[/gold] an."
 }

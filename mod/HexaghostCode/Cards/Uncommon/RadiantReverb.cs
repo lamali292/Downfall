@@ -11,10 +11,10 @@ namespace Hexaghost.HexaghostCode.Cards.Uncommon;
 [Pool(typeof(HexaghostCardPool))]
 public class RadiantReverb : HexaghostCardModel
 {
-    public RadiantReverb() : base(2, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
+    public RadiantReverb() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
-        WithDamage(14, 4);
-        WithPower<RadiantReverbPower>(4, 2, false);
+        WithDamage(7, 2);
+        WithPower<RadiantReverbPower>(2, 1, false);
         WithTip<IntensityPower>();
     }
 

@@ -129,7 +129,6 @@
     "SNECKO-TRASH_CAN.description": "Du darfst am Ende deines Zuges eine Karte [gold]erschöpfen[/gold].",
     "SNECKO-TRASH_CAN.title": "Mülleimer",
     "SNECKO-TRASH_TO_TREASURE.description": "Erhalte {Block:diff()} [gold]Block[/gold].\n[gold]Erschöpfe[/gold] eine Karte.\nErhalte {energyPrefix:energyIcons(1)} in Höhe ihrer Kosten.",
-    "SNECKO-TRASH_TO_TREASURE.title": "Schrott zu Schätzen",
     "SNECKO-TSUNAMI.description": "Immer wenn du [gold]Überschuss[/gold] aktivierst, erhalte {TsunamiPower:diff()} [gold]Block[/gold].",
     "SNECKO-TSUNAMI.title": "Tsunami",
     "SNECKO-TYPHOON_FANG.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Überschuss[/gold]: Immer wenn du in diesem Zug [gold]Überschuss[/gold] aktivierst, spiele eine Kopie dieser Karte.",
@@ -180,5 +179,16 @@
     "SNECKO-TOXIC_BITE.description": "Füge {Damage:diff()} Schaden zu.\nWende {VenomPower:diff()} [gold]Toxin[/gold] an.{InCombat:cond:|\n[gold]Extra[/gold]: Gewöhnlicher Debuff.}",
     "SNECKO-MUDDY.title": "Matschig",
     "SNECKO-MUDDY.description": "Wähle einen Mitspieler.\nZu Beginn seines nächsten Zuges zieht er {DrawCardsNextTurnPower:diff()} Karten mehr und [gold]irrt[/gold] seine [gold]Hand[/gold].",
-    "SNECKO-VENOMOLOGY.title": "Toxinologie"
+    "SNECKO-VENOMOLOGY.title": "Toxinologie",
+    "SNECKO-AMASS.description": "Erhalte {CalculatedBlock:diff()} [gold]Block[/gold].\nErhalte zusätzlichen [gold]Block[/gold] in Höhe der gesamten {energyPrefix:energyIcons(1)}-Kosten der anderen Karten auf deiner [gold]Hand[/gold].",
+    "SNECKO-BLUNDERBUS.description": "Füge ALLEN Gegnern {Damage:diff()} Schaden zu.\nWiederhole dies für jede andere Karte auf deiner [gold]Hand[/gold], die {Energy:energyIcons()} oder mehr kostet.{InCombat:cond:\n(Trifft {Hits:diff()} {Hits:plural:Mal|Mal})|}",
+    "SNECKO-DEFENSIVE_FLAIR.description": "Erhalte {CalculatedBlock:diff()} [gold]Block[/gold].\nErhalte {CalculationExtra:diff()} [gold]Block[/gold] mehr für jede andere [gold]Fremde[/gold] Karte auf deiner [gold]Hand[/gold].{InCombat:cond:|\n[gold]Extra[/gold]: Ungewöhnlich.}",
+    "SNECKO-LUCKY_BREAK.description": "Erhalte {Block:diff()} [gold]Block[/gold].\nZiehe {Cards:plural:eine Karte|{Cards:diff()} Karten} für jede andere Karte auf deiner [gold]Hand[/gold], die {Energy:energyIcons()} oder mehr kostet.{InCombat:cond:\n(Zieht {Draws:diff()} {Draws:plural:Karte|Karten})|}",
+    "SNECKO-SAVE_FOR_LATER.description": "Füge {Damage:diff()} Schaden zu.\nAm Ende dieses Zuges darfst du {SaveForLaterPower:plural:eine Karte|bis zu {SaveForLaterPower:diff()} Karten} [gold]behalten[/gold].",
+    "SNECKO-SERPENTSCALE.description": "Füge {Damage:diff()} Schaden zu.\nErhalte {PlatingPower:diff()} [gold]Panzerung[/gold].\n[gold]Überschuss[/gold]: Erhalte {Additional:diff()} mehr [gold]Panzerung[/gold].",
+    "SNECKO-SOUL_DRAW.description": "Erhalte {Cards:diff()} zufällige [gold]Fremde[/gold] {Cards:plural:Karte|Karten} auf deine [gold]Hand[/gold].\nSie erhalten [gold]Behalten[/gold].",
+    "SNECKO-TOOTH_AND_CLAW.description": "Füge {Damage:diff()} Schaden zu.\nErhalte für jede unterschiedliche Farbe auf deiner [gold]Hand[/gold] ein [gold]Messer{IfUpgraded:show:+|}[/gold] auf deine [gold]Hand[/gold].{InCombat:cond:\n(Erhält {Shivs:diff()} {Shivs:plural:Messer|Messer})|\n[gold]Extra[/gold]: Ungewöhnlich.}",
+    "SNECKO-TOOTH_AND_CLAW.title": "Zahn und Klaue",
+    "SNECKO-TRASH_TO_TREASURE.title": "Upcycling",
+    "SNECKO-VENOMOLOGY.description": "Wähle einen anderen Spieler.\nImmer wenn seine Angriffe in diesem Zug ungeblockten Schaden zufügen, wendet er {VenomologyPower:diff()} [gold]Toxin[/gold] an."
 }

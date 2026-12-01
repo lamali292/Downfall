@@ -13,7 +13,7 @@ public sealed class Desperado : HermitCardModel
 {
     public Desperado() : base(1, CardType.Attack, CardRarity.Uncommon, TargetType.AnyEnemy)
     {
-        WithDamage(10, 2);
+        WithDamage(10, 3);
         WithVar("PlayCountMultiplier", 1);
         WithVar("CostIncrease", 1);
     }

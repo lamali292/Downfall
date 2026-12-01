@@ -1,3 +1,4 @@
+using Downfall.DownfallCode.Compatibility;
 using Automaton.AutomatonCode.Cards.Basic;
 using Automaton.AutomatonCode.Cards.Common;
 using Automaton.AutomatonCode.Cards.Rare;
@@ -237,7 +238,7 @@ public class AutomatonTests
         Assert.IsTrue(!beforeUpgrade.Contains("[green]"),
             "A non-upgraded card's Compile line should not be colored.");
 
-        card.UpgradeInternal();
+        card.UpgradeInternalCompat();
         var afterUpgrade = new StrengthCompile().GetDescription(card, false).GetFormattedText();
         Assert.IsTrue(afterUpgrade.Contains("[green]"),
             "Compile's Strength value should be colored green when viewing the card's upgraded (UG) version.");

@@ -1,4 +1,4 @@
-using BaseLib.Utils;
+﻿using BaseLib.Utils;
 using Downfall.DownfallCode.Artists;
 using Hexaghost.HexaghostCode.Core;
 using Hexaghost.HexaghostCode.Interfaces;
@@ -25,12 +25,12 @@ public class PowerFromBeyond : HexaghostCardModel, IHasAfterlifeEffect
     public async Task AfterlifeEffect(PlayerChoiceContext ctx, CardPlay? cardPlay, bool wasExhausted,
         bool causedByEthereal)
     {
-        await CommonActions.CardBlock(this, cardPlay);
+        await CommonActions.ApplySelf<EnergyNextTurnPower>(ctx, this);
     }
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
+        await CommonActions.CardBlock(this, cardPlay);
         await AfterlifeEffect(ctx, cardPlay, false, false);
-        await CommonActions.ApplySelf<EnergyNextTurnPower>(ctx, this);
     }
 }

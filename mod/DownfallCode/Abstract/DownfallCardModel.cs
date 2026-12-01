@@ -3,6 +3,7 @@ using BaseLib.Cards.Variables;
 using BaseLib.Extensions;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Artists;
+using Downfall.DownfallCode.Compatibility;
 using Downfall.DownfallCode.DynamicVars;
 using Downfall.DownfallCode.Utils;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -98,12 +99,13 @@ public abstract class DownfallCardModel
     }
 
     /// <summary>
-    ///     The "Repeat" variable, used as the attack's hit count: like <c>WithRepeat</c>, but the previewed value includes
+    ///     The attack's hit count ("HitCount"): the previewed value includes
     ///     hit-count modifiers such as Thumbscrew.
+    ///     Pass <paramref name="name"/> to use a different variable name than "HitCount".
     /// </summary>
-    protected ConstructedCardModel WithHitCount(int baseVal, int upgradeVal = 0)
+    protected ConstructedCardModel WithHitCount(int baseVal, int upgradeVal = 0, string name = DownfallHitCountVar.DefaultName)
     {
-        return WithVar(new DownfallHitCountVar(baseVal).WithUpgrade(upgradeVal));
+        return WithVar(new DownfallHitCountVar(name, baseVal).WithUpgrade(upgradeVal));
     }
 
     protected ConstructedCardModel WithHpLoss(int baseVal, int upgrade = 0)
@@ -145,13 +147,33 @@ public abstract class DownfallCardModel
         }));
     }
 
+    /// <summary>
+    ///     Adds a CardTip for a card that is shown upgraded once this card is upgraded. Replaces BaseLib's
+    ///     <c>WithUpgradingCardTip</c> (non-virtual, hence <c>new</c>): BaseLib's calls <c>UpgradeInternal</c>
+    ///     directly, whose signature differs between the main and beta game builds, so ours goes through
+    ///     <see cref="GameApiCompat.UpgradeInternalCompat"/>.
+    /// </summary>
+    /// <param name="modifyTipCard">Receives the preview card and this card before the tip is generated.</param>
+    protected new ConstructedCardModel WithUpgradingCardTip<T>(
+        Action<T, CardModel>? modifyTipCard = null)
+        where T : CardModel
+    {
+        return WithTip(new TooltipSource(card =>
+        {
+            var tipCard = ModelDb.Card<T>().ToMutable();
+            if (card.IsUpgraded) tipCard.UpgradeInternalCompat();
+            if (tipCard is T preview) modifyTipCard?.Invoke(preview, card);
+            return HoverTipFactory.FromCard(tipCard);
+        }));
+    }
+
     protected ConstructedCardModel WithUpgradedCardTip<T>(
         Action<T, CardModel>? modifyTipCard = null)
         where T : CardModel
     {
         return WithCardTip<T>((hoverCard, card) =>
         {
-            hoverCard.UpgradeInternal();
+            hoverCard.UpgradeInternalCompat();
             modifyTipCard?.Invoke(hoverCard, card);
         });
     }

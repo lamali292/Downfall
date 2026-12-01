@@ -428,7 +428,7 @@ public class SneckoTests
         var grown = boulder.DynamicVars.Block.BaseValue;
         Assert.IsTrue(grown > start, "Playing Dice Boulder should raise its Block.");
 
-        boulder.DowngradeInternal();
+        CardCmd.Downgrade(boulder);
 
         Assert.AreEqual(grown, boulder.DynamicVars.Block.BaseValue, "A downgrade must not wipe Dice Boulder's growth.");
     }

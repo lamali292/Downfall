@@ -1,3 +1,4 @@
+using Downfall.DownfallCode.Compatibility;
 using BaseLib.Patches.Content;
 using Downfall.DownfallCode.Events;
 using Downfall.DownfallCode.Utils;
@@ -61,7 +62,7 @@ public class DownfallCardCmd
     {
         creator ??= player;
         var card = (T)player.Creature.CombatState!.CreateCard(ModelDb.Card<T>(), player);
-        if (upgraded) card.UpgradeInternal();
+        if (upgraded) card.UpgradeInternalCompat();
         action?.Invoke(card);
         var result = await CardPileCmd.AddGeneratedCardToCombat(card, pileType, creator, position);
         if (result.success && !skipAnimation && pileType != PileType.Hand)
@@ -87,7 +88,7 @@ public class DownfallCardCmd
         for (var i = 0; i < count; i++)
         {
             var card = (T)player.Creature.CombatState!.CreateCard(model, player);
-            if (upgraded) card.UpgradeInternal();
+            if (upgraded) card.UpgradeInternalCompat();
             action?.Invoke(card);
             cardInstances.Add(card);
         }

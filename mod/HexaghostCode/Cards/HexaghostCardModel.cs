@@ -15,7 +15,7 @@ public abstract class HexaghostCardModel(
     bool autoAdd = true)
     : DownfallCardModel<Core.Hexaghost>(cost, type, rarity, targetType, showInCardLibrary, autoAdd)
 {
-    public ConstructedCardModel WithAfterlife()
+    protected ConstructedCardModel WithAfterlife()
     {
         WithKeywords(CardKeyword.Ethereal, HexaghostKeyword.Afterlife);
         return this;

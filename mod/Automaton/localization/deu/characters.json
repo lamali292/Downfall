@@ -12,5 +12,6 @@
     "AUTOMATON-AUTOMATON.pronounPossessive": "sein",
     "AUTOMATON-AUTOMATON.pronounSubject": "es",
     "AUTOMATON-AUTOMATON.title": "Das Automaton",
-    "AUTOMATON-AUTOMATON.titleObject": "Das Automaton"
+    "AUTOMATON-AUTOMATON.titleObject": "Das Automaton",
+    "AUTOMATON-AUTOMATON.shortTitle": "Automaton"
 }

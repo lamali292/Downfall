@@ -1,9 +1,9 @@
 ﻿{
   "id": "Downfall",
   "name": "Downfall",
-  "author": "lamali, Blue Guy and SandTag",
+  "author": "lamali, Blue Guy",
   "description": "A port of Downfall 1's characters refreshed and updated for Slay The Spire 2.",
-  "version": "0.1.26",
+  "version": "0.1.28",
   "has_pck": true,
   "has_dll": true,
   "min_game_version": "0.111.1",
