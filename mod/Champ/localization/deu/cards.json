@@ -70,7 +70,7 @@
     "CHAMP-FACE_SLAP.title": "Maulschelle",
     "CHAMP-FANCY_FOOTWORK.description": "Nimm eine [gold]Haltung[/gold] ein, in der du nicht bist.\nDer nächste [gold]Abschluss[/gold] in diesem Zug fügt ALLEN Gegnern {FancyFootworkPower:diff()} Schaden zu.",
     "CHAMP-FANCY_FOOTWORK.title": "Graziöser Gang",
-    "CHAMP-FAN_OF_KNIVES.description": "Füge ALLEN Gegnern {Damage:diff()} Schaden zu.\n[gold]Offensiv-Combo[/gold]:\nTrifft stattdessen {HitCount:choose(2):zweimal|{HitCount:diff()} Mal}.",
+    "CHAMP-FAN_OF_KNIVES.description": "Füge ALLEN Gegnern {Damage:diff()} Schaden zu.\n[gold]Offensiv-Combo[/gold]:\nFügt stattdessen zweimal Schaden zu.",
     "CHAMP-FAN_OF_KNIVES.title": "Klingenfächer",
     "CHAMP-FLASH_STRIKE.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Defensiv-Combo[/gold]:\nErhalte {CounterPower:diff()} [gold]Konter[/gold].",
     "CHAMP-FLASH_STRIKE.title": "Rückschlag",

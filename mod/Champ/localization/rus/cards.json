@@ -70,7 +70,7 @@
     "CHAMP-FACE_SLAP.title": "Пощёчина",
     "CHAMP-FANCY_FOOTWORK.description": "Вы переходите в другую [gold]Стойку[/gold].\nСледующий [gold]Финишер[/gold] в этом ходу наносит {FancyFootworkPower:diff()} урона ВСЕМ врагам.",
     "CHAMP-FANCY_FOOTWORK.title": "Поработать ногами",
-    "CHAMP-FAN_OF_KNIVES.description": "Наносит {Damage:diff()} урона ВСЕМ врагам.\n[gold]Комбо Берсерка[/gold]:\nВместо этого наносит урон {HitCount:choose(2):два раза|{HitCount:diff()} {HitCount:plural(ru):раз|раза|раз}}.",
+    "CHAMP-FAN_OF_KNIVES.description": "Наносит {Damage:diff()} урона ВСЕМ врагам.\n[gold]Комбо Берсерка[/gold]:\nВместо этого наносит урон дважды.",
     "CHAMP-FAN_OF_KNIVES.title": "Веер из мечей",
     "CHAMP-FLASH_STRIKE.description": "Наносит {Damage:diff()} урона.\n[gold]Комбо Рыцаря[/gold]:\nДает {CounterPower:diff()} [gold]Контратаки[/gold].",
     "CHAMP-FLASH_STRIKE.title": "Мгновенный удар",

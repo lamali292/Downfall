@@ -69,7 +69,7 @@
     "SNECKO-LUCKY_BREAK.title": "幸運のチャンス",
     "SNECKO-MAKESHIFT_BLADE.description": "{Damage:diff()}ダメージを与える。\n対象の敵が{Debuffs:diff()}種類以上のデバフを受けている場合、カードを{Cards:diff()}枚引く。{InCombat:cond:|\n[gold]ギフト[/gold]：デバフ。}",
     "SNECKO-MAKESHIFT_BLADE.title": "即席ブレード",
-    "SNECKO-MARKED_CARD.description": "カードを{Muddle:diff()}枚[gold]泥まみれ[/gold]にする。\nそれらは必ずより安くなる。",
+    "SNECKO-MARKED_CARD.description": "カードを{Muddle:diff()}枚[gold]泥まみれ[/gold]にする。\n{Muddle:cond:>1?それら|それ}は必ずより安くなる。",
     "SNECKO-MARKED_CARD.title": "目印付きカード",
     "SNECKO-MEDUSA.description": "{Damage:diff()}ダメージを与える。\n敵がデバフを受けている場合、{HitCount:diff()}回ダメージを与える。",
     "SNECKO-MEDUSA.title": "メデューサ",

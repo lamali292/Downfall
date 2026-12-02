@@ -70,7 +70,7 @@
     "CHAMP-FACE_SLAP.title": "Gifle",
     "CHAMP-FANCY_FOOTWORK.description": "Adoptez une [gold]Pose[/gold] dans laquelle vous n'êtes pas.\nLe prochain [gold]Finisher[/gold] que vous utilisez ce tour inflige {FancyFootworkPower:diff()} dégâts à TOUS les ennemis.",
     "CHAMP-FANCY_FOOTWORK.title": "Jeu de Jambes Raffiné",
-    "CHAMP-FAN_OF_KNIVES.description": "Infligez {Damage:diff()} dégâts à TOUS les ennemis.\n[gold]Combo du Destructeur[/gold] : \nInfligez ces dégâts {HitCount:diff()} fois à la place.",
+    "CHAMP-FAN_OF_KNIVES.description": "Infligez {Damage:diff()} dégâts à TOUS les ennemis.\n[gold]Combo du Destructeur[/gold] : \nInfligez ces dégâts deux fois à la place.",
     "CHAMP-FAN_OF_KNIVES.title": "Fan de Lames",
     "CHAMP-FLASH_STRIKE.description": "Infligez {Damage:diff()} damage. \n[gold]Combo Défensif[/gold] : \nGagnez {CounterPower:diff()} de [gold]Contre[/gold].",
     "CHAMP-FLASH_STRIKE.title": "Frappe Éclair",
