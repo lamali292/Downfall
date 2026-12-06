@@ -45,7 +45,7 @@
   "GUARDIAN-GEM_FINDER.title": "مكتشف الجواهر",
   "GUARDIAN-GIGA_BEAM.description": "ألحق {Damage:diff()} ضررًا بجميع الأعداء.\nتؤثر [gold]القوة[/gold] في هذه البطاقة {StrengthEffect:diff()} مرات.\nتخطَّ دورك التالي. ",
   "GUARDIAN-GIGA_BEAM.title": "شعاع جيجا",
-  "GUARDIAN-GUARDIAN_WHIRL.description": "ألحق {Damage:diff()} ضررًا بجميع الأعداء مرتين.\nإذا كان لديك {Threshold:diff()} [gold]درع[/gold] أو أكثر، فألحق الضرر مرتين إضافيتين.",
+  "GUARDIAN-GUARDIAN_WHIRL.description": "ألحق {Damage:diff()} ضررًا بجميع الأعداء مرتين.\nإذا كان لديك {Threshold:diff()} [gold]درع[/gold] أو أكثر، فألحق الضرر {HitsExtra:diff()} مرات إضافية.{InCombat:cond:\n(تُصيب {Hits:diff()} {Hits:pplural:مرة|مرات})|}",
   "GUARDIAN-GUARDIAN_WHIRL.title": "دوامة الحارس",
   "GUARDIAN-HARDEN.description": "اكسب {PlatingPower:diff()} [gold]تصفيحًا[/gold].\n[gold]نبض[/gold]: اكسب {ThornsPower:diff()} [gold]أشواكًا[/gold].",
   "GUARDIAN-HARDEN.title": "التصلّب",

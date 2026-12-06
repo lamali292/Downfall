@@ -136,7 +136,7 @@
   "HEXAGHOST-RAIN_OF_EMBERS.description": "ألحق {Damage:diff()} ضررًا X مرات.\nطبّق {WeakPower:diff()} [gold]ضعف[/gold] X مرات.",
   "HEXAGHOST-RAIN_OF_EMBERS.title": "مطر الجمر",
   "HEXAGHOST-REVERSAL.title": "انعكاس",
-  "HEXAGHOST-REVERSAL.description": "ألحق {Damage:diff()} ضررًا.\nإذا كانت شعلة الشبح الحالية [gold]مشتعلة[/gold]، [gold]أطفئها[/gold] وألحق الضرر {Repeat:diff()} {Repeat:plural:مرة|مرات} إضافية.",
+  "HEXAGHOST-REVERSAL.description": "ألحق {Damage:diff()} ضررًا.\nإذا كانت شعلة الشبح الحالية [gold]مشتعلة[/gold]، تُصيب {HitCount:diff()} مرات و[gold]تُطفئها[/gold].",
   "HEXAGHOST-REWIND.description": "ضع {Cards:plural:بطاقة|{Cards:diff()} بطاقات} من [gold]كومة المهملات[/gold] في [gold]يدك[/gold]. ",
   "HEXAGHOST-REWIND.title": "إرجاع",
   "HEXAGHOST-SEAR.description": "ألحق {Damage:diff()} ضررًا.\n[afterlife]طبّق[/afterlife] {SoulBurnPower:diff()} [afterlife]إحراق الروح.[/afterlife]",
