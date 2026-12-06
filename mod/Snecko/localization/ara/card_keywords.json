@@ -1,0 +1,6 @@
+﻿{
+  "SNECKO-MUDDLE.title": "خلط",
+  "SNECKO-MUDDLE.description": "خلط البطاقة يغيّر تكلفتها هذا الدور إلى قيمة عشوائية بين [blue]0[/blue] و[blue]3[/blue].\nالتكلفة بعد الخلط تختلف دائمًا عن الأصلية.",
+  "SNECKO-OVERFLOW.title": "فيض",
+  "SNECKO-OVERFLOW.description": "تُفعَّل تأثيرات الفيض إذا كان في [gold]يدك[/gold] أكثر من [blue]5[/blue] بطاقات."
+}

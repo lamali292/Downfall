@@ -1,0 +1,17 @@
+{
+  "CHAMP-CHAMP.aromaPrinciple": "[sine][orange]لم أخسر قط. لن أخسر أبدًا. [jitter]لا يمكن أن أخسر.[/jitter][/orange][/sine]",
+  "CHAMP-CHAMP.banter.alive.endTurnPing": "اتخذ حركتك.",
+  "CHAMP-CHAMP.banter.dead.endTurnPing": "...",
+  "CHAMP-CHAMP.cardsModifierDescription": "ستظهر بطاقات البطل الآن في المكافآت والمتاجر.",
+  "CHAMP-CHAMP.cardsModifierTitle": "بطاقات البطل",
+  "CHAMP-CHAMP.description": "ملك الحلبة الذي لا يُنازع.\nلم يخسر مباراة قط.[fly_in][/fly_in]",
+  "CHAMP-CHAMP.eventDeathPrevention": "البطل لا يسقط. ليس هنا. ليس أبدًا.",
+  "CHAMP-CHAMP.goldMonologue": "[sine]مال الجائزة... الجمهور يدفع بسخاء دائمًا...[/sine]",
+  "CHAMP-CHAMP.possessiveAdjective": "له",
+  "CHAMP-CHAMP.pronounObject": "إياه",
+  "CHAMP-CHAMP.pronounPossessive": "له",
+  "CHAMP-CHAMP.pronounSubject": "هو",
+  "CHAMP-CHAMP.shortTitle": "البطل",
+  "CHAMP-CHAMP.title": "البطل",
+  "CHAMP-CHAMP.titleObject": "البطل"
+}

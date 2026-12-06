@@ -1,0 +1,17 @@
+{
+  "AUTOMATON-AUTOMATON.aromaPrinciple": "[sine][blue]لم تُرصد أخطاء. لم تُرصد أخطاء.[/blue][/sine]",
+  "AUTOMATON-AUTOMATON.banter.alive.endTurnPing": "[red]تحذير: تجاوز الحليف مهلة الاستجابة.[/red]",
+  "AUTOMATON-AUTOMATON.banter.dead.endTurnPing": "...",
+  "AUTOMATON-AUTOMATON.cardsModifierDescription": "ستظهر بطاقات الآلي الآن في المكافآت والمتاجر.",
+  "AUTOMATON-AUTOMATON.cardsModifierTitle": "بطاقات الآلي",
+  "AUTOMATON-AUTOMATON.description": "حامي المدينة الميكانيكي.\nيتكيّف مع أي موقف قتالي.",
+  "AUTOMATON-AUTOMATON.eventDeathPrevention": "رُفض الإغلاق. المهمة لم تكتمل.",
+  "AUTOMATON-AUTOMATON.goldMonologue": "[sine]أحسب القيمة... تكفي لشراء المكوّنات اللازمة...[/sine]",
+  "AUTOMATON-AUTOMATON.possessiveAdjective": "له",
+  "AUTOMATON-AUTOMATON.pronounObject": "إياه",
+  "AUTOMATON-AUTOMATON.pronounPossessive": "له",
+  "AUTOMATON-AUTOMATON.pronounSubject": "هو",
+  "AUTOMATON-AUTOMATON.shortTitle": "الآلي",
+  "AUTOMATON-AUTOMATON.title": "الآلي",
+  "AUTOMATON-AUTOMATON.titleObject": "الآلي"
+}

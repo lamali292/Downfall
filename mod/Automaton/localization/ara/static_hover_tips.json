@@ -1,0 +1,8 @@
+﻿{
+  "AUTOMATON-STASH.title": "تخزين",
+  "AUTOMATON-STASH.description": "ضع بطاقة في [gold]جرم المخزون[/gold]. يتسع لـ[blue]5[/blue] بطاقات.",
+  "AUTOMATON-ENCODE_PILE.title": "جرم الترميز",
+  "AUTOMATON-ENCODE_PILE.description": "جرم يتسع لـ[blue]{Max}[/blue] بطاقة. عند امتلائه، يجمع التأثيرات الواقعة أعلى [gold]الترميز[/gold] في بطاقة دالة بتكلفة [blue]1[/blue].",
+  "AUTOMATON-STASH_PILE.title": "جرم المخزون",
+  "AUTOMATON-STASH_PILE.description": "جرم يتسع لـ[blue]5[/blue] بطاقات. في بداية كل دور، اسحب أقدم بطاقة."
+}

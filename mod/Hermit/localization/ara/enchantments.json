@@ -1,0 +1,5 @@
+{
+  "HERMIT-SEETHING.title": "محتدم",
+  "HERMIT-SEETHING.description": "في أول مرة تلعب فيها هذه البطاقة في كل دور، أعدها إلى [gold]يدك[/gold]، واكسب {Energy:energyIcons()}، واسحب {Cards:plural:بطاقة|{} بطاقات}.",
+  "HERMIT-SEETHING.extraCardText": "أعد هذه البطاقة إلى [gold]يدك[/gold].\nاكسب {Energy:energyIcons()}.\nاسحب {Cards:plural:بطاقة|{} بطاقات}. "
+}

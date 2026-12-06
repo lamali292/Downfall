@@ -1,0 +1,15 @@
+﻿{
+  "DOWNFALL-PLAQUE": "{original} | {type}",
+  "DOWNFALL-FILTER_RARITY_COMMON": "شائع",
+  "DOWNFALL-FILTER_RARITY_RARE": "نادر",
+  "DOWNFALL-FILTER_RARITY_SHOP": "المتجر",
+  "DOWNFALL-FILTER_RARITY_STARTER": "البداية",
+  "DOWNFALL-FILTER_RARITY_UNCOMMON": "غير شائع",
+  "DOWNFALL-LIBRARY_SINGLEPLAYER_CARDS": "بطاقات اللعب الفردي",
+  "DOWNFALL-POTION_POOL_OTHER": "أي جرعات أخرى.",
+  "DOWNFALL-POTION_POOL_SHARED": "جرعات تشترك فيها كل الشخصيات.",
+  "DOWNFALL-POTION_POOL_SPECIAL": "جرعات تأتي من الأحداث أو تُنشأ بوسائل أخرى.",
+  "DOWNFALL-RELIC_POOL_EVENT": "آثار تأتي من الأحداث.",
+  "DOWNFALL-RELIC_POOL_OTHER": "أي آثار أخرى.",
+  "DOWNFALL-RELIC_POOL_SHARED": "آثار تشترك فيها كل الشخصيات."
+}

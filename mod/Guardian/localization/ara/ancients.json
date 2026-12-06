@@ -1,0 +1,22 @@
+{
+  "THE_ARCHITECT.talk.GUARDIAN-GUARDIAN.0-0r.char": "أنا غاضب من المعماري",
+  "THE_ARCHITECT.talk.GUARDIAN-GUARDIAN.0-0r.next": "متابعة",
+  "THE_ARCHITECT.talk.GUARDIAN-GUARDIAN.0-1r.ancient": "ستموت",
+  "THE_ARCHITECT.talk.GUARDIAN-GUARDIAN.0-attack": "كلاهما",
+  "NEOW.talk.GUARDIAN-GUARDIAN.0-0.ancient": "[sine]...لقد.. أعدت.. بناءك.. ..أيها.. البنيان...[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.0-0.next": "متابعة",
+  "NEOW.talk.GUARDIAN-GUARDIAN.0-1.ancient": "[sine]...الآن.. اذهب...[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.0-visit": "0",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-0.ancient": "[sine]..تلك.. [aqua]الجوهرة المتموجة الألوان[/aqua]....[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-0.next": "متابعة",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-1.ancient": "[sine]..إنها.. تتغير.. ..في كل مرة.. يُعاد.. بناؤك...[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-1.next": "متابعة",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-2.ancient": "[sine]..ليس.. بمشيئتي... ..غريب...[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.1-visit": "1",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-0.ancient": "[sine]..هل.. تعرف.. ..هدفك...؟[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-0.next": "ردّ",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-1.char": "[red][jitter]<44 45 53 54 52 4F 59> <41 4C 4C> <49 4E 54 52 55 44 45 52 53>[/jitter][/red]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-1.next": "متابعة",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-2.ancient": "[sine]...[red][jitter]جيد[/jitter][/red]...[/sine]",
+  "NEOW.talk.GUARDIAN-GUARDIAN.2-visit": "2"
+}

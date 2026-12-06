@@ -1,0 +1,6 @@
+﻿{
+  "GUARDIAN-GEM": "جوهرة",
+  "COMBAT_REWARD_ADD_GEM": "أضف [gold]{Gem}[/gold] إلى [gold]مجموعتك[/gold].",
+  "COMBAT_REWARD_ADD_GEMS": "أضف {Amount:plural:[gold]جوهرة[/gold]|[blue]{Amount}[/blue] [gold]جواهر[/gold]} إلى [gold]مجموعتك[/gold].",
+  "GUARDIAN-GEM_SOCKET_SELECT": "اختر بطاقة لتثبيت الجوهرة فيها."
+}

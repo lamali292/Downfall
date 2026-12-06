@@ -1,0 +1,10 @@
+﻿{
+  "AWAKENED-AWAKEN.title": "استيقاظ",
+  "AWAKENED-AWAKEN.description": "إذا لعبت [blue]7[/blue] بطاقات قدرة في المعركة، [gold]استيقظ[/gold].\nما دمت [gold]مستيقظًا[/gold]، [gold]طوّر[/gold] جميع بطاقات التعاويذ [gold]المستحضرة[/gold] لبقية المعركة.",
+  "AWAKENED-CONJURE.title": "استحضار",
+  "AWAKENED-CONJURE.description": "أضف البطاقة التالية من كتاب التعاويذ إلى [gold]يدك[/gold].",
+  "AWAKENED-DRAINED.title": "استنزاف",
+  "AWAKENED-DRAINED.description": "أي تأثير يجعلك تخسر {Energy:energyIcons()}، حتى لو لم يكن لديك ما تخسره.\n(لا يشمل {Energy:energyIcons()} المنفقة على لعب البطاقات.)",
+  "AWAKENED-SPELLBOOK.title": "كتاب التعاويذ",
+  "AWAKENED-SPELLBOOK.description": "مجموعة التعاويذ.{HasSpell:cond:\nتعويذتك التالية هي [gold]{Spell}[/gold].|}"
+}
