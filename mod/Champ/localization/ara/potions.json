@@ -1,0 +1,8 @@
+{
+  "CHAMP-BOTTLED_TECHNIQUE.title": "تقنية معبأة",
+  "CHAMP-BOTTLED_TECHNIQUE.description": "فعّل [gold]مكافأة المهارة[/gold] في [gold]وضعيتك[/gold] الحالية [blue]{Repeat:diff()}[/blue] مرات.",
+  "CHAMP-BREW_OF_SHARPNESS.title": "مشروب الحدّة",
+  "CHAMP-BREW_OF_SHARPNESS.description": "اكسب [blue]{CounterPower:diff()}[/blue] [gold]تأهّبًا[/gold].",
+  "CHAMP-STIMPACK.title": "حزمة منشّطة",
+  "CHAMP-STIMPACK.description": "ادخل [gold]الوضعية القصوى[/gold] لمدة [blue]1[/blue] دور."
+}

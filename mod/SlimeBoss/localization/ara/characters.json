@@ -1,0 +1,17 @@
+{
+  "SLIMEBOSS-SLIME_BOSS.aromaPrinciple": "[sine][green]نحن كثيرون. نحن واحد. نحن كثيرون. نحن واحد. [jitter]نحن كثيرون.[/jitter][/green][/sine]",
+  "SLIMEBOSS-SLIME_BOSS.banter.alive.endTurnPing": "سكويش... سكويش...",
+  "SLIMEBOSS-SLIME_BOSS.banter.dead.endTurnPing": "...",
+  "SLIMEBOSS-SLIME_BOSS.cardsModifierDescription": "ستظهر بطاقات زعيم الهلام الآن في المكافآت والمتاجر.",
+  "SLIMEBOSS-SLIME_BOSS.cardsModifierTitle": "بطاقات زعيم الهلام",
+  "SLIMEBOSS-SLIME_BOSS.description": "أكثر جنرالات القلب لزوجة.\nيقاتل واحدًا أو كثيرين.",
+  "SLIMEBOSS-SLIME_BOSS.eventDeathPrevention": "لا يمكننا السقوط. هلاماتنا ما زالت تحتاجنا!",
+  "SLIMEBOSS-SLIME_BOSS.goldMonologue": "[sine]كل هذا الذهب... يكفي لملء بركة لزوجة كاملة...[/sine]",
+  "SLIMEBOSS-SLIME_BOSS.possessiveAdjective": "لهم",
+  "SLIMEBOSS-SLIME_BOSS.pronounObject": "إياهم",
+  "SLIMEBOSS-SLIME_BOSS.pronounPossessive": "لهم",
+  "SLIMEBOSS-SLIME_BOSS.pronounSubject": "هم",
+  "SLIMEBOSS-SLIME_BOSS.shortTitle": "زعيم الهلام",
+  "SLIMEBOSS-SLIME_BOSS.title": "زعيم الهلام",
+  "SLIMEBOSS-SLIME_BOSS.titleObject": "زعيم الهلام"
+}

@@ -1,0 +1,17 @@
+{
+  "GUARDIAN-GUARDIAN.aromaPrinciple": "[sine][blue]توجيه: احمِ. توجيه: احمِ. توجيه: احمِ.[/blue][/sine]",
+  "GUARDIAN-GUARDIAN.banter.alive.endTurnPing": "كفاءة القتال تتراجع. تحرّك.",
+  "GUARDIAN-GUARDIAN.banter.dead.endTurnPing": "...",
+  "GUARDIAN-GUARDIAN.cardsModifierDescription": "ستظهر بطاقات الحارس الآن في المكافآت والمتاجر.",
+  "GUARDIAN-GUARDIAN.cardsModifierTitle": "بطاقات الحارس",
+  "GUARDIAN-GUARDIAN.description": "بناء من البرج، بُرمج على حمايته.\nيحمي نفسه من الأذى متى أُمر بذلك.",
+  "GUARDIAN-GUARDIAN.eventDeathPrevention": "رُفض تسلسل الإغلاق. يجب حماية البرج.",
+  "GUARDIAN-GUARDIAN.goldMonologue": "[sine]الذهب... يمكن صهره إلى مكوّنات...[/sine]",
+  "GUARDIAN-GUARDIAN.possessiveAdjective": "له",
+  "GUARDIAN-GUARDIAN.pronounObject": "إياه",
+  "GUARDIAN-GUARDIAN.pronounPossessive": "له",
+  "GUARDIAN-GUARDIAN.pronounSubject": "هو",
+  "GUARDIAN-GUARDIAN.shortTitle": "الحارس",
+  "GUARDIAN-GUARDIAN.title": "الحارس",
+  "GUARDIAN-GUARDIAN.titleObject": "الحارس"
+}

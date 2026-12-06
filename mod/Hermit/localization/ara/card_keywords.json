@@ -1,0 +1,12 @@
+{
+  "HERMIT-BOUNTY.title": "غنيمة",
+  "HERMIT-BOUNTY.description": "عدو عادي: [blue]20[/blue] ذهبًا.\nعدو نخبة: [blue]40[/blue] ذهبًا.\nزعيم: [blue]100[/blue] ذهبًا.",
+  "HERMIT-DEADON.title": "في المنتصف",
+  "HERMIT-DEADON.description": "بطاقات [gold]في المنتصف[/gold] تمنح تأثيرًا إضافيًا عندما تكون في وسط يدك.",
+  "HERMIT-DEFEND.title": "دفاع",
+  "HERMIT-DEFEND.description": "البطاقات التي تحتوي «دفاع».",
+  "HERMIT-STRIKE.title": "ضربة",
+  "HERMIT-STRIKE.description": "البطاقات التي تحتوي «ضربة».",
+  "HERMIT-CONCENTRATE.title": "تسديد",
+  "HERMIT-CONCENTRATE.description": "أول بطاقة [gold]في المنتصف[/gold] تُلعب هذا الدور تُفعِّل تأثيرها مهما كان موقعها."
+}

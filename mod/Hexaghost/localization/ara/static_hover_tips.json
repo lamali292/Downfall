@@ -1,0 +1,8 @@
+﻿{
+  "HEXAGHOST-IGNITE.title": "إشعال",
+  "HEXAGHOST-IGNITE.description": "يُفعِّل تأثير الإشعال الموصوف على شعلة الشبح.",
+  "HEXAGHOST-WHEEL.title": "عجلة شعلات الشبح",
+  "HEXAGHOST-WHEEL.description": "تحمل 6 شعلات شبح. شعلة الشبح العليا هي النشطة.\nتحقيق شرطها [gold]يشعلها[/gold].\nفي نهاية الدور، إذا كانت شعلة الشبح النشطة [gold]مشعلة[/gold]، [gold]تقدّم[/gold].",
+  "HEXAGHOST-EXTINGUISH.title": "إطفاء",
+  "HEXAGHOST-EXTINGUISH.description": "يعيد ضبط شعلة شبح [gold]مشعلة[/gold] حتى يمكن [gold]إشعالها[/gold] من جديد."
+}

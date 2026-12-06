@@ -1,0 +1,20 @@
+﻿{
+  "GUARDIAN-ACCELERATE.title": "تسريع",
+  "GUARDIAN-ACCELERATE.description": "خفّض عدّاد الأدوار للبطاقة الواقعة في أقصى اليمين في [gold]السكون[/gold].",
+  "GUARDIAN-AGGRAVATE.title": "تفاقُم",
+  "GUARDIAN-AGGRAVATE.description": "عند دخول المعركة، تزداد تكلفة هذه البطاقة بمقدار [blue]1[/blue].",
+  "GUARDIAN-BRACE.title": "تأهّب",
+  "GUARDIAN-BRACE.description": "خفّض خسارة HP المطلوبة لتفعيل [gold]تبديل الوضع[/gold].",
+  "GUARDIAN-DEFENSIVE_MODE.title": "الوضع الدفاعي",
+  "GUARDIAN-DEFENSIVE_MODE.description": "[gold]وضعية[/gold].\nفي الوضع الدفاعي لديك [blue]3[/blue] [gold]أشواك[/gold] و[gold]درعك[/gold] لا ينتهي.",
+  "GUARDIAN-PACKAGE.title": "حزمة",
+  "GUARDIAN-PACKAGE.description": "تضم الحزمة ثلاث بطاقات مستوحاة من بناء مختار من الصرح.",
+  "GUARDIAN-POLISH.title": "تلميع",
+  "GUARDIAN-POLISH.description": "خفّض [gold]الضعف[/gold] و[gold]الهشاشة[/gold] و[gold]الوهن[/gold] لديك بمقدار X لكل منها.\nحوّل X طبقة من تعزيزاتك المؤقتة إلى تعزيزات دائمة.",
+  "GUARDIAN-SOCKET.title": "فتحة",
+  "GUARDIAN-SOCKET.description": "يمكن صقلها بـ[gold]جوهرة[/gold] في موقع الراحة لتمتص تأثيرها نهائيًا.",
+  "GUARDIAN-STASIS.title": "السكون",
+  "GUARDIAN-STASIS.description": "تبقى البطاقة في [gold]السكون[/gold] أدوارًا تساوي تكلفتها +[blue]1[/blue]. عند خروجها، تعود إلى [gold]يدك[/gold] وتكون مجانية اللعب ذلك الدور.",
+  "GUARDIAN-TICK.title": "نبض",
+  "GUARDIAN-TICK.description": "تُفعَّل تأثيرات النبض كلما انخفض عدّاد [gold]السكون[/gold] لهذه البطاقة."
+}

@@ -1,0 +1,8 @@
+﻿{
+  "HEXAGHOST-ADVANCE.description": "انتقل إلى شعلة الشبح التالية. الانتقال إلى شعلة شبح [gold]يُطفئها[/gold].",
+  "HEXAGHOST-ADVANCE.title": "تقدّم",
+  "HEXAGHOST-RETRACT.description": "انتقل إلى شعلة الشبح السابقة. الانتقال إلى شعلة شبح [gold]يُطفئها[/gold].",
+  "HEXAGHOST-RETRACT.title": "تراجع",
+  "HEXAGHOST-AFTERLIFE.description": "سيُفعَّل التأثير [afterlife]المُلوَّن[/afterlife] أيضًا عندما [gold]تُستهلك[/gold] هذه البطاقة.",
+  "HEXAGHOST-AFTERLIFE.title": "ما بعد الحياة"
+}

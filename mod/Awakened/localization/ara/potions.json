@@ -1,0 +1,8 @@
+{
+  "AWAKENED-CULTISTS_DELIGHT.title": "لذة المتعبد",
+  "AWAKENED-CULTISTS_DELIGHT.description": "اكسب [blue]{CuriosityPower:diff()}[/blue] [gold]فضولًا[/gold].",
+  "AWAKENED-UNHOLY_WATER.title": "ماء مدنّس",
+  "AWAKENED-UNHOLY_WATER.description": "طبّق [blue]{ManaburnPower:diff()}[/blue] [gold]حرق المانا[/gold].",
+  "AWAKENED-SACRAMENTAL_WINE.title": "نبيذ القربان",
+  "AWAKENED-SACRAMENTAL_WINE.description": "كلما لعبت قدرة، اكسب [blue]{SacramentalWinePower:diff()}[/blue] [gold]درعًا[/gold]."
+}

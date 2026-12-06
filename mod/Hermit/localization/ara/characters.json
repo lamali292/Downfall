@@ -1,0 +1,17 @@
+{
+  "HERMIT-HERMIT.shortTitle": "الناسك",
+  "HERMIT-HERMIT.title": "الناسك",
+  "HERMIT-HERMIT.titleObject": "الناسك",
+  "HERMIT-HERMIT.description": "رامٍ وحيد من الأموات، من مكان بعيد.\nيطارده طيف الماضي الذي لا يُفلت.",
+  "HERMIT-HERMIT.pronounSubject": "هو",
+  "HERMIT-HERMIT.pronounObject": "إياه",
+  "HERMIT-HERMIT.possessiveAdjective": "له",
+  "HERMIT-HERMIT.pronounPossessive": "له",
+  "HERMIT-HERMIT.goldMonologue": "[sine]هذه العملات... قد تشتري بعض الذخيرة...[/sine]",
+  "HERMIT-HERMIT.eventDeathPrevention": "ليس بعد... ما زال لي عمل لم يُنجز...",
+  "HERMIT-HERMIT.aromaPrinciple": "[sine][blue]...انجُ، اجمع ما تيسّر، وامضِ...[/blue][/sine]",
+  "HERMIT-HERMIT.cardsModifierTitle": "بطاقات الناسك",
+  "HERMIT-HERMIT.cardsModifierDescription": "ستظهر بطاقات الناسك الآن في المكافآت والمتاجر.",
+  "HERMIT-HERMIT.banter.alive.endTurnPing": "تِك... تَك...",
+  "HERMIT-HERMIT.banter.dead.endTurnPing": "..."
+}

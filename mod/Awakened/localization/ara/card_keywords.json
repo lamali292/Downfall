@@ -1,0 +1,5 @@
+﻿{
+  "AWAKENED-CHANT.title": "إنشاد",
+  "AWAKENED-CHANT.description": "إذا كانت آخر بطاقة لعبتها قدرة، يُفعَّل التأثير الإضافي لهذه البطاقة لبقية المعركة.",
+  "AWAKENED-CHANT.card_text": "{Chanted:cond:[jitter][blue]مُنشَد[/blue][/jitter]|[gold]إنشاد[/gold]}"
+}

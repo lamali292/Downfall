@@ -1,0 +1,13 @@
+{
+  "DOWNFALL-TO_HAND": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لإضافتها إلى [gold]يدك[/gold].",
+  "DOWNFALL-TO_TOP": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لوضعها أعلى [gold]كومة السحب[/gold].",
+  "DOWNFALL-TO_APPLY": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لتطبيق التأثيرات عليها.",
+  "DOWNFALL-TO_DECK": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لإضافتها إلى [gold]مجموعتك[/gold].",
+  "DOWNFALL-TO_STASIS": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لوضعها في [gold]السكون[/gold].",
+  "DOWNFALL-TO_CONJURE": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} [gold]لاستحضارها[/gold].",
+  "DOWNFALL-TO_PLAY": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} للعبها.",
+  "DOWNFALL-ADD_ETHEREAL": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لجعلها [gold]زائلة[/gold].",
+  "DOWNFALL-TO_RETAIN": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} [gold]للاحتفاظ[/gold] بها.",
+  "DOWNFALL-TO_OTHER_HANDS": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لإضافتها إلى [gold]يد[/gold] لاعب آخر.",
+  "DOWNFALL-TO_COPY": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} [gold]لنسخها[/gold]."
+}

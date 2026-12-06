@@ -1,0 +1,17 @@
+{
+  "SNECKO-SNECKO.aromaPrinciple": "[sine][green]الحيرة سسسليمة. الحيرة وطن. [jitter]الحيرة أنا.[/jitter][/green][/sine]",
+  "SNECKO-SNECKO.banter.alive.endTurnPing": "[jitter]قريبًا...[/jitter]",
+  "SNECKO-SNECKO.banter.dead.endTurnPing": "...",
+  "SNECKO-SNECKO.cardsModifierDescription": "ستظهر بطاقات سنيكو الآن في المكافآت والمتاجر.",
+  "SNECKO-SNECKO.cardsModifierTitle": "بطاقات سنيكو",
+  "SNECKO-SNECKO.description": "مخلوق أفعواني أصيل في المدينة.\nيشتهر بنظرة تُشوّش المفترسات.",
+  "SNECKO-SNECKO.eventDeathPrevention": "على سسسنيكو أن ينجو ليتشوّش [jitter]يومًا آخر[/jitter]!",
+  "SNECKO-SNECKO.goldMonologue": "[sine]كل هذا اللمعان... يستطيع سسسنيكو أن يشتري [jitter]كل شيء...[/jitter][/sine]",
+  "SNECKO-SNECKO.possessiveAdjective": "له",
+  "SNECKO-SNECKO.pronounObject": "إياه",
+  "SNECKO-SNECKO.pronounPossessive": "له",
+  "SNECKO-SNECKO.pronounSubject": "هو",
+  "SNECKO-SNECKO.shortTitle": "سنيكو",
+  "SNECKO-SNECKO.title": "سنيكو",
+  "SNECKO-SNECKO.titleObject": "سنيكو"
+}

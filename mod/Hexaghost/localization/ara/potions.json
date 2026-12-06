@@ -1,0 +1,8 @@
+{
+  "HEXAGHOST-ECTO_COOLER_POTION.title": "مبرد الأشباح",
+  "HEXAGHOST-ECTO_COOLER_POTION.description": "اختر [blue]1[/blue] من [blue]3[/blue] بطاقات [gold]ما بعد الحياة[/gold] لإضافتها إلى [gold]يدك[/gold].\nلعبها مجاني هذا الدور.",
+  "HEXAGHOST-COMBUSTIVE_FLUID_POTION.title": "سائل حارق",
+  "HEXAGHOST-COMBUSTIVE_FLUID_POTION.description": "أشعل شعلة الشبح الحالية [blue]{Ignite:diff()}[/blue] مرات.",
+  "HEXAGHOST-INFERNO_POTION_POTION.title": "جرعة الجحيم",
+  "HEXAGHOST-INFERNO_POTION_POTION.description": "تطبّق شعلات الأشباح [gold]إحراق الروح[/gold] وتلحق ضررًا بجميع الأعداء هذه المعركة."
+}

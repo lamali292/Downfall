@@ -1,0 +1,14 @@
+{
+  "CHAMP-CHAMP_DEFENSIVE_STANCE.title": "وضعية الدفاع",
+  "CHAMP-CHAMP_DEFENSIVE_STANCE.description": "{Infinite:cond:كلما لعبت مهارة|عند لعبك مهارة في {Charges:plural:المرة|[blue]{}[/blue] المرات} التالية}، اكسب [blue]{DefensiveSkill}[/blue] [gold]تصدٍّا[/gold].\nكلما فُعِّل [gold]ختام[/gold]، اكسب [blue]{DefensiveFinisher}[/blue] [gold]درعًا[/gold].",
+  "CHAMP-CHAMP_BERSERKER_STANCE.title": "وضعية الجامح",
+  "CHAMP-CHAMP_BERSERKER_STANCE.description": "{Infinite:cond:كلما لعبت مهارة|عند لعبك مهارة في {Charges:plural:المرة|[blue]{}[/blue] المرات} التالية}، اكسب [blue]{BerserkerSkill}[/blue] [gold]حيوية[/gold].\nكلما فُعِّل [gold]ختام[/gold]، اكسب [blue]{BerserkerFinisher}[/blue] [gold]قوة[/gold].",
+  "CHAMP-CHAMP_NO_STANCE.title": "بلا وضعية",
+  "CHAMP-CHAMP_NO_STANCE.description": "",
+  "CHAMP-CHAMP_ULTIMATE_STANCE.title": "الوضعية القصوى",
+  "CHAMP-CHAMP_ULTIMATE_STANCE.description": "في بداية دورك، اكسب {Energy:energyIcons()} واسحب [blue]{Cards}[/blue] {Cards:plural:بطاقة|بطاقات}.\n{Infinite:cond:كلما لعبت مهارة|عند لعبك مهارة في {Charges:plural:المرة|[blue]{}[/blue] المرات} التالية}، اكسب [blue]{BerserkerSkill}[/blue] [gold]حيوية[/gold] و[blue]{DefensiveSkill}[/blue] [gold]تصدٍّا[/gold].\nكلما فُعِّل [gold]ختام[/gold]، اكسب [blue]{BerserkerFinisher}[/blue] [gold]قوة[/gold] و[blue]{DefensiveFinisher}[/blue] [gold]درعًا[/gold].",
+  "CHAMP-CHAMP_ULTIMATE_STANCE.finisher": "{:finisher()}: {AffectsAllPlayers:يكسب جميع اللاعبين|اكسب} {BerserkerFinisher} [gold]قوة[/gold] و{DefensiveFinisher} [gold]درعًا[/gold].",
+  "CHAMP-CHAMP_NO_STANCE.finisher": "{:finisher()} [gold]ختام[/gold]",
+  "CHAMP-CHAMP_BERSERKER_STANCE.finisher": "{:finisher()}: {AffectsAllPlayers:يكسب جميع اللاعبين|اكسب} {BerserkerFinisher} [gold]قوة[/gold].",
+  "CHAMP-CHAMP_DEFENSIVE_STANCE.finisher": "{:finisher()}: {AffectsAllPlayers:يكسب جميع اللاعبين|اكسب} {DefensiveFinisher} [gold]درعًا[/gold]."
+}
