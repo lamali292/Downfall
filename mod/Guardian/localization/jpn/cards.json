@@ -68,7 +68,7 @@
     "GUARDIAN-PREPROGRAM.description": "[gold]山札[/gold]を上から{Cards:diff()}枚見る。\nカードを1枚選び、[gold]停滞[/gold]させる。",
     "GUARDIAN-PREPROGRAM.title": "先行プログラム",
     "GUARDIAN-PRIMING_SHOT.description": "{Damage:diff()}ダメージを与える。\n[gold]制動[/gold]{Brace:diff()}。",
-    "GUARDIAN-PRIMING_SHOT.title": "プライミングショット",
+    "GUARDIAN-PRIMING_SHOT.title": "プライミングレーザー",
     "GUARDIAN-PRISMATIC_BARRIER.description": "このカードに埋め込まれた[gold]ジェム[/gold]1つにつき、{Block:diff()}[gold]ブロック[/gold]を得る。{InCombat:cond:\n({Repeat:diff()}回得る)|}",
     "GUARDIAN-PRISMATIC_BARRIER.title": "プリズムバリア",
     "GUARDIAN-PRISMATIC_SPRAY.description": "このカードに埋め込まれた[gold]ジェム[/gold]1つにつき、{Damage:diff()}ダメージを与える。{InCombat:cond:\n(攻撃回数は{Repeat:diff()}回)|}",
