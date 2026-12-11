@@ -93,7 +93,7 @@
     "AUTOMATON-PHILOSOPHIZE.description": "このカードを引くたび、ターン終了時まで[gold]筋力[/gold]{PhilosophizePower:diff()}を得る。",
     "AUTOMATON-PHILOSOPHIZE.title": "哲学する",
     "AUTOMATON-PIERCING_SHOT.description": "すべての敵に{Damage:diff()}ダメージを与える。\n[gold]格納オーブ[/gold]のカードを{Cards:diff()}枚[gold]アップグレード[/gold]する。",
-    "AUTOMATON-PIERCING_SHOT.title": "ピアッシングショット",
+    "AUTOMATON-PIERCING_SHOT.title": "貫通弾",
     "AUTOMATON-RECURSIVE_STRIKE.description": "{Damage:diff()}ダメージを{HitCount:diff()}回与える。\n[gold]{IfUpgraded:show:コアストライク+|コアストライク}[/gold]を{Cards:diff()}枚[gold]エンコード[/gold]する。",
     "AUTOMATON-RECURSIVE_STRIKE.title": "リ・ストライク",
     "AUTOMATON-REFACTOR.description": "[gold]占術[/gold]{Scry:diff()}。\n捨てたすべての状態異常を[gold]廃棄[/gold]する。\n[gold]廃棄[/gold]したカード1枚につき{Block:diff()}[gold]ブロック[/gold]を得る。",
