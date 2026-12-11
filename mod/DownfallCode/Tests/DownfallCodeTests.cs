@@ -1,6 +1,8 @@
-﻿using Downfall.DownfallCode.Multiplayer;
+﻿using Downfall.DownfallCode.Data;
+using Downfall.DownfallCode.Multiplayer;
 using Downfall.DownfallCode.Utils;
 using MegaCrit.Sts2.Core.Commands;
+using MegaCrit.Sts2.Core.Modding;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Models.Cards;
 
@@ -21,6 +23,44 @@ public class DownfallCodeTests
 
         Assert.IsTrue(ctx.Player.PlayerCombatState!.TurnNumber > startingTurn,
             "Sanity: the owner's next turn should have started within 5s.");
+    }
+
+    [CardTest]
+    public Task MetricsEnvelopeCarriesTheModListOnlyWhenGiven(TestContext ctx)
+    {
+        var withMods = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", false,
+            [new ModEntry("Downfall", "Downfall", "lamali, Blue Guy", "1.0.0"), new ModEntry("BaseLib", null, null, "3.4.9")]);
+        var node = System.Text.Json.Nodes.JsonNode.Parse(withMods)!.AsObject();
+        var mods = node["mods"]!.AsArray();
+        Assert.AreEqual(2, mods.Count, "The mod list is a top-level array.");
+        Assert.AreEqual("Downfall", (string)mods[0]!["id"]!, "Id is sent.");
+        Assert.AreEqual("Downfall", (string)mods[0]!["name"]!, "Name is sent.");
+        Assert.AreEqual("lamali, Blue Guy", (string)mods[0]!["author"]!, "Author is sent.");
+        Assert.AreEqual("1.0.0", (string)mods[0]!["version"]!, "Version is sent.");
+        Assert.IsTrue(mods[0]!["affects_gameplay"] == null, "The flag itself is not sent: only gameplay mods are.");
+        Assert.IsTrue(mods[1]!["name"] == null && mods[1]!["author"] == null, "Missing text fields are left out, not sent as null.");
+        Assert.AreEqual("1.0.0", (string)node["mod_version"]!, "The other envelope fields are unchanged.");
+        Assert.IsTrue((bool)node["data"]!["win"]!, "The payload is nested unchanged.");
+
+        var old = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", true, null);
+        Assert.AreEqual("{\"mod_version\":\"1.0.0\",\"modded\":true,\"data\":{\"win\":true}}", old,
+            "Without a mod list the envelope is byte-identical to the old format.");
+        Assert.AreEqual(0, System.Text.Json.Nodes.JsonNode.Parse(
+            RunMetricsUploader<object>.BuildEnvelope("{}", "1", false, []))!["mods"]!.AsArray().Count, "No mods is an empty array.");
+        var me = MetricsModList.LoadedMods().FirstOrDefault(m => m.Id == "Downfall");
+        Assert.IsTrue(me != null && me.Name != null && me.Version != null, "Downfall itself should be listed with its name and version.");
+
+        var listed = MetricsModList.FromManifests([
+            new ModManifest { id = "Gameplay", name = "Gameplay", version = "1.0", affectsGameplay = true },
+            new ModManifest { id = "Unflagged", version = "2.0" },
+            new ModManifest { id = "NsfwSkin", name = "Skin", version = "3.0", affectsGameplay = false },
+            new ModManifest { id = " " },
+            new ModManifest { id = "Gameplay", version = "dupe" },
+            null,
+        ]);
+        Assert.AreEqual("Gameplay,Unflagged", string.Join(",", listed.Select(e => e.Id)),
+            "Only gameplay mods (a manifest without the flag counts), once each, sorted; cosmetic and id-less ones never.");
+        return Task.CompletedTask;
     }
 
     [CardTest]
