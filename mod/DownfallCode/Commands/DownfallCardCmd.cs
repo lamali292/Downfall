@@ -126,11 +126,6 @@ public class DownfallCardCmd
                 skipXCapture);
     }
 
-    public static void ForceUpgrade(CardModel card, int upgrade = 1)
-    {
-        ForceUpgradeHelper.ForceUpgrade(card, upgrade);
-    }
-
     public static async Task AddGeneratedCardToCombatAtIndex(
         CardModel card, CardPile cardPile, int index, Player? creator)
     {

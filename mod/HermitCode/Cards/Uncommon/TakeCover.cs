@@ -45,7 +45,7 @@ public sealed class TakeCover : HermitCardModel
 
     private static void WithModifiers(DefendHermit defend, int nimble)
     {
-        DownfallCardCmd.ForceUpgrade(defend, nimble);
+        defend.StackUpgrades(nimble);
         defend.SetToFreeThisTurn();
     }
 }

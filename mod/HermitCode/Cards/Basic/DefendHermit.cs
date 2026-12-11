@@ -6,9 +6,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace Hermit.HermitCode.Cards.Basic;
 
-public class DefendHermit : HermitCardModel
+public class DefendHermit : StackableStarterCardModel
 {
-    public DefendHermit() : base(1, CardType.Skill, CardRarity.Basic, TargetType.Self)
+    public DefendHermit() : base(1, CardType.Skill, TargetType.Self)
     {
         WithBlock(5, 3);
         WithTags(CardTag.Defend);

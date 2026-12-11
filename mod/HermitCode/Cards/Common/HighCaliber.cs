@@ -37,7 +37,7 @@ public sealed class HighCaliber : HermitCardModel
 
     private static void WithModifiers(StrikeHermit strike, CardModel card)
     {
-        DownfallCardCmd.ForceUpgrade(strike, 2);
+        strike.StackUpgrades(2);
     }
 
     protected override void AddExtraArgsToDescription(LocString description)

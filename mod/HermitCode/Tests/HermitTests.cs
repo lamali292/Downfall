@@ -35,6 +35,86 @@ public class HermitTests
     
 
     // Guards the ModifyHpLost* hook override (Rugged caps a powered hit's HP loss).
+    // Reported: with Magazine active, High Caliber stayed on screen and never put its Strike+2 in hand.
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task HighCaliberGivesStrikeWhileMagazineIsActive(TestContext ctx)
+    {
+        await ctx.ClearHand();
+        await PowerCmd.Apply<MagazinePower>(new BlockingPlayerChoiceContext(), ctx.Player.Creature, 1,
+            ctx.Player.Creature, null);
+        var enemy = ctx.Combat.HittableEnemies.First();
+        var card = await ctx.AddCardToHand<HighCaliber>();
+
+        await ctx.PlayCard(card, enemy);
+
+        var strike = ctx.Player.Hand.OfType<Hermit.HermitCode.Cards.Basic.StrikeHermit>().SingleOrDefault();
+        Assert.IsTrue(strike != null, "High Caliber should add a Strike to hand while Magazine is active.");
+        Assert.IsTrue(strike!.Keywords.Contains(CardKeyword.Retain), "Magazine should make the new Strike Retain.");
+        Assert.IsTrue(card.Pile?.Type == PileType.Exhaust, "High Caliber should leave the play area (Exhaust).");
+    }
+
+    // Multiplayer syncs/rebuilds cards through ToSerializable/FromSerializable, which re-applies every upgrade level
+    // to a FRESH instance. The strike High Caliber makes is force-upgraded past its normal max, so that must not throw.
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task HighCaliberStrikeSurvivesSerializeRoundTrip(TestContext ctx)
+    {
+        await ctx.ClearHand();
+        var enemy = ctx.Combat.HittableEnemies.First();
+        var card = await ctx.AddCardToHand<HighCaliber>();
+        await ctx.PlayCard(card, enemy);
+        var strike = ctx.Player.Hand.OfType<Hermit.HermitCode.Cards.Basic.StrikeHermit>().Single();
+        var level = strike.CurrentUpgradeLevel;
+        Assert.IsTrue(level > 1, "Precondition: the strike is upgraded past its normal max.");
+
+        var copy = CardModel.FromSerializable(strike.ToSerializable());
+
+        Assert.AreEqual(level, copy.CurrentUpgradeLevel, "A rebuilt strike should keep its upgrade level.");
+    }
+
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task PlainStarterCardsStayCappedAtOneUpgrade(TestContext ctx)
+    {
+        await ctx.ClearHand();
+        var strike = await ctx.AddCardToHand<Hermit.HermitCode.Cards.Basic.StrikeHermit>();
+        var defend = (Hermit.HermitCode.Cards.Basic.DefendHermit)await ctx.AddCardToHand<Hermit.HermitCode.Cards.Basic.DefendHermit>();
+        Assert.AreEqual(1, strike.MaxUpgradeLevel, "A normal Strike has the usual +1 cap.");
+        Assert.AreEqual(1, defend.MaxUpgradeLevel, "A normal Defend has the usual +1 cap.");
+        CardCmd.Upgrade(strike);
+        Assert.IsTrue(!strike.IsUpgradable, "A normal Strike can't be upgraded twice.");
+    }
+
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task StackedDefendSurvivesSerializeRoundTripAndClone(TestContext ctx)
+    {
+        await ctx.ClearHand();
+        var defend = (Hermit.HermitCode.Cards.Basic.DefendHermit)await ctx.AddCardToHand<Hermit.HermitCode.Cards.Basic.DefendHermit>();
+        defend.StackUpgrades(3);
+        Assert.AreEqual(3, defend.CurrentUpgradeLevel, "Take Cover style stacking should reach +3.");
+
+        var rebuilt = (Hermit.HermitCode.Cards.Basic.DefendHermit)CardModel.FromSerializable(defend.ToSerializable());
+        Assert.AreEqual(3, rebuilt.CurrentUpgradeLevel, "A rebuilt Defend keeps all its levels.");
+        Assert.IsTrue(rebuilt.StackedUpgrades, "The stacking flag is saved with the card.");
+
+        var clone = (Hermit.HermitCode.Cards.Basic.DefendHermit)ctx.Combat.CloneCard(defend);
+        Assert.AreEqual(3, clone.CurrentUpgradeLevel, "A clone keeps all its levels.");
+        Assert.IsTrue(clone.StackedUpgrades, "A clone keeps the stacking flag.");
+    }
+
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task HighCaliberStrikeCloneCanStillBeInspected(TestContext ctx)
+    {
+        await ctx.ClearHand();
+        var enemy = ctx.Combat.HittableEnemies.First();
+        var card = await ctx.AddCardToHand<HighCaliber>();
+        await ctx.PlayCard(card, enemy);
+        var strike = ctx.Player.Hand.OfType<Hermit.HermitCode.Cards.Basic.StrikeHermit>().Single();
+
+        var clone = ctx.Combat.CloneCard(strike);
+
+        Assert.AreEqual(strike.CurrentUpgradeLevel, clone.CurrentUpgradeLevel, "A clone should keep the upgrade level.");
+        Assert.IsTrue(clone.MaxUpgradeLevel >= clone.CurrentUpgradeLevel, "A clone's max level must not drop below its current level.");
+    }
+
     [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
     public async Task RuggedCapsPoweredHitAtTwoAndIsConsumed(TestContext ctx)
     {
@@ -483,7 +563,7 @@ public class HermitTests
         Assert.AreEqual(1, clone.GetEnchantedReplayCount(), "A clone must not stack High Noon again.");
         Assert.AreEqual(0, clone.BaseReplayCount, "High Noon must not write into BaseReplayCount.");
 
-        var defend = await ctx.AddCardToHand<Hermit.HermitCode.Cards.Basic.DefendHermit>();
+        var defend = (Hermit.HermitCode.Cards.Basic.DefendHermit)await ctx.AddCardToHand<Hermit.HermitCode.Cards.Basic.DefendHermit>();
         Assert.AreEqual(0, defend.GetEnchantedReplayCount(), "Plain High Noon must not affect Defends.");
     }
 

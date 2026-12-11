@@ -23,7 +23,6 @@ public class DownfallPatchManager
             .Add(typeof(KeywordColorPatch))
             .Add(typeof(AddArtistHoverTipPatch))
             .Add(typeof(RichTextEffectRegistryPatch))
-            .Add(typeof(MaxUpgradeLevelPatch))
             .Add(typeof(AddExtraHpBarPatch))
             .Add(typeof(CustomIntentLabelPatch))
             .Add(typeof(CardOverlayPatch))

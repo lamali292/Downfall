@@ -7,9 +7,9 @@ using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 
 namespace Hermit.HermitCode.Cards.Basic;
 
-public class StrikeHermit : HermitCardModel
+public class StrikeHermit : StackableStarterCardModel
 {
-    public StrikeHermit() : base(1, CardType.Attack, CardRarity.Basic, TargetType.AnyEnemy)
+    public StrikeHermit() : base(1, CardType.Attack, TargetType.AnyEnemy)
     {
         WithDamage(6, 3);
         WithTags(CardTag.Strike);
