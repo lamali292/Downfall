@@ -20,7 +20,7 @@ public class Medusa : SneckoCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        var hitCount = DownfallCmd.IsDebuffed(cardPlay.Target) ? DynamicVars.HitCountCompat.IntValue : 1;
+        var hitCount = DownfallCmd.IsDebuffed(cardPlay.Target) ? DynamicVars.HitCount.IntValue : 1;
         await CommonActions.CardAttack(this, cardPlay, hitCount).Execute(ctx);
     }
 }

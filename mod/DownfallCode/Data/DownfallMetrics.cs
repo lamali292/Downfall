@@ -1,7 +1,6 @@
 ﻿using System.Reflection;
 using System.Text.Json;
 using Downfall.DownfallCode.Abstract;
-using Downfall.DownfallCode.Compatibility;
 using MegaCrit.Sts2.Core.Debug;
 using MegaCrit.Sts2.Core.Map;
 using MegaCrit.Sts2.Core.Models;
@@ -120,11 +119,12 @@ public static class DownfallMetrics
         }
 
         var progress = SaveManager.Instance.Progress;
-        var metrics = new CompatRunMetrics
+        var metrics = new RunMetrics
         {
             Ascension = run.Ascension,
             TotalPlaytime = progress.TotalPlaytime,
-            TotalWinRate = progress.Wins / (float)progress.NumberOfRuns,
+            TotalWinRate = progress.GetTotalNumberOfWins() / (float)progress.GetTotalNumberOfRuns(),
+            GameMode = run.GameMode.ToString().ToUpperInvariant(),
             NumReloads = run.NumReloads,
             BuildId = ReleaseInfoManager.Instance.ReleaseInfo?.Version ?? "NON-RELEASE-VERSION",
             BuildType = PlatformUtil.GetPlatformBranch().ToName(),
@@ -169,7 +169,6 @@ public static class DownfallMetrics
                     e.GetEntry(localPlayerId).PotionDiscarded)
                 .Select<ModelId, string>(p => p.Entry).ToList()
         };
-        RunMetricsCompat.ApplyGameMode(metrics, run);
         return metrics;
     }
 }

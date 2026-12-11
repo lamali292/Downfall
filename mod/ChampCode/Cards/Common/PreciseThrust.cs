@@ -27,7 +27,7 @@ public class PreciseThrust : ChampCardModel
         var count = 0;
         await ChampCmd.BerserkerCombo(cardPlay, () =>
         {
-            count += DynamicVars.HitCountCompat.IntValue;
+            count += DynamicVars.HitCount.IntValue;
             return Task.CompletedTask;
         });
         if (count == 0) count = 1;

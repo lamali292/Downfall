@@ -26,7 +26,7 @@ public class SwordThrow : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay).WithHitCount(DynamicVars.HitCountCompat.IntValue).Execute(ctx);
+        await CommonActions.CardAttack(this, cardPlay).WithHitCount(DynamicVars.HitCount.IntValue).Execute(ctx);
         if (Owner.ShouldBerserkerComboTrigger) return;
         await CommonActions.ApplySelf<EntangledNextTurnPower>(ctx, this);
     }

@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using Automaton.AutomatonCode.Cards.Token;
+﻿using Automaton.AutomatonCode.Cards.Token;
 using Automaton.AutomatonCode.Core;
 using Automaton.AutomatonCode.CustomEnums;
 using Automaton.AutomatonCode.Events;
@@ -61,7 +60,7 @@ public class PlatinumCore : AutomatonRelicModel, IModifyCompiledFunction
     private static void CopyUpgradeAndEnchant(CardModel source, CardModel card)
     {
         if (source.IsUpgraded)
-            card.UpgradeInternalCompat();
+            card.UpgradeInternal();
         var enchant = (EnchantmentModel?)source.Enchantment?.MutableClone();
         if (enchant == null) return;
         if (enchant.CanEnchant(card))

@@ -25,7 +25,7 @@ public class Execute : ChampCardModel, ITranscendenceCard
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue, "vfx/vfx_attack_blunt", null, "heavy_attack.mp3")
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue, "vfx/vfx_attack_blunt", null, "heavy_attack.mp3")
             .WithAttackerAnim(Core.Champ.GetJumpAnimIfApplicable(Owner.Character),
                 Core.Champ.GetJumpAttackDelayIfApplicable(Owner.Character))
             .Execute(ctx);

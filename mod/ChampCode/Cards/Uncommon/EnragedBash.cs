@@ -20,11 +20,11 @@ public class EnragedBash : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue)
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue)
             .Execute(ctx);
         await ChampCmd.BerserkerCombo(cardPlay, () =>
         {
-            DynamicVars.HitCountCompat.UpgradeValueBy(1);
+            DynamicVars.HitCount.UpgradeValueBy(1);
             return Task.CompletedTask;
         });
     }

@@ -250,8 +250,7 @@ public class AwakenedTests
         return Task.CompletedTask;
     }
 
-    // AfterDeath gained a `CardModel? source` parameter in newer game builds; older builds dispatch the
-    // source-less overload, which AfterDeathSourceCompatPatch forwards. Guards that the relic's hook runs on both.
+    // Guards that the relic's AfterDeath hook (which receives the killing card) runs.
     [CardTest(typeof(Awakened.AwakenedCode.Core.Awakened), typeof(CorpseSlugsNormal))]
     public async Task ManabombMovesManaburnToAnotherEnemyWhenCarrierDies(TestContext ctx)
     {

@@ -1,4 +1,3 @@
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Powers;
 using Hexaghost.HexaghostCode.Core;
@@ -37,7 +36,7 @@ public class BurningQuestion : HexaghostCardModel
         ];
         if (IsUpgraded)
             foreach (var cardModel in choices)
-                cardModel.UpgradeInternalCompat();
+                cardModel.UpgradeInternal();
 
         var chosen = await CardSelectCmd.FromChooseACardScreen(ctx, choices, Owner);
         if (chosen is not BurningQuestionChoiceBase choice) return;

@@ -20,7 +20,7 @@ public sealed class Horseshoe : HermitRelicModel
         if (command.ModelSource is not CardModel card) return Task.CompletedTask;
         if (card is StrikeHermit) return Task.CompletedTask;
         if (!card.Tags.Contains(CardTag.Strike) || card.Rarity != CardRarity.Basic) return Task.CompletedTask;
-        command._singleTarget = null;
+        command.SingleTarget = null;
         command._combatState = Owner.Creature.CombatState;
         command.IsRandomlyTargeted = false;
         return Task.CompletedTask;

@@ -14,7 +14,7 @@ public class ProtectTheBossPower : SlimeBossPowerModel
         decimal amount,
         ValueProp props,
         Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource, DamagePreviewTiming timing)
     {
         return target != Owner || Owner.Player == null || dealer == null || dealer.Side == Owner.Side ||
                !props.IsPoweredAttack() || SlimeQueue.GetCount(Owner.Player) == 0 ? amount : 0M;

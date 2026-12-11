@@ -24,7 +24,7 @@ public class SoulStrike : AwakenedCardModel
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
         await CommonActions.CardAttack(this, cardPlay)
-            .WithHitCount(DynamicVars.HitCountCompat.IntValue)
+            .WithHitCount(DynamicVars.HitCount.IntValue)
             .Execute(ctx);
     }
 

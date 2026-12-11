@@ -33,7 +33,7 @@ public sealed class PetGhost() : HermitRelicModel(RelicRarity.Rare, false)
     }
 
     public override decimal ModifyHpLostAfterOstyLate(Creature target, decimal amount, ValueProp props,
-        Creature? dealer, CardModel? cardSource)
+        Creature? dealer, CardModel? cardSource, DamagePreviewTiming timing)
     {
         if (target != Owner.Creature || amount < Owner.Creature.CurrentHp || UsedThisCombat)
             return amount;

@@ -1,5 +1,5 @@
+using MegaCrit.Sts2.Core.Runs;
 using BaseLib.Commands;
-using Downfall.DownfallCode.Compatibility;
 using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -113,7 +113,7 @@ public class DownfallCardSelectionCmd
                 prefs,
                 cards,
                 pileTypes);
-        var selector = CardSelectCmdCompatibility.GetCurrentSelector(player);
+        var selector = RunManager.Instance.CardSelectorStack.GetSelector(player);
         if (selector == null)
             return [];
 
@@ -137,7 +137,7 @@ public class DownfallCardSelectionCmd
                 prefs,
                 filter,
                 pileTypes);
-        var selector = CardSelectCmdCompatibility.GetCurrentSelector(player);
+        var selector = RunManager.Instance.CardSelectorStack.GetSelector(player);
         if (selector == null)
             return [];
 

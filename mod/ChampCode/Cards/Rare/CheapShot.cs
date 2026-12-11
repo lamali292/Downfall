@@ -36,7 +36,7 @@ public class CheapShot : ChampCardModel
     {
         if (CombatState?.Encounter == null || cardPlay.Target == null) return;
         var isBoss = IsBoss(cardPlay.Target);
-        var hits = isBoss ? DynamicVars.HitCountCompat.IntValue : 1;
+        var hits = isBoss ? DynamicVars.HitCount.IntValue : 1;
         await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
         if (!isBoss) await CreatureCmd.Stun(cardPlay.Target);
     }

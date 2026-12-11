@@ -39,7 +39,7 @@ public class CleanUp : AutomatonCardModel
         if (card != null)
         {
             await CardCmd.Exhaust(ctx, card);
-            hitCount = IsJunk(card) ? DynamicVars.HitCountCompat.IntValue : 1;
+            hitCount = IsJunk(card) ? DynamicVars.HitCount.IntValue : 1;
         }
 
         await CommonActions.CardAttack(this, cardPlay, hitCount).Execute(ctx);

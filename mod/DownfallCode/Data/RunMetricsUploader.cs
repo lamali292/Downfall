@@ -2,7 +2,6 @@
 using System.Reflection;
 using System.Text;
 using System.Text.Json;
-using Downfall.DownfallCode.Compatibility;
 using MegaCrit.Sts2.Core.AutoSlay;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Logging;
@@ -160,7 +159,7 @@ public sealed class RunMetricsUploader<TPayload>
         var log = _config.Logger;
         var mod = _config.ModName;
 
-        if (!RunMetricsCompat.ShouldUploadRunMetrics()) return false;
+        if (!MetricUtilities.ShouldUploadMetrics(isRunMetrics: true)) return false;
 
         if (string.IsNullOrEmpty(_config.ApiKey))
         {
@@ -180,7 +179,7 @@ public sealed class RunMetricsUploader<TPayload>
             return false;
         }
 
-        var gameMode = RunMetricsCompat.GetGameMode(run);
+        var gameMode = run.GameMode.ToString().ToUpperInvariant();
         if (!_config.AllowedGameModes.Contains(gameMode))
         {
             log?.Info($"[{mod}] Skipping metrics upload, game mode {gameMode} is not uploaded.");

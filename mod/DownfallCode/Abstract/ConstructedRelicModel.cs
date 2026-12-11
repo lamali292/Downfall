@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using BaseLib.Abstracts;
+﻿using BaseLib.Abstracts;
 using MegaCrit.Sts2.Core.Entities.Relics;
 using MegaCrit.Sts2.Core.HoverTips;
 using MegaCrit.Sts2.Core.Localization.DynamicVars;
@@ -107,7 +106,7 @@ public abstract class ConstructedRelicModel(RelicRarity rarity, bool autoAdd = t
     {
         return WithCardTip<T>((hoverCard, relic) =>
         {
-            hoverCard.UpgradeInternalCompat();
+            hoverCard.UpgradeInternal();
             modifyTipCard?.Invoke(hoverCard, relic);
         });
     }

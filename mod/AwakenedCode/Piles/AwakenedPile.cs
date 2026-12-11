@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using Awakened.AwakenedCode.Cards.Token;
+﻿using Awakened.AwakenedCode.Cards.Token;
 using Awakened.AwakenedCode.Core;
 using Awakened.AwakenedCode.Events;
 using Awakened.AwakenedCode.Vfx;
@@ -92,7 +91,7 @@ public class AwakenedPile() : CustomPile(Spellbook)
         var spell = state.CreateCard(canonical, owner);
         if (AwakenedModel.IsAwakened(owner) && spell.IsUpgradable)
         {
-            spell.UpgradeInternalCompat();
+            spell.UpgradeInternal();
             spell.FinalizeUpgradeInternal();
         }
 

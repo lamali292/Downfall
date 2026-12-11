@@ -1,4 +1,3 @@
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Abstract;
 using Downfall.DownfallCode.Commands;
@@ -22,7 +21,7 @@ public class SleevedAce : SneckoRelicModel
         WithTip(new RelicTooltipSource(_ =>
         {
             var tip = ModelDb.Card<MarkedCard>().ToMutable();
-            tip.UpgradeInternalCompat();
+            tip.UpgradeInternal();
             return HoverTipFactory.FromCard(tip);
         }));
     }

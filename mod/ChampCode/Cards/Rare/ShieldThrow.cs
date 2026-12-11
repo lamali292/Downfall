@@ -36,7 +36,7 @@ public class ShieldThrow : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue).Execute(ctx);
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue).Execute(ctx);
         if (Owner.ShouldDefensiveComboTrigger) return;
         await CommonActions.ApplySelf<NoBlockNextTurnPower>(ctx, this);
     }

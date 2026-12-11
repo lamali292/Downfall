@@ -32,7 +32,7 @@ public class OtherworldlySlash : SneckoCardModel, IHasGift
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        var hits = PlayedOffClassThisTurn ? DynamicVars.HitCountCompat.IntValue : 1;
+        var hits = PlayedOffClassThisTurn ? DynamicVars.HitCount.IntValue : 1;
         await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }

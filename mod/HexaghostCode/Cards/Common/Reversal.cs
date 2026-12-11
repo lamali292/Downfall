@@ -24,7 +24,7 @@ public class Reversal : HexaghostCardModel
     {
         // Read before Extinguish: the hits depend on the flame being ignited right now.
         var ignited = HexaghostCmd.IsIgnited(Owner, this);
-        var hits = ignited ? DynamicVars.HitCountCompat.IntValue : 1;
+        var hits = ignited ? DynamicVars.HitCount.IntValue : 1;
         if (ignited)
         {
             // Here it's maybe relevant if the Extinguish happens between attack 1 and attacks 2 and 3

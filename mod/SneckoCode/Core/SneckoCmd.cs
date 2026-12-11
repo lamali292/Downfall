@@ -1,5 +1,4 @@
 ﻿using MegaCrit.Sts2.Core.Commands;
-using Downfall.DownfallCode.Compatibility;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Entities.Players;
 using MegaCrit.Sts2.Core.Entities.Powers;
@@ -47,9 +46,9 @@ public static class SneckoCmd
         var cards = CardFactory.CreateForReward(player, amount, options).Select(e => e.Card).ToList();
         if (gift.IsUpgraded)
             foreach (var card in cards)
-                card.UpgradeInternalCompat();
+                card.UpgradeInternal();
 
-        var cardReward = GameApiCompat.CreateCardReward(cards, CardCreationSource.Other, player, options);
+        var cardReward = new CardReward(cards, CardCreationSource.Other, player, options);
         // Gold is its own reward so it can be taken without picking a card (and vice versa).
         List<Reward> rewards = [cardReward];
         if (gift.Gold is > 0) rewards.Add(new GoldReward(gift.Gold.Value, player));

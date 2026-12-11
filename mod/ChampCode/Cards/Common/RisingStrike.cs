@@ -31,7 +31,7 @@ public class RisingStrike : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        var hits = WasLastCardPlayedFinisher ? DynamicVars.HitCountCompat.IntValue : 1;
+        var hits = WasLastCardPlayedFinisher ? DynamicVars.HitCount.IntValue : 1;
         await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }

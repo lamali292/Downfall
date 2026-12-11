@@ -14,7 +14,7 @@ public class ScopeOutPower() : HermitPowerModel(PowerType.Buff, PowerStackType.S
         if (command.Attacker != Owner || !(command.ModelSource is CardModel card &&
                                            card.Tags.Contains(CardTag.Strike) &&
                                            card.Rarity == CardRarity.Basic)) return Task.CompletedTask;
-        command._singleTarget = null;
+        command.SingleTarget = null;
         command._combatState = CombatState;
         command.IsRandomlyTargeted = false;
         return Task.CompletedTask;

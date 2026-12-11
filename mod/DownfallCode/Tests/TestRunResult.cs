@@ -13,10 +13,8 @@ public sealed record TestRunResult(
 {
 	[JsonIgnore] public bool Success => Failed.Count == 0;
 
-	public void WriteJson(string path)
-	{
-		var json = JsonSerializer.Serialize(this, new JsonSerializerOptions { WriteIndented = true });
-		Directory.CreateDirectory(Path.GetDirectoryName(path)!);
-		File.WriteAllText(path, json);
-	}
+	public const string LogMarker = "DOWNFALL_TEST_RESULT:";
+
+	/// <summary>Single-line JSON, so the whole result fits on one game-log line.</summary>
+	public string ToJson() => JsonSerializer.Serialize(this);
 }

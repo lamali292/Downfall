@@ -1,5 +1,5 @@
-﻿using System.Reflection;
-using Downfall.DownfallCode.Compatibility;
+﻿using MegaCrit.Sts2.Core.CardSelection;
+using System.Reflection;
 using MegaCrit.Sts2.Core.AutoSlay;
 using MegaCrit.Sts2.Core.Combat;
 using MegaCrit.Sts2.Core.Context;
@@ -29,7 +29,7 @@ public class CardTestRunner
 		var started = DateTime.UtcNow;
 		var wasTestMode = TestMode.IsOn;
 		TestMode.IsOn = true;
-		var selectorScope = CardSelectCmdCompatibility.UseSelector(new FirstCardSelector());
+		var selectorScope = CardSelectorStack.SetTestSelector(new FirstCardSelector());
 
 		try
 		{
@@ -41,6 +41,7 @@ public class CardTestRunner
 			// unresolvable types (e.g. dynamic/reflection-emit assemblies) - skip those rather than
 			// aborting the whole scan.
 			var testMethods = AppDomain.CurrentDomain.GetAssemblies()
+				.Where(a => !DownfallMainFile.ExcludedSubmodAssemblies.Contains(a))
 				.SelectMany(GetLoadableTypes)
 				.SelectMany(t => t.GetMethods())
 				.Where(m => m.GetCustomAttributes(typeof(CardTestAttribute), false).Length > 0)
@@ -196,7 +197,7 @@ public class CardTestRunner
 			.Select(netId => Player.CreateForNewRun(characterModel, UnlockState.all, (ulong)netId))
 			.ToList();
 
-		_run = GameApiCompat.CreateRunStateForTest(newPlayers, seed);
+		_run = RunState.CreateForTest(newPlayers, seed: seed);
 		var run = _run;
 		// A bare test RunState has no map progression, so RunState.CurrentMapPointHistoryEntry is
 		// null - that NREs in code that assumes a real run (e.g. CardReward.OnSelect logging card
@@ -211,9 +212,9 @@ public class CardTestRunner
 		var encounter = attr.EncounterType != null
 			? ((EncounterModel)ModelDb.GetById<AbstractModel>(ModelDb.GetId(attr.EncounterType))).ToMutable()
 			: ModelDb.AllEncounters.First().ToMutable();
-		encounter.DebugRandomizeRngCompat();
+		encounter.DebugRandomizeRng();
 
-		var combat = GameApiCompat.CreateCombatState(encounter, run);
+		var combat = new CombatState(encounter, run, runModels: run.RunModels, dominion: run.Dominion);
 		foreach (var p in players) combat.AddPlayer(p);
 
 		if (!encounter.HaveMonstersBeenGenerated)

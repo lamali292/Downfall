@@ -10,7 +10,6 @@ using Downfall.DownfallCode.Config;
 using Downfall.DownfallCode.CustomEnums;
 using Downfall.DownfallCode.Data;
 using Downfall.DownfallCode.Localization;
-using Downfall.DownfallCode.Multiplayer;
 using Downfall.DownfallCode.Nodes;
 using Downfall.DownfallCode.Patches;
 using Downfall.DownfallCode.Utils;
@@ -81,62 +80,58 @@ public static class DownfallMainFile
         FmodStudio.RegisterBank("res://Downfall/audio/Master.strings.bank");
         FmodStudio.RegisterBank("res://Downfall/audio/Downfall.bank");
 
-        DisabledCharacterSync.CaptureStartupState();
-
         List<string> list =
             ["Automaton", "Awakened", "Champ", "SlimeBoss", "Hermit", "Guardian", "Snecko", "Hexaghost"];
 
         foreach (var se in list) InitializeSubmod(se);
     }
 
-    private static bool IsSubmodHidden(string name)
-    {
-        return DownfallConfig.IsDisabled(name);
-    }
-
     private static void InitializeSubmod(string name)
     {
-        if (IsSubmodHidden(name))
+        if (ReplaceableSubmod.IsSupersededBy($"{name}Beta"))
         {
-            Logger.Info($"{name} is hidden via config - skipping load.");
+            ExcludeFromModelScan(name);
             return;
         }
 
-        if (!ReplaceableSubmod.IsSupersededBy($"{name}Beta"))
-            InitializeSubmod(name,
-                $"{name}.{name}Code.{name}MainFile");
+        InitializeSubmod(name, $"{name}.{name}Code.{name}MainFile");
+    }
+
+    /// <summary>Character assemblies the game loaded but this mod left out (hidden or superseded); not scanned for tests.</summary>
+    internal static readonly HashSet<Assembly> ExcludedSubmodAssemblies = [];
+
+    private static Assembly? FindGameLoadedSubmod(string name)
+    {
+        var loadContext = AssemblyLoadContext.GetLoadContext(typeof(DownfallMainFile).Assembly);
+        return loadContext?.Assemblies.FirstOrDefault(a => a.GetName().Name == name);
+    }
+
+    /// <summary>
+    ///     A superseded character's dll is still loaded by the game (it is listed in the manifest), and the game builds its
+    ///     model database from the mod's assemblies - so take it out of that list, or the never-initialized character would show up anyway.
+    /// </summary>
+    private static void ExcludeFromModelScan(string name)
+    {
+        var assembly = FindGameLoadedSubmod(name);
+        if (assembly == null) return;
+        ExcludedSubmodAssemblies.Add(assembly);
+        foreach (var mod in ModManager.Mods.Where(m => m.manifest?.id == ModId))
+            mod.assemblies.Remove(assembly);
     }
 
     private static void InitializeSubmod(string name, string mainTypeName)
     {
         try
         {
-            var downfallDir = Path.GetDirectoryName(typeof(DownfallMainFile).Assembly.Location) ?? "";
-
-            var pckPath = Path.Combine(downfallDir, $"{name}.pck");
-            if (File.Exists(pckPath))
+            // The game loads the character dll/pck itself, from the manifest's extra_dlls / extra_pcks (Workshop rules
+            // forbid loading dlls or packs from mod code).
+            var assembly = FindGameLoadedSubmod(name);
+            if (assembly == null)
             {
-                if (!ProjectSettings.LoadResourcePack(pckPath))
-                    Logger.Error($"Godot errored while loading {name}'s resource pack at '{pckPath}'.");
-            }
-            else
-            {
-                Logger.Error($"{name}.pck not found at '{pckPath}' - its assets will not be available.");
-            }
-
-            var dllPath = Path.Combine(downfallDir, $"{name}.dll");
-            if (!File.Exists(dllPath))
-            {
-                Logger.Error($"{name}.dll not found at '{dllPath}' - internal {name} submod will not be loaded.");
+                Logger.Error($"{name}.dll was not loaded by the game (manifest extra_dlls) - internal {name} submod will not be loaded.");
                 return;
             }
 
-            var loadContext = AssemblyLoadContext.GetLoadContext(typeof(DownfallMainFile).Assembly);
-            var assembly = loadContext != null
-                ? loadContext.LoadFromAssemblyPath(dllPath)
-                : Assembly.LoadFrom(dllPath);
-
-            ModManager.AssociateAssemblyWithMod(ModId, assembly);
             DownfallMetrics.AllowAssembly(assembly);
 
             var mainFile = assembly.GetType(mainTypeName);
