@@ -9,6 +9,9 @@ const SKIP_EXTENSIONS: Array[String] = [
 # so unlike SKIP_EXTENSIONS they're just dropped outright rather than replaced by an import.
 const EXCLUDE_EXTENSIONS: Array[String] = [
 	".kra",
+	".pdn",
+	".py",
+	"~", # editor backups (.kra~, .png~)
 ]
 
 const REMAP_PATH_KEYS: Array[String] = [

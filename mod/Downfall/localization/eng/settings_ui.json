@@ -3,6 +3,14 @@
   "DOWNFALL-UI.title": "UI",
   "DOWNFALL-INTERNAL.title": "Internal",
   "DOWNFALL-SYNC.title": "Sync",
+  "DOWNFALL-HIDE_SECTION.title": "Disable Characters",
+  "DOWNFALL-CHARACTER_MISMATCH.title": "Downfall Mismatch",
+  "DOWNFALL-CHARACTER_MISMATCH.combined": "{characters}\n\n{original}",
+  "DOWNFALL-CHARACTER_MISMATCH.body": "The host has different Downfall characters enabled than you.\n\n{table}\n\nChange the \"Disable Characters\" settings in Downfall's mod settings to match the host, then restart the game.",
+  "DOWNFALL-CHARACTER_MISMATCH.table.character": "Character",
+  "DOWNFALL-CHARACTER_MISMATCH.table.host": "Host",
+  "DOWNFALL-CHARACTER_MISMATCH.table.you": "You",
+  "DOWNFALL-CHARACTER_MISMATCH.ok": "OK",
 
   "DOWNFALL-PRISMATIC_OPTION.title": "Kaleidoscope and Prismatic Gem Option",
   "DOWNFALL-PRISMATIC_OPTION.VanillaOnly": "Vanilla Only",
@@ -11,6 +19,33 @@
   "DOWNFALL-PRISMATIC_OPTION.Same": "Same",
   "DOWNFALL-PRISMATIC_OPTION.All": "All",
   "DOWNFALL-PRISMATIC_OPTION.hover.desc": "Controls which characters' cards Kaleidoscope and Prismatic Gem can pull from (doesn't affect other mods).\n\nSame: only Downfall cards if you're a Downfall character, vanilla cards if you're a base-game character.",
+
+  "DOWNFALL-HIDE_AUTOMATON.title": "Disable Automaton",
+  "DOWNFALL-HIDE_AUTOMATON.hover.desc": "Disables Automaton entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_AWAKENED.title": "Disable Awakened",
+  "DOWNFALL-HIDE_AWAKENED.hover.desc": "Disables Awakened One entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_CHAMP.title": "Disable Champ",
+  "DOWNFALL-HIDE_CHAMP.hover.desc": "Disables the Champ entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_COLLECTOR.title": "Disable Collector",
+  "DOWNFALL-HIDE_COLLECTOR.hover.desc": "Disables the Collector entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_GUARDIAN.title": "Disable Guardian",
+  "DOWNFALL-HIDE_GUARDIAN.hover.desc": "Disables the Guardian entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_HERMIT.title": "Disable Hermit",
+  "DOWNFALL-HIDE_HERMIT.hover.desc": "Disables the Hermit entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_HEXAGHOST.title": "Disable Hexaghost",
+  "DOWNFALL-HIDE_HEXAGHOST.hover.desc": "Disables Hexaghost entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_SLIMEBOSS.title": "Disable Slimeboss",
+  "DOWNFALL-HIDE_SLIMEBOSS.hover.desc": "Disables the Slime Boss entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
+
+  "DOWNFALL-HIDE_SNECKO.title": "Disable Snecko",
+  "DOWNFALL-HIDE_SNECKO.hover.desc": "Disables Snecko entirely. It will not be loaded, and will not appear anywhere. Requires a restart to take effect.",
   
   "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.title": "Compendium Search Tools",
   "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.hover.desc": "Internal tooling for finding content while developing Downfall: a search and character/rarity filter sidebar on the relic collection and potion lab, and a Singleplayer Cards tickbox in the card library. Not needed for normal play. Takes effect the next time those screens open.",

@@ -12,6 +12,7 @@ using Downfall.DownfallCode.Data;
 using Downfall.DownfallCode.Localization;
 using Downfall.DownfallCode.Nodes;
 using Downfall.DownfallCode.Patches;
+using Downfall.DownfallCode.Multiplayer;
 using Downfall.DownfallCode.Utils;
 using Godot;
 using MegaCrit.Sts2.Core.Localization;
@@ -33,6 +34,7 @@ public static class DownfallMainFile
 
     public static void Initialize()
     {
+        DisabledCharacterSync.CaptureStartupState();
         BundledSubmodLocRegistry.Register(ModId);
         PostInitRegistry.Register(PostModelInit);
         CustomLocTableManager.Register("card_modifiers");
@@ -88,6 +90,13 @@ public static class DownfallMainFile
 
     private static void InitializeSubmod(string name)
     {
+        if (DownfallConfig.IsDisabled(name))
+        {
+            Logger.Info($"{name} is hidden via config - skipping load.");
+            ExcludeFromModelScan(name);
+            return;
+        }
+
         if (ReplaceableSubmod.IsSupersededBy($"{name}Beta"))
         {
             ExcludeFromModelScan(name);
