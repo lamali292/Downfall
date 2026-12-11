@@ -3,16 +3,16 @@
   "name": "Downfall",
   "author": "lamali, Blue Guy",
   "description": "A port of Downfall 1's characters refreshed and updated for Slay The Spire 2.",
-  "version": "0.1.29",
+  "version": "0.1.28",
   "has_pck": true,
   "has_dll": true,
   "extra_dlls": ["Automaton.dll", "Awakened.dll", "Champ.dll", "SlimeBoss.dll", "Hermit.dll", "Guardian.dll", "Snecko.dll", "Hexaghost.dll"],
   "extra_pcks": ["Automaton.pck", "Awakened.pck", "Champ.pck", "SlimeBoss.pck", "Hermit.pck", "Guardian.pck", "Snecko.pck", "Hexaghost.pck"],
-  "min_game_version": "0.115.0",
+  "min_game_version": "0.111.1",
   "dependencies": [
     {
       "id": "BaseLib",
-      "min_version": "3.4.9"
+      "min_version": "3.4.8"
     }
   ],
   "affects_gameplay": true
