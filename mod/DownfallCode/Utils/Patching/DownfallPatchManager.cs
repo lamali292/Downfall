@@ -79,7 +79,9 @@ public class DownfallPatchManager
         patcher.Add(typeof(VoidFormBonePatch))
             .Add(typeof(SerpentFormBonePatch))
             .Add(typeof(ReaperFormBonePatch))
-            .Add(typeof(EchoFormBonePatch));
+            .Add(typeof(EchoFormBonePatch))
+            .Add(typeof(AdvertiseDisabledCharactersPatch))
+            .Add(typeof(CharacterMismatchPopupPatch));
 
         patcher.PatchAll();
     }
