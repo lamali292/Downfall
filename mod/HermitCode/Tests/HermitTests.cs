@@ -34,6 +34,23 @@ public class HermitTests
         CombatManager.Instance.History.Entries.OfType<DeadOnEntry>().Count(e => e.CardPlay?.Card == card);
     
 
+    // Guards the ModifyHpLost* hook override (Rugged caps a powered hit's HP loss).
+    [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
+    public async Task RuggedCapsPoweredHitAtTwoAndIsConsumed(TestContext ctx)
+    {
+        var choiceCtx = new BlockingPlayerChoiceContext();
+        var player = ctx.Player.Creature;
+        var enemy = ctx.Combat.HittableEnemies.First();
+        await CreatureCmd.SetCurrentHp(player, player.MaxHp);
+        await PowerCmd.Apply<RuggedPower>(choiceCtx, player, 1, player, null);
+
+        var before = player.CurrentHp;
+        await CreatureCmd.Damage(choiceCtx, player, 10m, MegaCrit.Sts2.Core.ValueProps.ValueProp.Move, enemy);
+
+        Assert.AreEqual(2, before - player.CurrentHp - player.Block, "Rugged should cap the hit's HP loss at 2.");
+        Assert.IsTrue(!player.HasPower<RuggedPower>(), "Rugged's single stack should be consumed after reducing a hit.");
+    }
+
     // The test combat is a normal fight, so a kill with Dead or Alive must grant the Monster bounty (20 gold).
     [CardTest(typeof(Hermit.HermitCode.Core.Hermit))]
     public async Task DeadOrAliveGrantsMonsterGoldOnKill(TestContext ctx)

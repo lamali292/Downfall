@@ -1,0 +1,5 @@
+{
+  "DOWNFALL-SOUL_BURN_POWER.title": "حرق الروح",
+  "DOWNFALL-SOUL_BURN_POWER.description": "خلال [blue]3[/blue] أدوار، يفقد هذا العدو HP في بداية دوره، ثم يُزال [gold]حرق الروح[/gold].",
+  "DOWNFALL-SOUL_BURN_POWER.smartDescription": "خلال [blue]{Turns}[/blue] {Turns:plural:دور|أدوار}، يفقد هذا العدو [blue]{Amount}[/blue] HP في بداية دوره، ثم يُزال [gold]حرق الروح[/gold]."
+}

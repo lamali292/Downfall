@@ -23,7 +23,6 @@ public static class TestMainFile
     private const string EnvFilter = "DOWNFALL_TEST_FILTER";
 
     /// Where the JSON result is written. Defaults to user://downfall_tests.json.
-    private const string EnvOutput = "DOWNFALL_TEST_OUTPUT";
 
     private static bool _autoRunStarted;
 
@@ -71,11 +70,8 @@ public static class TestMainFile
         {
             await WaitForSaveManagerReady();
             var result = await RunTests(System.Environment.GetEnvironmentVariable(EnvFilter));
-            var output = System.Environment.GetEnvironmentVariable(EnvOutput);
-            if (string.IsNullOrEmpty(output))
-                output = ProjectSettings.GlobalizePath("user://downfall_tests.json");
-            result.WriteJson(output);
-            Logger.Info($"Test results written to {output}");
+            // Reported through the game log (a single marker line) rather than a file: mods don't write to arbitrary paths.
+            Logger.Info(TestRunResult.LogMarker + result.ToJson());
             exitCode = result.Success ? 0 : 1;
         }
         catch (Exception e)

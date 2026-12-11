@@ -1,5 +1,4 @@
 using BaseLib.Abstracts;
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Patches.Content;
 using Downfall.DownfallCode.CustomEnums;
 using Guardian.GuardianCode.Core;
@@ -114,7 +113,7 @@ public class GemFinderReward(int choosable, int choices, Player player) : Custom
             IEnumerable<CardModel> selectedCards;
             if (TestMode.IsOn)
             {
-                var selector = CardSelectCmdCompatibility.GetCurrentSelector(Player);
+                var selector = RunManager.Instance.CardSelectorStack.GetSelector(Player);
                 if (selector == null)
                     selectedCards = [];
                 else

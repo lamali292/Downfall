@@ -19,7 +19,7 @@ public class RapidStrikes : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue).Execute(ctx);
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue).Execute(ctx);
         Owner.RunState.Rng.CombatCardSelection.NextItem(Owner.Hand
                 .Where(c => c.Tags.Contains(CardTag.Strike) && !c.EnergyCost.CostsX && c.EnergyCost.GetAmountToSpend() > 0)
             )?

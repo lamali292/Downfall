@@ -1,4 +1,3 @@
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Commands;
 using Downfall.DownfallCode.Interfaces;
@@ -62,9 +61,9 @@ public abstract class Package<T1, T2, T3> : GuardianCardModel, IPackageCard, IMo
         var card3 = ModelDb.Card<T3>().ToMutable();
         if (IsUpgraded)
         {
-            card1.UpgradeInternalCompat();
-            card2.UpgradeInternalCompat();
-            card3.UpgradeInternalCompat();
+            card1.UpgradeInternal();
+            card2.UpgradeInternal();
+            card3.UpgradeInternal();
         }
 
         description.Add("card1", card1.Title);

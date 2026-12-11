@@ -9,7 +9,7 @@ namespace Hermit.HermitCode.Powers;
 public sealed class RuggedPower : HermitPowerModel
 {
     public override decimal ModifyHpLostBeforeOsty(Creature target, decimal amount, ValueProp props, Creature? dealer,
-        CardModel? cardSource)
+        CardModel? cardSource, DamagePreviewTiming timing)
     {
         if (target != Owner || Amount <= 0 || amount <= 0m || !props.IsPoweredAttack())
             return amount;

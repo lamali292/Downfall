@@ -1,4 +1,3 @@
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Champ.ChampCode.Cards.Basic;
 using Champ.ChampCode.Core;
@@ -31,7 +30,7 @@ public class TripleStrike : ChampCardModel
     private static IHoverTip StrikeTip(CardModel card)
     {
         var strike = ModelDb.Card<StrikeChamp>().ToMutable();
-        if (card.IsUpgraded) strike.UpgradeInternalCompat();
+        if (card.IsUpgraded) strike.UpgradeInternal();
         strike.EnergyCost.SetThisCombat(0);
         strike.AddKeyword(ChampKeyword.TriggerSkillBonus);
         strike.ToEcho();
@@ -49,7 +48,7 @@ public class TripleStrike : ChampCardModel
             var card = CombatState.CreateCard(model, Owner);
             card.AddKeyword(ChampKeyword.TriggerSkillBonus);
             card.ToEcho();
-            if (IsUpgraded) card.UpgradeInternalCompat();
+            if (IsUpgraded) card.UpgradeInternal();
             card.EnergyCost.SetThisCombat(0);
             cardInstances.Add(card);
         }

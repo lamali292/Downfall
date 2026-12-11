@@ -1,0 +1,18 @@
+﻿{
+  "HEXAGHOST-BOLSTERING_GHOSTFLAME.title": "شعلة الشبح المعززة",
+  "HEXAGHOST-BOLSTERING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقة قدرة.\n\n[b]عند الإشعال:[/b]\n- اكسب {Block:diff()} [gold]درعًا[/gold].\n- اكسب {StrengthPower:diff()} [gold]قوة[/gold].",
+  "HEXAGHOST-CRUSHING_GHOSTFLAME.title": "شعلة الشبح الساحقة",
+  "HEXAGHOST-CRUSHING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقتي مهارة.\n\n[b]عند الإشعال:[/b]\n- ألحق {Damage:diff()} ضررًا{TargetsAll:cond: بجميع الأعداء|} مرتين.",
+  "HEXAGHOST-INFERNO_GHOSTFLAME.title": "شعلة الشبح الجهنمية",
+  "HEXAGHOST-INFERNO_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- أنفق {energyPrefix:energyIcons(3)}.\n\n[b]عند الإشعال:[/b]\n- ألحق {Damage:diff()} ضررًا{TargetsAll:cond: بجميع الأعداء|} عن كل شعلة شبح [gold]مشتعلة[/gold].\n- إذا كانت جميع شعلات الشبح [gold]مشتعلة[/gold]، اكسب {IntensityPower:diff()} [gold]توهجًا[/gold].\n- [gold]أطفئ[/gold] جميع شعلات الشبح الأخرى.\n\n[b]نهاية الدور:[/b]\n- [gold]تنطفئ[/gold] من تلقاء نفسها.",
+  "HEXAGHOST-SEARING_GHOSTFLAME.title": "شعلة الشبح الحارقة",
+  "HEXAGHOST-SEARING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقتي هجوم.\n\n[b]عند الإشعال:[/b]\n- طبّق {Soulburn:diff()} [gold]إحراق الروح[/gold]{TargetsAll:cond: على جميع الأعداء|} مرتين.",
+  "HEXAGHOST-OFFCLASS_BOLSTERING_GHOSTFLAME.title": "شعلة الشبح المعززة (خارج الفئة)",
+  "HEXAGHOST-OFFCLASS_BOLSTERING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقة قدرة [gold]خارج الفئة[/gold].\n\n[b]عند الإشعال:[/b]\n- اكسب {Block:diff()} [gold]درعًا[/gold].\n- اكسب {StrengthPower:diff()} [gold]قوة[/gold].",
+  "HEXAGHOST-OFFCLASS_CRUSHING_GHOSTFLAME.title": "شعلة الشبح الساحقة (خارج الفئة)",
+  "HEXAGHOST-OFFCLASS_CRUSHING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقتي مهارة [gold]خارج الفئة[/gold].\n\n[b]عند الإشعال:[/b]\n- ألحق {Damage:diff()} ضررًا{TargetsAll:cond: بجميع الأعداء|} مرتين.",
+  "HEXAGHOST-OFFCLASS_INFERNO_GHOSTFLAME.title": "شعلة الشبح الجهنمية (خارج الفئة)",
+  "HEXAGHOST-OFFCLASS_INFERNO_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- أنفق {energyPrefix:energyIcons(3)} على بطاقات [gold]خارج الفئة[/gold].\n\n[b]عند الإشعال:[/b]\n- ألحق {Damage:diff()} ضررًا{TargetsAll:cond: بجميع الأعداء|} عن كل شعلة شبح [gold]مشتعلة[/gold].\n- [gold]أطفئ[/gold] جميع شعلات الشبح الأخرى.\n\n[b]نهاية الدور:[/b]\n- [gold]تنطفئ[/gold] من تلقاء نفسها.",
+  "HEXAGHOST-OFFCLASS_SEARING_GHOSTFLAME.title": "شعلة الشبح الحارقة (خارج الفئة)",
+  "HEXAGHOST-OFFCLASS_SEARING_GHOSTFLAME.description": "[b]للإشعال:[/b]\n- العب بطاقتي هجوم [gold]خارج الفئة[/gold].\n\n[b]عند الإشعال:[/b]\n- طبّق {Soulburn:diff()} [gold]إحراق الروح[/gold]{TargetsAll:cond: على جميع الأعداء|} مرتين."
+}

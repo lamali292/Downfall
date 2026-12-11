@@ -32,7 +32,7 @@ public class RecursiveStrike : AutomatonCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue)
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue)
             .WithHitFx("vfx/vfx_attack_slash")
             .Execute(ctx);
         for (var i = 0; i < DynamicVars.Cards.IntValue; i++)

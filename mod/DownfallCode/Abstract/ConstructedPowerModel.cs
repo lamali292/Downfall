@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using BaseLib.Abstracts;
+﻿using BaseLib.Abstracts;
 using BaseLib.Cards.Variables;
 using BaseLib.Extensions;
 using MegaCrit.Sts2.Core.Entities.Creatures;
@@ -35,7 +34,7 @@ public abstract class ConstructedPowerModel(
         return WithTip(new PowerTooltipSource(power =>
         {
             var mutable = ModelDb.Card<T>().ToMutable();
-            mutable.UpgradeInternalCompat();
+            mutable.UpgradeInternal();
             if (mutable is T obj2) modifyTipCard?.Invoke(obj2, power);
             return HoverTipFactory.FromCard(mutable);
         }));

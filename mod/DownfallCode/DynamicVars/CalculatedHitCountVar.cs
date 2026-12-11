@@ -11,9 +11,7 @@ namespace Downfall.DownfallCode.DynamicVars;
 
 /// <summary>
 ///     A calculated hit-count variable whose preview also runs <c>Hook.ModifyAttackHitCount</c>, so relics that change
-///     the number of hits (Thumbscrew, ...) show up in the card text. Newer game builds ship this as
-///     <c>CalculatedHitCountVar</c>; older ones don't have it, and the hook itself exists on both, so this version
-///     works everywhere. Create it with <c>DownfallCardModel.WithCalculatedHitCountVar</c>.
+///     the number of hits (Thumbscrew, ...) show up in the card text. Create it with <c>DownfallCardModel.WithCalculatedHitCountVar</c>.
 /// </summary>
 public class DownfallCalculatedHitCountVar(string name) : CustomCalculatedVar(name)
 {
@@ -32,26 +30,5 @@ public static class HitCountPreview
     {
         if (!runGlobalHooks || card.CombatState == null) return hits;
         return Hook.ModifyAttackHitCount(card.CombatState, DamageCmd.Attack(0m).FromCard(card, null), hits);
-    }
-}
-
-/// <summary>
-///     A copy of the game's <c>HitCountVar</c> ("HitCount", {HitCount} in card text): the number of hits of an attack,
-///     previewed through <c>Hook.ModifyAttackHitCount</c> (Thumbscrew, ...). Older game builds don't ship
-///     <c>HitCountVar</c>, so this version works everywhere. Read it with <c>DynamicVars.HitCountCompat</c> (the game's
-///     <c>DynamicVars.HitCount</c> casts to the game type). Create it with <c>DownfallCardModel.WithHitCount</c>.
-/// </summary>
-public class DownfallHitCountVar(string name, int hits) : DynamicVar(name, hits)
-{
-    public const string DefaultName = "HitCount";
-
-    public DownfallHitCountVar(int hits) : this(DefaultName, hits)
-    {
-    }
-
-    public override void UpdateCardPreview(CardModel card, CardPreviewMode previewMode, Creature? target,
-        bool runGlobalHooks)
-    {
-        PreviewValue = HitCountPreview.Modify(card, IntValue, runGlobalHooks);
     }
 }

@@ -40,7 +40,7 @@
     "GUARDIAN-GEM_FINDER.title": "보석 탐지기",
     "GUARDIAN-GIGA_BEAM.description": "모든 적에게 {Damage:diff()}의 피해를 줍니다.\n[gold]힘[/gold]이 이 카드에 {StrengthEffect:diff()}번 적용됩니다.\n다음 턴을 건너뜁니다.",
     "GUARDIAN-GIGA_BEAM.title": "거대 광선",
-    "GUARDIAN-GUARDIAN_WHIRL.description": "모든 적에게 {Damage:diff()}의 피해를 두 번 줍니다.\n[gold]방어도[/gold]가 {Threshold:diff()} 이상이라면, 피해를 2번 더 줍니다.",
+    "GUARDIAN-GUARDIAN_WHIRL.description": "모든 적에게 {Damage:diff()}의 피해를 두 번 줍니다.\n[gold]방어도[/gold]가 {Threshold:diff()} 이상이라면, 피해를 {HitsExtra:diff()}번 더 줍니다.",
     "GUARDIAN-GUARDIAN_WHIRL.title": "수호자의 소용돌이",
     "GUARDIAN-HARDEN.title": "단단해지기",
     "GUARDIAN-INCINERATE.description": "{Damage:diff()}의 피해를 줍니다.\n[gold]가속[/gold]합니다{IfUpgraded:show:([gold] 두 번[/gold])|}.",

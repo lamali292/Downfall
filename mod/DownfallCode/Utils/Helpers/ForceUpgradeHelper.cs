@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using System.Runtime.CompilerServices;
+﻿using System.Runtime.CompilerServices;
 using MegaCrit.Sts2.Core.Models;
 
 namespace Downfall.DownfallCode.Utils;
@@ -14,7 +13,7 @@ public static class ForceUpgradeHelper
         for (var i = 0; i < times; i++)
         {
             box.Value = card.CurrentUpgradeLevel + 1;
-            card.UpgradeInternalCompat();
+            card.UpgradeInternal();
             card.FinalizeUpgradeInternal();
             box.Value = card.CurrentUpgradeLevel;
         }

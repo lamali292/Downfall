@@ -1,0 +1,4 @@
+﻿{
+  "AUTOMATON-TO_STASH": "اختر {Amount:plural:بطاقة|[blue]{}[/blue] بطاقات} لتخزينها",
+  "AUTOMATON-STASH_PILE": "كومة المخزون"
+}

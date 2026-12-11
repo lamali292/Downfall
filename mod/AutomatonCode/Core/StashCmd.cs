@@ -1,5 +1,4 @@
-﻿using Downfall.DownfallCode.Compatibility;
-using Automaton.AutomatonCode.Events;
+﻿using Automaton.AutomatonCode.Events;
 using Automaton.AutomatonCode.Extensions;
 using Automaton.AutomatonCode.Piles;
 using Automaton.AutomatonCode.Vfx;
@@ -115,7 +114,7 @@ public class StashCmd
         for (var i = 0; i < amount; i++)
         {
             var card = (TCard)player.Creature.CombatState!.CreateCard(model, player);
-            if (upgraded) card.UpgradeInternalCompat();
+            if (upgraded) card.UpgradeInternal();
             list.Add(card);
         }
 

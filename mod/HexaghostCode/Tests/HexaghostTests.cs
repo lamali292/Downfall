@@ -367,8 +367,7 @@ public class HexaghostTests
         Assert.IsTrue(!(HexaghostCmd.GetCurrentFlame(ctx.Player).IsPrimedBy(defend)), "A Skill does not.");
     }
 
-    // The "Hits" text must preview what the attack will really do, including hit-count modifiers (Thumbscrew on
-    // newer game builds). The plain case runs everywhere; the Thumbscrew case only where that relic exists.
+    // The "Hits" text must preview what the attack will really do, including hit-count modifiers (Thumbscrew).
     [CardTest(typeof(Hexaghost.HexaghostCode.Core.Hexaghost))]
     public async Task DividerHitsPreviewMatchesCalculatedWithoutModifiers(TestContext ctx)
     {
@@ -385,12 +384,7 @@ public class HexaghostTests
     [CardTest(typeof(Hexaghost.HexaghostCode.Core.Hexaghost))]
     public async Task DividerHitsPreviewIncludesThumbscrew(TestContext ctx)
     {
-        // Looked up by name: Thumbscrew only exists on newer game builds, and referencing the type would stop this
-        // whole test class from loading on older ones.
-        var thumbscrew = ModelDb.AllRelics.FirstOrDefault(r => r.GetType().Name == "Thumbscrew");
-        if (thumbscrew == null) return;
-
-        await RelicCmd.Obtain(thumbscrew.ToMutable(), ctx.Player);
+        await RelicCmd.Obtain(ModelDb.Relic<Thumbscrew>().ToMutable(), ctx.Player);
         HexaghostCmd.GetWheel(ctx.Player)[1].IsIgnited = true;
         HexaghostCmd.GetWheel(ctx.Player)[2].IsIgnited = true;
         var divider = await ctx.AddCardToHand<Divider>();

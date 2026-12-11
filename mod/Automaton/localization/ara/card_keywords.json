@@ -1,0 +1,6 @@
+﻿{
+  "AUTOMATON-ENCODE.title": "ترميز",
+  "AUTOMATON-ENCODE.description": "ضع هذه البطاقة في [gold]جرم الترميز[/gold]. عند بلوغ [blue]3[/blue] بطاقات، تُدمج تأثيراتها الواقعة أعلى هذه الكلمة في بطاقة دالة بتكلفة [blue]1[/blue].",
+  "AUTOMATON-COMPILE.title": "تجميع",
+  "AUTOMATON-COMPILE.description": "يُفعَّل عندما تندمج هذه البطاقة في دالة."
+}

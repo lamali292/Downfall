@@ -20,8 +20,8 @@ public class OtherworldlySlash : SneckoCardModel, IHasGift
         });
         WithTip(DownfallTip.Offclass);
         WithDamage(7, 2);
+        WithHitCount(2);
     }
-
 
     protected override bool ShouldGlowGoldInternal => PlayedOffClassThisTurn;
 
@@ -32,9 +32,7 @@ public class OtherworldlySlash : SneckoCardModel, IHasGift
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        if (PlayedOffClassThisTurn)
-            await CommonActions.CardAttack(this, cardPlay, 2).Execute(ctx);
-        else
-            await CommonActions.CardAttack(this, cardPlay).Execute(ctx);
+        var hits = PlayedOffClassThisTurn ? DynamicVars.HitCount.IntValue : 1;
+        await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }

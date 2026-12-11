@@ -15,7 +15,7 @@ public class Glut : SneckoCardModel
     public Glut() : base(1, CardType.Attack, CardRarity.Rare, TargetType.AnyEnemy, false, false)
     {
         WithDamage(4, 2);
-        WithCalculatedVar("Repeat", 0, Calc);
+        WithCalculatedHitCountVar("Repeat", 0, Calc);
     }
 
     private static decimal Calc(CardModel card, Creature? _)

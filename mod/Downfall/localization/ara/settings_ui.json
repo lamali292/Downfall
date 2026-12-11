@@ -1,0 +1,23 @@
+﻿{
+  "DOWNFALL.mod_title": "Downfall",
+  "DOWNFALL-UI.title": "الواجهة",
+  "DOWNFALL-INTERNAL.title": "داخلية",
+  "DOWNFALL-SYNC.title": "المزامنة",
+  "DOWNFALL-PRISMATIC_OPTION.title": "خيار المشكال والجوهرة المنشورية",
+  "DOWNFALL-PRISMATIC_OPTION.VanillaOnly": "اللعبة الأصلية فقط",
+  "DOWNFALL-PRISMATIC_OPTION.DownfallAndVanilla": "Downfall + اللعبة الأصلية",
+  "DOWNFALL-PRISMATIC_OPTION.DownfallOnly": "Downfall فقط",
+  "DOWNFALL-PRISMATIC_OPTION.Same": "مثل شخصيتك",
+  "DOWNFALL-PRISMATIC_OPTION.All": "الكل",
+  "DOWNFALL-PRISMATIC_OPTION.hover.desc": "يتحكم في الشخصيات التي يمكن للمشكال والجوهرة المنشورية سحب بطاقاتها (لا يؤثر في المودات الأخرى).\n\nمثل شخصيتك: بطاقات Downfall فقط إن كنت شخصية Downfall، وبطاقات اللعبة الأصلية إن كنت شخصية من اللعبة الأصلية.",
+  "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.title": "أدوات البحث في الموسوعة",
+  "DOWNFALL-ENABLE_COMPENDIUM_TOOLS.hover.desc": "أدوات داخلية للعثور على المحتوى أثناء تطوير Downfall: شريط جانبي للبحث والتصفية حسب الشخصية والندرة في مجموعة الآثار ومختبر الجرعات، ومربع اختيار «بطاقات اللعب الفردي» في مكتبة البطاقات. لا حاجة إليها في اللعب العادي. تسري في المرة التالية التي تُفتح فيها تلك الشاشات.",
+  "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.title": "إظهار زر تقديم الأعمال الفنية",
+  "DOWNFALL-SHOW_ART_SUBMISSION_BUTTON.hover.desc": "يُظهر أو يُخفي زر «تقديم أعمال فنية إلى Downfall» في القائمة الرئيسية.",
+  "DOWNFALL-AFTERLIFE_COLOR.title": "لون نص الآخرة",
+  "DOWNFALL-RESET_COLOR.title": "إعادة ضبط",
+  "DOWNFALL-AFTERLIFE_COLOR.hover.desc": "لون كلمة الآخرة ونصها على البطاقات.",
+  "DOWNFALL-UPLOAD_METRICS.title": "رفع بيانات اللعب",
+  "DOWNFALL-UPLOAD_METRICS.hover.desc": "تُرسل بيانات اللعب للمساعدة في إصلاح الأخطاء وموازنة المود. تُرسل فقط عند اللعب بشخصية من Downfall.\n\nلا تُجمع أي معلومات تعريف شخصية.",
+  "DOWNFALL-VOTING_SCREEN.ROW_TITLE": "التصويت"
+}

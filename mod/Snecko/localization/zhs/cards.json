@@ -67,7 +67,7 @@
     "SNECKO-MAKESHIFT_BLADE.title": "权宜之刃",
     "SNECKO-MARKED_CARD.description": "[gold]混淆[/gold]{Muddle:diff()}张牌。\n其耗能必定降低。",
     "SNECKO-MARKED_CARD.title": "记号牌",
-    "SNECKO-MEDUSA.description": "造成{Damage:diff()}点伤害。\n如果敌人身上有负面状态，攻击两次。",
+    "SNECKO-MEDUSA.description": "造成{Damage:diff()}点伤害。\n如果敌人身上有负面状态，攻击{HitCount:choose(2):两次|{HitCount:diff()}次}。",
     "SNECKO-MEDUSA.title": "美杜莎",
     "SNECKO-MESMERIZE.description": "所有敌人本回合失去{MesmerizePower:diff()}点[gold]力量[/gold]。\n[gold]混淆[/gold]一张牌。",
     "SNECKO-MESMERIZE.title": "催眠",

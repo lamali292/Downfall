@@ -40,7 +40,7 @@
     "GUARDIAN-GEM_FINDER.title": "Cercatore di Gemme",
     "GUARDIAN-GIGA_BEAM.description": "Infliggi {Damage:diff()} di danno a TUTTI i nemici.\nLa [gold]Forza[/gold] influenza questa carta {StrengthEffect:diff()} volte.\nSalta il tuo prossimo turno.",
     "GUARDIAN-GIGA_BEAM.title": "Giga Raggio",
-    "GUARDIAN-GUARDIAN_WHIRL.description": "Infliggi {Damage:diff()} di danno a TUTTI i nemici due volte.\nSe hai {Threshold:diff()} o più [gold]Blocco[/gold], infliggi danno altre 2 volte.",
+    "GUARDIAN-GUARDIAN_WHIRL.description": "Infliggi {Damage:diff()} di danno a TUTTI i nemici due volte.\nSe hai {Threshold:diff()} o più [gold]Blocco[/gold], infliggi danno altre {HitsExtra:diff()} volte.",
     "GUARDIAN-GUARDIAN_WHIRL.title": "Vortice del Guardiano",
     "GUARDIAN-HARDEN.title": "Indurisci",
     "GUARDIAN-INCINERATE.description": "Infliggi {Damage:diff()} di danno.\n[gold]Accelera[/gold]{IfUpgraded:show:[gold] due volte[/gold]|}.",

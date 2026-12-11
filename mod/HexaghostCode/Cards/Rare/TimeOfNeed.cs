@@ -1,4 +1,3 @@
-using Downfall.DownfallCode.Compatibility;
 using BaseLib.Utils;
 using Downfall.DownfallCode.Artists;
 using Hexaghost.HexaghostCode.Core;
@@ -26,7 +25,7 @@ public class TimeOfNeed : HexaghostCardModel
                 .Where(c => c.Type == CardType.Power), 1, Owner.RunState.Rng.CombatCardGeneration).FirstOrDefault();
         if (card == null) return;
         card.SetToFreeThisTurn();
-        if (IsUpgraded) card.UpgradeInternalCompat();
+        if (IsUpgraded) card.UpgradeInternal();
         await CardPileCmd.AddGeneratedCardToCombat(card, PileType.Hand, Owner);
     }
 }

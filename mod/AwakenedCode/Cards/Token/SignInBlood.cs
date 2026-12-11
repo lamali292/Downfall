@@ -1,5 +1,4 @@
 using BaseLib.Utils;
-using Downfall.DownfallCode.Compatibility;
 using Godot;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -29,7 +28,7 @@ public class SignInBlood : AwakenedCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        GameApiCompat.PlayOnCreatureCenterCompat(Owner.Creature, "vfx/vfx_bloody_impact");
+        VfxCmd.PlayOnCreatureCenter(Owner.Creature, "vfx/vfx_bloody_impact");
         await CreatureCmd.Damage(ctx, Owner.Creature, DynamicVars.HpLoss.BaseValue, DamageProps.cardHpLoss,
             this, cardPlay);
         await CommonActions.Draw(this, ctx);

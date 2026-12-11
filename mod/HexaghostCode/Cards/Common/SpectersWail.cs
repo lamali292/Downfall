@@ -25,6 +25,6 @@ public class SpectersWail : HexaghostCardModel, IHasAfterlifeEffect
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCountCompat.IntValue).WithAttackerFx("vfx/vfx_spooky_scream").Execute(ctx);
+        await CommonActions.CardAttack(this, cardPlay, DynamicVars.HitCount.IntValue).WithAttackerFx("vfx/vfx_spooky_scream").Execute(ctx);
     }
 }

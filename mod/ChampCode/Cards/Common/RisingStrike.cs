@@ -16,6 +16,7 @@ public class RisingStrike : ChampCardModel
         WithDamage(7, 3);
         WithTags(CardTag.Strike);
         WithTip(ChampTip.Finisher);
+        WithHitCount(2);
     }
 
     protected override Artist Artist => Artist.Get<Opal>();
@@ -30,6 +31,7 @@ public class RisingStrike : ChampCardModel
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
-        await CommonActions.CardAttack(this, cardPlay).WithHitCount(WasLastCardPlayedFinisher ? 2 : 1).Execute(ctx);
+        var hits = WasLastCardPlayedFinisher ? DynamicVars.HitCount.IntValue : 1;
+        await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
     }
 }

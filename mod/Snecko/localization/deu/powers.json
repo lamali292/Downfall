@@ -3,6 +3,8 @@
     "SNECKO-VENOM_POWER.description": "Immer wenn ein anderer Debuff als [gold]Toxin[/gold] angewendet wird, verliere TP.",
     "SNECKO-VENOM_POWER.smartDescription": "Immer wenn ein anderer Debuff als [gold]Toxin[/gold] angewendet wird, verliere [blue]{Amount}[/blue] TP.",
     "SNECKO-SAVE_FOR_LATER_POWER.title": "Übriglassen",
+    "SNECKO-SAVE_FOR_LATER_POWER.description": "Am Ende dieses Zuges darfst du eine Karte [gold]behalten[/gold].",
+    "SNECKO-SAVE_FOR_LATER_POWER.smartDescription": "Am Ende dieses Zuges darfst du {Amount:plural:eine Karte|bis zu [blue]{Amount}[/blue] Karten} [gold]behalten[/gold].",
     "SNECKO-BLUNDER_GUARD_POWER.title": "Schwere Geschütze",
     "SNECKO-BLUNDER_GUARD_POWER.description": "Immer wenn du eine Karte spielst, die {energyPrefix:energyIcons(3)} oder mehr kostet, erhalte [gold]Block[/gold] und [gold]Stärke[/gold].",
     "SNECKO-BLUNDER_GUARD_POWER.smartDescription": "Immer wenn du eine Karte spielst, die {Energy:energyIcons()} oder mehr kostet, erhalte [blue]{Amount}[/blue] [gold]Block[/gold] und [blue]{StrengthPower}[/blue] [gold]Stärke[/gold].",
@@ -72,9 +74,7 @@
     "SNECKO-MUDDY_POWER.title": "Matschig",
     "SNECKO-MUDDY_POWER.description": "Zu Beginn deines nächsten Zuges [gold]irre[/gold] deine [gold]Hand[/gold].",
     "SNECKO-VENOMOLOGY_POWER.title": "Toxinologie",
-    "SNECKO-MUDDY_POWER.smartDescription": "Zu Beginn {Amount:plural:deines nächsten Zuges|deiner nächsten [blue]{}[/blue] Züge} [gold]irre[/gold] deine [gold]Hand[/gold].",
-    "SNECKO-SAVE_FOR_LATER_POWER.description": "Am Ende dieses Zuges darfst du eine Karte [gold]behalten[/gold].",
-    "SNECKO-SAVE_FOR_LATER_POWER.smartDescription": "Am Ende dieses Zuges darfst du {Amount:plural:eine Karte|bis zu [blue]{Amount}[/blue] Karten} [gold]behalten[/gold].",
     "SNECKO-VENOMOLOGY_POWER.description": "Immer wenn du in diesem Zug ungeblockten Angriffsschaden zufügst, wende [gold]Toxin[/gold] an.",
-    "SNECKO-VENOMOLOGY_POWER.smartDescription": "Immer wenn du in diesem Zug ungeblockten Angriffsschaden zufügst, wende [blue]{Amount}[/blue] [gold]Toxin[/gold] an."
+    "SNECKO-VENOMOLOGY_POWER.smartDescription": "Immer wenn du in diesem Zug ungeblockten Angriffsschaden zufügst, wende [blue]{Amount}[/blue] [gold]Toxin[/gold] an.",
+    "SNECKO-MUDDY_POWER.smartDescription": "Zu Beginn {Amount:plural:deines nächsten Zuges|deiner nächsten [blue]{}[/blue] Züge} [gold]irre[/gold] deine [gold]Hand[/gold]."
 }

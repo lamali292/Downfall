@@ -1,0 +1,12 @@
+{
+  "AWAKENED-RECITATION.chant": "ألحق {Damage:diff()} ضررًا مجددًا.",
+  "AWAKENED-CAW.chant": "زد ضرر جميع بطاقات [gold]نعيق[/gold] بمقدار {Caw:diff()} في هذه المعركة.",
+  "AWAKENED-FEATHER_FLARE.chant": "في الدور التالي، اسحب بطاقة إضافية واحدة.",
+  "AWAKENED-GATHER.chant": "ضع بطاقة من [gold]كومة المهملات[/gold] في [gold]يدك[/gold].",
+  "AWAKENED-GREAT_HEX.chant": "يكسب العدو المستهدف {GreatHexPower:diff()} [gold]حرق المانا[/gold] في نهاية كل دور من أدواره.",
+  "AWAKENED-NIHIL.chant": "يفقد جميع الأعداء HP بقدر [gold]حرق المانا[/gold] لديهم.",
+  "AWAKENED-RAVEN_STRIKE.chant": "العب البطاقة العليا في [gold]كومة السحب[/gold].",
+  "AWAKENED-TAKE_FLIGHT.chant": "لا يُزال [gold]الدرع[/gold] في بداية دورك التالي.",
+  "AWAKENED-VICTUALS.chant": "اكسب {Energy:energyIcons()}.",
+  "AWAKENED-SIPHON.chant": "اسرق {SiphonPower:diff()} [gold]قوة[/gold] هذا الدور."
+}

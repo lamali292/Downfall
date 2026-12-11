@@ -1,0 +1,8 @@
+{
+  "AUTOMATON-ALCHYRICAL_ELIXIR_POTION.title": "إكسير خيميائي",
+  "AUTOMATON-ALCHYRICAL_ELIXIR_POTION.description": "الدالة التالية التي تنشئها تكون مجانية.",
+  "AUTOMATON-KIOS_CLEVER_CONCOCTION_POTION.title": "خليط كيو الذكي",
+  "AUTOMATON-KIOS_CLEVER_CONCOCTION_POTION.description": "اختر [blue]1[/blue] من [blue]3[/blue] بطاقات عشوائية [gold]لترميزها[/gold]، وكرر حتى تنشئ دالة.",
+  "AUTOMATON-VEXING_DRAUGHT_POTION.title": "جرعة مُغيظة",
+  "AUTOMATON-VEXING_DRAUGHT_POTION.description": "اكسب [blue]{StrengthPower:diff()}[/blue] [gold]قوة[/gold].\nاكسب [blue]{DexterityPower:diff()}[/blue] [gold]رشاقة[/gold].\n[gold]خزّن[/gold] [blue]{Cards:diff()}[/blue] {Cards:plural:[gold]حرق[/gold]|[gold]حروق[/gold]}."
+}

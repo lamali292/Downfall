@@ -70,7 +70,6 @@ function Invoke-BranchTests([string]$BranchName) {
 
     $env:DOWNFALL_RUN_TESTS   = "1"
     $env:DOWNFALL_TEST_FILTER = $Filter
-    $env:DOWNFALL_TEST_OUTPUT = $outFile
     try {
         Write-Host "=== [$BranchName] Launching game headlessly (filter: '$Filter') ===" -ForegroundColor Cyan
         $proc = Start-Process -FilePath $exe -ArgumentList "--headless", "--audio-driver", "Dummy" -WorkingDirectory (Split-Path $exe) -PassThru
@@ -80,11 +79,16 @@ function Invoke-BranchTests([string]$BranchName) {
         }
     }
     finally {
-        Remove-Item Env:DOWNFALL_RUN_TESTS, Env:DOWNFALL_TEST_FILTER, Env:DOWNFALL_TEST_OUTPUT -ErrorAction SilentlyContinue
+        Remove-Item Env:DOWNFALL_RUN_TESTS, Env:DOWNFALL_TEST_FILTER -ErrorAction SilentlyContinue
     }
 
+    # The game reports the result as one marker line in its log (mods don't write files of their own).
+    $log = Get-Sts2LogPath
+    $marker = "DOWNFALL_TEST_RESULT:"
+    $line = if (Test-Path $log) { Select-String -Path $log -SimpleMatch $marker | Select-Object -Last 1 }
+    if ($line) { Set-Content -Path $outFile -Value $line.Line.Substring($line.Line.IndexOf($marker) + $marker.Length) -Encoding utf8 }
+
     if (-not (Test-Path $outFile)) {
-        $log = Get-Sts2LogPath
         throw "No result file was written for $BranchName (game exit code $($proc.ExitCode)). Check $log"
     }
 

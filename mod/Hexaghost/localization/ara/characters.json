@@ -1,0 +1,17 @@
+{
+  "HEXAGHOST-HEXAGHOST.aromaPrinciple": "[sine][purple]أنا مقيّدة. أصبر. أنا مقيّدة. أصبر. [jitter]أنا مقيّدة.[/jitter][/purple][/sine]",
+  "HEXAGHOST-HEXAGHOST.banter.alive.endTurnPing": "...[jitter]العب...[/jitter]",
+  "HEXAGHOST-HEXAGHOST.banter.dead.endTurnPing": "...",
+  "HEXAGHOST-HEXAGHOST.cardsModifierDescription": "ستظهر بطاقات الشبح السداسي الآن في المكافآت والمتاجر.",
+  "HEXAGHOST-HEXAGHOST.cardsModifierTitle": "بطاقات الشبح السداسي",
+  "HEXAGHOST-HEXAGHOST.description": "روح ملعونة من البرج.\nحُبست في قدر أبدي كحامية.",
+  "HEXAGHOST-HEXAGHOST.eventDeathPrevention": "لا أستطيع الرحيل بعد... لهبي ما زال مشتعلًا.",
+  "HEXAGHOST-HEXAGHOST.goldMonologue": "[sine]الذهب... لا يعني شيئًا للموتى... ومع ذلك...[/sine]",
+  "HEXAGHOST-HEXAGHOST.possessiveAdjective": "لها",
+  "HEXAGHOST-HEXAGHOST.pronounObject": "إياها",
+  "HEXAGHOST-HEXAGHOST.pronounPossessive": "لها",
+  "HEXAGHOST-HEXAGHOST.pronounSubject": "هي",
+  "HEXAGHOST-HEXAGHOST.shortTitle": "الشبح السداسي",
+  "HEXAGHOST-HEXAGHOST.title": "الشبح السداسي",
+  "HEXAGHOST-HEXAGHOST.titleObject": "الشبح السداسي"
+}

@@ -1,7 +1,6 @@
 ﻿using Downfall.DownfallCode.Abstract;
 using HarmonyLib;
 using MegaCrit.Sts2.Core.Models;
-using Downfall.DownfallCode.Compatibility;
 using Downfall.DownfallCode.Patches;
 using Downfall.DownfallCode.Patches.KaleidoscopePatch;
 
@@ -13,8 +12,6 @@ public class DownfallPatchManager
     {
         var patcher = ModPatcher.Create(DownfallMainFile.ModId, DownfallMainFile.Logger)
             .Add(typeof(ModelDbInitPatch))
-            .Add(typeof(AfterDeathSourceCompatPatch))
-            .Add(typeof(DynamicVarConvertibleValuePatch))
             .Add(typeof(CombatUiActivatePatch))
             .Add(typeof(CustomAfflictionModel.AfflictionModelOverlayPathPatch))
             .Add(typeof(CardDescriptionPatch))
@@ -70,21 +67,12 @@ public class DownfallPatchManager
             .Add(typeof(PotionLabFilterPatch))
             .Add(typeof(SingleplayerCardsFilterPatch));
 
-        // Newer game builds (DowngradeInternal(int downgradeAmount)) already remove just one level themselves.
-        if (AccessTools.Method(typeof(CardModel), nameof(CardModel.DowngradeInternal))?.GetParameters().Length == 0)
-            patcher.Add(typeof(StackingUpgradeDowngradePatch));
-
         patcher.Add(typeof(KaleidoscopePoolFilter))
             .Add(typeof(RunConfigSyncHook))
             .Add(typeof(PrismaticGemPoolFilter));
 
         patcher.Add(typeof(ReturnToHandAfterTurnEndPatch))
             .Add(typeof(NCardUpdatePortraitPatch));
-
-        patcher.Add(typeof(AdvertiseDisabledCharactersPatch))
-            .Add(typeof(CaptureFailedJoinLobbyPatch))
-            .Add(typeof(CharacterMismatchPopupPatch))
-            .Add(typeof(CharacterMismatchPopupButtonsPatch));
 
         patcher.Add(typeof(IsEditorPatches));
 

@@ -121,7 +121,7 @@
     "CHAMP-PERFECTER_STRIKE.title": "Frappe Perfectionnée",
     "CHAMP-PILEDRIVER.description": "Infligez {Damage:diff()} dégâts.\nAppliquez {VulnerablePower:diff()} de [gold]Vulnérabilité[/gold].\nAppliquez {WeakPower:diff()} de [gold]Faiblesse[/gold].",
     "CHAMP-PILEDRIVER.title": "Pilon",
-    "CHAMP-PRECISE_THRUST.description": "Infligez {Damage:diff()} dégâts.\n[gold]Combo du Destructeur[/gold] :\nInfligez {Damage:diff()} dégâts.\n[gold]Combo Défensif[/gold] :\nGagnez {Block:diff()} [gold]d'Armure[/gold].",
+    "CHAMP-PRECISE_THRUST.description": "Infligez {Damage:diff()} dégâts.\n[gold]Combo du Destructeur[/gold] :\nInfligez ces dégâts {HitCount:diff()} fois.\n[gold]Combo Défensif[/gold] :\nGagnez {Block:diff()} [gold]d'Armure[/gold].",
     "CHAMP-PRECISE_THRUST.title": "Poussée Précise",
     "CHAMP-PREEMPTIVE_STRIKE.description": "Infligez des dégâts égaux à votre [gold]Contre[/gold] à TOUS les ennemis.\nSi vous n'êtes pas en [gold]Pose Défensive[/gold], perdez la moitié de votre [gold]Contre[/gold].{InCombat:cond:\n(Inflige {CalculatedDamage:diff()} dégâts|}",
     "CHAMP-PREEMPTIVE_STRIKE.title": "Frappe Préventive",

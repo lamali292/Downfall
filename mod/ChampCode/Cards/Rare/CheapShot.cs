@@ -2,8 +2,10 @@ using BaseLib.Utils;
 using Champ.ChampCode.Core;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
+using MegaCrit.Sts2.Core.Entities.Creatures;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
 using MegaCrit.Sts2.Core.HoverTips;
+using MegaCrit.Sts2.Core.Models.Powers;
 using MegaCrit.Sts2.Core.Rooms;
 
 namespace Champ.ChampCode.Cards.Rare;
@@ -17,20 +19,25 @@ public class CheapShot : ChampCardModel
         WithKeywords(CardKeyword.Exhaust);
         WithTip(StaticHoverTip.Stun);
         WithCostUpgradeBy(-1);
+        WithHitCount(3);
         //Todo: New card?
+    }
+
+    /// <summary>
+    ///     The game has no per-enemy boss flag, so a Boss is any enemy in a boss room that isn't one of its minions
+    ///     (<see cref="MinionPower" />).
+    /// </summary>
+    private bool IsBoss(Creature target)
+    {
+        return CombatState?.Encounter?.RoomType == RoomType.Boss && !target.HasPower<MinionPower>();
     }
 
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay cardPlay)
     {
         if (CombatState?.Encounter == null || cardPlay.Target == null) return;
-        if (CombatState.Encounter.RoomType == RoomType.Boss)
-        {
-            await CommonActions.CardAttack(this, cardPlay, 3).Execute(ctx);
-        }
-        else
-        {
-            await CommonActions.CardAttack(this, cardPlay).Execute(ctx);
-            await CreatureCmd.Stun(cardPlay.Target);
-        }
+        var isBoss = IsBoss(cardPlay.Target);
+        var hits = isBoss ? DynamicVars.HitCount.IntValue : 1;
+        await CommonActions.CardAttack(this, cardPlay, hits).Execute(ctx);
+        if (!isBoss) await CreatureCmd.Stun(cardPlay.Target);
     }
 }

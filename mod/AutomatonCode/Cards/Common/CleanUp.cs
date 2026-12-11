@@ -5,6 +5,7 @@ using MegaCrit.Sts2.Core.CardSelection;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.GameActions.Multiplayer;
+using MegaCrit.Sts2.Core.Models;
 
 namespace Automaton.AutomatonCode.Cards.Common;
 
@@ -16,6 +17,14 @@ public class CleanUp : AutomatonCardModel
         WithDamage(5, 2);
         WithTip(CardKeyword.Exhaust);
         WithCards(1);
+        // Like the base game's Dismantle: the var is the conditional hit count ("hits twice"), so the text shows
+        // Thumbscrew's bonus on it. The card to exhaust is chosen on play, so there is no total to preview before.
+        WithHitCount(2);
+    }
+
+    private static bool IsJunk(CardModel card)
+    {
+        return card is { Type: CardType.Curse or CardType.Status };
     }
 
     protected override Artist Artist => Artist.Get<Opal>();
@@ -30,7 +39,7 @@ public class CleanUp : AutomatonCardModel
         if (card != null)
         {
             await CardCmd.Exhaust(ctx, card);
-            hitCount = card is { Type: CardType.Curse or CardType.Status } ? 2 : 1;
+            hitCount = IsJunk(card) ? DynamicVars.HitCount.IntValue : 1;
         }
 
         await CommonActions.CardAttack(this, cardPlay, hitCount).Execute(ctx);

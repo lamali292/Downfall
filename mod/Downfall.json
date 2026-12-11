@@ -6,6 +6,8 @@
   "version": "0.1.28",
   "has_pck": true,
   "has_dll": true,
+  "extra_dlls": ["Automaton.dll", "Awakened.dll", "Champ.dll", "SlimeBoss.dll", "Hermit.dll", "Guardian.dll", "Snecko.dll", "Hexaghost.dll"],
+  "extra_pcks": ["Automaton.pck", "Awakened.pck", "Champ.pck", "SlimeBoss.pck", "Hermit.pck", "Guardian.pck", "Snecko.pck", "Hexaghost.pck"],
   "min_game_version": "0.111.1",
   "dependencies": [
     {

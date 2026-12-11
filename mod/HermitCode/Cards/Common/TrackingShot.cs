@@ -23,7 +23,7 @@ public sealed class TrackingShot : HermitCardModel
     protected override async Task OnPlayInternal(PlayerChoiceContext ctx, CardPlay play)
     {
         // await CreatureCmd.TriggerAnim(Owner.Creature, "Attack", Owner.Character.AttackAnimDelay);
-        await CommonActions.CardAttack(this, play, DynamicVars.HitCountCompat.IntValue).WithHermitGunHitFx().BeforeDamage(() =>
+        await CommonActions.CardAttack(this, play, DynamicVars.HitCount.IntValue).WithHermitGunHitFx().BeforeDamage(() =>
             {
                 var i = Rng.Chaotic.NextInt(2);
                 if (i == 0)
