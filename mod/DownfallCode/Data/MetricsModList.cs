@@ -3,24 +3,30 @@ using MegaCrit.Sts2.Core.Modding;
 
 namespace Downfall.DownfallCode.Data;
 
-/// <summary>One loaded mod, as far as the manifest says: nothing but these five fields leaves the game.</summary>
-public sealed record ModEntry(string Id, string? Name, string? Author, string? Version, bool AffectsGameplay);
+/// <summary>One loaded mod, as far as the manifest says: nothing but these four fields leaves the game.</summary>
+public sealed record ModEntry(string Id, string? Name, string? Author, string? Version);
 
 /// <summary>
-///     The mods loaded alongside Downfall, sent as the metrics envelope's <c>mods</c> field: a JSON array of
-///     <c>{"id","name","author","version","affects_gameplay"}</c> objects, next to <c>mod_version</c>.
+///     The mods loaded alongside Downfall that affect gameplay, sent as the metrics envelope's <c>mods</c> field: a JSON
+///     array of <c>{"id","name","author","version"}</c> objects, next to <c>mod_version</c>. Mods whose manifest says
+///     <c>affects_gameplay: false</c> (cosmetic skins and the like) are never sent.
 /// </summary>
 public static class MetricsModList
 {
     private const int MaxText = 100; // a manifest string longer than this is not a name
 
-    /// <summary>Loaded mods, one entry per distinct id, sorted by id.</summary>
+    /// <summary>Loaded gameplay-affecting mods (a manifest without the flag counts, like in the game), one entry per id.</summary>
     public static IReadOnlyList<ModEntry> LoadedMods()
     {
-        return ModManager.GetLoadedMods()
-            .Select(m => m.manifest)
-            .Where(m => !string.IsNullOrWhiteSpace(m?.id))
-            .Select(m => new ModEntry(Clip(m!.id)!, Clip(m.name), Clip(m.author), Clip(m.version), m.affectsGameplay))
+        return FromManifests(ModManager.GetLoadedMods().Select(m => m.manifest));
+    }
+
+    /// <summary>The filtering and shaping of <see cref="LoadedMods" />, on plain manifests so it can be tested.</summary>
+    public static IReadOnlyList<ModEntry> FromManifests(IEnumerable<ModManifest?> manifests)
+    {
+        return manifests
+            .Where(m => !string.IsNullOrWhiteSpace(m?.id) && m!.affectsGameplay)
+            .Select(m => new ModEntry(Clip(m!.id)!, Clip(m.name), Clip(m.author), Clip(m.version)))
             .DistinctBy(m => m.Id, StringComparer.Ordinal)
             .OrderBy(m => m.Id, StringComparer.Ordinal)
             .ToList();
@@ -36,7 +42,6 @@ public static class MetricsModList
             if (mod.Name != null) entry["name"] = mod.Name;
             if (mod.Author != null) entry["author"] = mod.Author;
             if (mod.Version != null) entry["version"] = mod.Version;
-            entry["affects_gameplay"] = mod.AffectsGameplay;
             array.Add(entry);
         }
 
