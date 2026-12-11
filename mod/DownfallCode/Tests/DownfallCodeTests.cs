@@ -27,10 +27,18 @@ public class DownfallCodeTests
     [CardTest]
     public Task MetricsEnvelopeCarriesTheModListOnlyWhenGiven(TestContext ctx)
     {
-        var withMods = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", false, ["Downfall@1.0.0", "BaseLib@3.4.9"]);
+        var withMods = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", false,
+            [new ModEntry("Downfall", "Downfall", "lamali, Blue Guy", "1.0.0", true), new ModEntry("BaseLib", null, null, "3.4.9", false)]);
         var node = System.Text.Json.Nodes.JsonNode.Parse(withMods)!.AsObject();
-        Assert.AreEqual("Downfall@1.0.0,BaseLib@3.4.9",
-            string.Join(",", node["mods"]!.AsArray().Select(m => (string)m!)), "The mod list is a top-level array.");
+        var mods = node["mods"]!.AsArray();
+        Assert.AreEqual(2, mods.Count, "The mod list is a top-level array.");
+        Assert.AreEqual("Downfall", (string)mods[0]!["id"]!, "Id is sent.");
+        Assert.AreEqual("Downfall", (string)mods[0]!["name"]!, "Name is sent.");
+        Assert.AreEqual("lamali, Blue Guy", (string)mods[0]!["author"]!, "Author is sent.");
+        Assert.AreEqual("1.0.0", (string)mods[0]!["version"]!, "Version is sent.");
+        Assert.IsTrue((bool)mods[0]!["affects_gameplay"]!, "affects_gameplay is sent.");
+        Assert.IsTrue(!(bool)mods[1]!["affects_gameplay"]!, "A cosmetic mod says so.");
+        Assert.IsTrue(mods[1]!["name"] == null && mods[1]!["author"] == null, "Missing text fields are left out, not sent as null.");
         Assert.AreEqual("1.0.0", (string)node["mod_version"]!, "The other envelope fields are unchanged.");
         Assert.IsTrue((bool)node["data"]!["win"]!, "The payload is nested unchanged.");
 
@@ -39,7 +47,8 @@ public class DownfallCodeTests
             "Without a mod list the envelope is byte-identical to the old format.");
         Assert.AreEqual(0, System.Text.Json.Nodes.JsonNode.Parse(
             RunMetricsUploader<object>.BuildEnvelope("{}", "1", false, []))!["mods"]!.AsArray().Count, "No mods is an empty array.");
-        Assert.IsTrue(MetricsModList.LoadedMods().Any(m => m.StartsWith("Downfall")), "Downfall itself should be listed.");
+        var me = MetricsModList.LoadedMods().FirstOrDefault(m => m.Id == "Downfall");
+        Assert.IsTrue(me != null && me.Name != null && me.Version != null, "Downfall itself should be listed with its name and version.");
         return Task.CompletedTask;
     }
 

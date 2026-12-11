@@ -37,7 +37,7 @@ public sealed class MetricsUploaderConfig
     ///     Optional: the mods loaded in this game, sent as the envelope's <c>mods</c> array. When null the field is
     ///     left out, which is exactly the older envelope; a server column for it must default to an empty list.
     /// </summary>
-    public Func<IReadOnlyList<string>>? ModListProvider { get; init; }
+    public Func<IReadOnlyList<ModEntry>>? ModListProvider { get; init; }
 
     /// <summary>
     ///     Optional predicate deciding whether the local player's character belongs to this mod.
@@ -308,9 +308,9 @@ public sealed class RunMetricsUploader<TPayload>
     }
 
     /// <param name="mods">Null leaves the <c>mods</c> field out entirely (the pre-mod-list envelope).</param>
-    internal static string BuildEnvelope(string dataJson, string version, bool modded, IReadOnlyList<string>? mods)
+    internal static string BuildEnvelope(string dataJson, string version, bool modded, IReadOnlyList<ModEntry>? mods)
     {
-        var modsField = mods == null ? "" : $"\"mods\":{JsonSerializer.Serialize(mods)},";
+        var modsField = mods == null ? "" : $"\"mods\":{MetricsModList.ToJson(mods)},";
         return
             $"{{\"mod_version\":{JsonSerializer.Serialize(version)},\"modded\":{(modded ? "true" : "false")},{modsField}\"data\":{dataJson}}}";
     }
