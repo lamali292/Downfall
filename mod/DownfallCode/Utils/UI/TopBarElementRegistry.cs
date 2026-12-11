@@ -12,6 +12,9 @@ internal static class TopBarElementRegistry
         var results = new List<Type>();
         foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
         {
+            // Hidden/superseded characters never registered their scripts with Godot, so their scenes can't be instantiated.
+            if (DownfallMainFile.ExcludedSubmodAssemblies.Contains(assembly)) continue;
+
             IEnumerable<Type> types;
             try
             {

@@ -21,21 +21,29 @@ internal class TopBarInitializePatch
 
         foreach (var type in TopBarElementRegistry.Types)
         {
-            var descriptor = (ITopBarElementDescriptor)Activator.CreateInstance(type)!;
-            if (!descriptor.CanUse(localPlayer)) continue;
+            // One broken element (ours or another mod's) must not stop the remaining elements from being added.
+            try
+            {
+                var descriptor = (ITopBarElementDescriptor)Activator.CreateInstance(type)!;
+                if (!descriptor.CanUse(localPlayer)) continue;
 
-            var scene = ResourceLoader.Load<PackedScene>(descriptor.ScenePath);
-            if (scene == null) continue;
+                var scene = ResourceLoader.Load<PackedScene>(descriptor.ScenePath);
+                if (scene == null) continue;
 
-            var node = scene.Instantiate<Control>();
-            node.CustomMinimumSize = new Vector2(descriptor.Width, 0);
-            node.SizeFlagsHorizontal = Control.SizeFlags.ShrinkBegin;
+                var node = scene.Instantiate<Control>();
+                node.CustomMinimumSize = new Vector2(descriptor.Width, 0);
+                node.SizeFlagsHorizontal = Control.SizeFlags.ShrinkBegin;
 
-            rightContainer.AddChild(node);
-            rightContainer.MoveChild(node, 3);
+                rightContainer.AddChild(node);
+                rightContainer.MoveChild(node, 3);
 
-            if (node is ITopBarElement element)
-                element.Initialize(localPlayer);
+                if (node is ITopBarElement element)
+                    element.Initialize(localPlayer);
+            }
+            catch (Exception e)
+            {
+                DownfallMainFile.Logger.Error($"Failed to add top bar element {type.FullName}: {e}");
+            }
         }
     }
 }
