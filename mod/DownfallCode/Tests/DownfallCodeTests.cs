@@ -1,4 +1,5 @@
-﻿using Downfall.DownfallCode.Multiplayer;
+﻿using Downfall.DownfallCode.Data;
+using Downfall.DownfallCode.Multiplayer;
 using Downfall.DownfallCode.Utils;
 using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Entities.Cards;
@@ -21,6 +22,25 @@ public class DownfallCodeTests
 
         Assert.IsTrue(ctx.Player.PlayerCombatState!.TurnNumber > startingTurn,
             "Sanity: the owner's next turn should have started within 5s.");
+    }
+
+    [CardTest]
+    public Task MetricsEnvelopeCarriesTheModListOnlyWhenGiven(TestContext ctx)
+    {
+        var withMods = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", false, ["Downfall@1.0.0", "BaseLib@3.4.9"]);
+        var node = System.Text.Json.Nodes.JsonNode.Parse(withMods)!.AsObject();
+        Assert.AreEqual("Downfall@1.0.0,BaseLib@3.4.9",
+            string.Join(",", node["mods"]!.AsArray().Select(m => (string)m!)), "The mod list is a top-level array.");
+        Assert.AreEqual("1.0.0", (string)node["mod_version"]!, "The other envelope fields are unchanged.");
+        Assert.IsTrue((bool)node["data"]!["win"]!, "The payload is nested unchanged.");
+
+        var old = RunMetricsUploader<object>.BuildEnvelope("{\"win\":true}", "1.0.0", true, null);
+        Assert.AreEqual("{\"mod_version\":\"1.0.0\",\"modded\":true,\"data\":{\"win\":true}}", old,
+            "Without a mod list the envelope is byte-identical to the old format.");
+        Assert.AreEqual(0, System.Text.Json.Nodes.JsonNode.Parse(
+            RunMetricsUploader<object>.BuildEnvelope("{}", "1", false, []))!["mods"]!.AsArray().Count, "No mods is an empty array.");
+        Assert.IsTrue(MetricsModList.LoadedMods().Any(m => m.StartsWith("Downfall")), "Downfall itself should be listed.");
+        return Task.CompletedTask;
     }
 
     [CardTest]
