@@ -15,6 +15,10 @@ internal static class CombatPileButtonRegistry
         var results = new List<Type>();
         foreach (var assembly in AppDomain.CurrentDomain.GetAssemblies())
         {
+            // Hidden/superseded characters are still loaded by the game but never registered their scripts with
+            // Godot, so their pile scenes can't be instantiated.
+            if (DownfallMainFile.ExcludedSubmodAssemblies.Contains(assembly)) continue;
+
             IEnumerable<Type> types;
             try { types = assembly.GetTypes(); }
             catch (ReflectionTypeLoadException ex) { types = ex.Types.Where(t => t != null)!; }

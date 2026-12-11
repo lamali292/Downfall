@@ -17,12 +17,28 @@ internal class CombatPilesContainerPatch
     {
         foreach (var type in CombatPileButtonRegistry.Types)
         {
-            var scenePath = CombatPileButtonRegistry.ReadMetadata(type);
-            var scene = ResourceLoader.Load<PackedScene>(scenePath);
-            if (scene == null) continue;
+            // One broken pile (ours or another mod's) must not stop the remaining piles from being added.
+            try
+            {
+                var scenePath = CombatPileButtonRegistry.ReadMetadata(type);
+                var scene = ResourceLoader.Load<PackedScene>(scenePath);
+                if (scene == null) continue;
 
-            var button = (NCustomCombatCardPile)scene.Instantiate();
-            __instance.AddChildSafely(button);
+                var node = scene.Instantiate();
+                if (node is not NCustomCombatCardPile button)
+                {
+                    DownfallMainFile.Logger.Error(
+                        $"Pile scene for {type.FullName} instantiated as {node.GetType().Name}, not NCustomCombatCardPile - script not registered?");
+                    node.QueueFree();
+                    continue;
+                }
+
+                __instance.AddChildSafely(button);
+            }
+            catch (Exception e)
+            {
+                DownfallMainFile.Logger.Error($"Failed to add combat pile {type.FullName}: {e}");
+            }
         }
     }
 
