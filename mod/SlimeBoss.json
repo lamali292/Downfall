@@ -10,11 +10,11 @@
   "dependencies": [
     {
       "id": "BaseLib",
-      "min_version": "3.4.8"
+      "min_version": "3.4.9"
     },
     {
       "id": "Downfall",
-      "min_version": "0.1.26"
+      "min_version": "0.1.29"
     }
   ],
   "affects_gameplay": true
