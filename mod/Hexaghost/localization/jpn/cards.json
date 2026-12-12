@@ -70,7 +70,7 @@
     "HEXAGHOST-FORKED_FLAME.description": "{Damage:diff()}ダメージを与える。\n前後のゴーストフレイムを[gold]発火[/gold]する。",
     "HEXAGHOST-FORKED_FLAME.title": "二又の火",
     "HEXAGHOST-GHOSTFLAME_BARRIER.title": "霊炎の障壁",
-    "HEXAGHOST-GHOSTFLAME_BARRIER.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nこのターン、攻撃を受けるたび、攻撃した敵に[gold]ソウルバーン[/gold]{GhostflameBarrierPower:diff()}を付与する。",
+    "HEXAGHOST-GHOSTFLAME_BARRIER.description": "{Block:diff()}[gold]ブロック[/gold]を得る。\nこのターン、攻撃を受けるたび、その敵に[gold]ソウルバーン[/gold]{GhostflameBarrierPower:diff()}を付与する。",
     "HEXAGHOST-GHOST_LASH.description": "{CalculatedDamage:diff()}[afterlife]ダメージを与える。[/afterlife]\n[gold]手札[/gold]にある他の[gold]エセリアル[/gold]1枚につき、ダメージが{ExtraDamage:diff()}増加する。",
     "HEXAGHOST-GHOST_LASH.title": "ゴーストラッシュ",
     "HEXAGHOST-GHOST_SHIELD.description": "{Block:diff()}[afterlife]ブロックを得る。[/afterlife]\n次のターン開始時に[gold]ブロック[/gold]を失わない。",
