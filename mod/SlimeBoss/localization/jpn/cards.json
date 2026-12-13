@@ -41,7 +41,7 @@
     "SLIMEBOSS-LEAD_BY_EXAMPLE.title": "お手本を見せる",
     "SLIMEBOSS-LEECHING_STRIKE.description": "{Damage:diff()}ダメージを2回与える。\n次のターン、{energyPrefix:energyIcons(1)}を得る。",
     "SLIMEBOSS-LEECHING_STRIKE.title": "リーチングストライク",
-    "SLIMEBOSS-LEECH_ENERGY.description": "{Damage:diff()}ダメージを与える。\nその敵に[gold]脱力[/gold]が{WeekNeeded}以上付与されている場合、{Energy:energyIcons()}を得て、カードを{Cards:diff()}枚引く。",
+    "SLIMEBOSS-LEECH_ENERGY.description": "{Damage:diff()}ダメージを与える。\nその敵に[gold]脱力[/gold]が{WeakNeeded}以上付与されている場合、{Energy:energyIcons()}を得て、カードを{Cards:diff()}枚引く。",
     "SLIMEBOSS-LEECH_ENERGY.title": "リーチエナジー",
     "SLIMEBOSS-FEEDING_FRENZY.description": "{Damage:diff()}ダメージを与える。\nその敵に[gold]脱力[/gold]が付与されている場合、それを1スタック取り除いて、HPを{Heal:diff()}回復し、このカードを[gold]廃棄[/gold]する。",
     "SLIMEBOSS-FEEDING_FRENZY.title": "貪り喰らう",
