@@ -7,7 +7,7 @@
     "HERMIT-SNAPSHOT.description": "{Damage:diff()}ダメージを与える。\n[gold]デッド-オン[/gold]：与えたダメージに等しい[gold]ブロック[/gold]を得る。",
     "HERMIT-DESPERADO.title": "デスペラード",
     "HERMIT-DESPERADO.description": "{Damage:diff()}ダメージを与える。\nこの戦闘中、このカードのダメージを2倍にする。\nこのカードのコストが{CostIncrease:diff()}増加する。",
-    "HERMIT-HEADSHOT.title": "頭部射撃",
+    "HERMIT-HEADSHOT.title": "脳髄晒し",
     "HERMIT-HEADSHOT.description": "{Damage:diff()}ダメージを与える。\n[gold]デッド-オン[/gold]：攻撃回数が1回増える。",
     "HERMIT-QUICKDRAW.title": "クイックドロー",
     "HERMIT-QUICKDRAW.description": "{Damage:diff()}ダメージを与える。\nカードを{Cards:diff()}枚引く。\n次のターン、引くカードが{DrawFewerCardsNextTurnPower:diff()}枚減る。",
