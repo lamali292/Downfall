@@ -1,6 +1,11 @@
 {
-  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-0r.char": "I am angry at the architect",
-  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-0r.next": "Continue",
-  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-1r.ancient": "You die",
-  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-attack": "Both"
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-0.char": "All those heroes are gone. We did it!",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-0.next": "Ooze",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.0-1.ancient": "Why are you here? Ooze back to Exordium!",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.1-0r.char": "The Heart told us… We have to keep moving.",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.1-0r.next": "Ooze",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.1-1r.ancient": "The Heart? How amusing.",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.2-0r.char": "We found much gold along the way. We need more.",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.2-0r.next": "Ooze",
+  "THE_ARCHITECT.talk.SLIMEBOSS-SLIME_BOSS.2-1r.ancient": "And much more you shall find. But not here!"
 }
