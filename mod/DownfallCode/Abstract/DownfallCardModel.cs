@@ -252,6 +252,8 @@ public abstract class DownfallCardModel<T>(
     : DownfallCardModel(cost, type, rarity, targetType, showInCardLibrary, autoAdd)
     where T : DownfallCharacterModel
 {
+    private static readonly System.Collections.Concurrent.ConcurrentDictionary<string, string> PortraitPaths = new();
+
     public override string CustomPortraitPath =>
-        $"{Id.Entry.RemovePrefix().ToLowerInvariant()}.tres".CardImageAtlasPath<T>();
+        PortraitPaths.GetOrAdd(Id.Entry, entry => $"{entry.RemovePrefix().ToLowerInvariant()}.tres".CardImageAtlasPath<T>());
 }
