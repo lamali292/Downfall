@@ -15,6 +15,7 @@ using Downfall.DownfallCode.Patches;
 using Downfall.DownfallCode.Multiplayer;
 using Downfall.DownfallCode.Utils;
 using Godot;
+using MegaCrit.Sts2.Core.Entities.Cards;
 using MegaCrit.Sts2.Core.Localization;
 using MegaCrit.Sts2.Core.Logging;
 using MegaCrit.Sts2.Core.Modding;
@@ -53,7 +54,9 @@ public static class DownfallMainFile
 
         CardTitleHooks.Register((card, title) =>
         {
-            if (!card.IsEcho) return title;
+            // Echo is only ever added to the card itself (ToEcho). Keywords would allocate a set and run every global keyword
+            // modifier on each Title read, so ask for the local keywords only.
+            if (!card.GetKeywordsWithSources(KeywordSources.Local).Contains(DownfallKeyword.Echo)) return title;
             var echoLoc = new LocString("card_keywords", "DOWNFALL-ECHO.card_title");
             echoLoc.Add("card", title);
             return echoLoc.GetFormattedText();
