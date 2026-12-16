@@ -15,6 +15,8 @@ public static class ChampSubscriber
 
     private static IEnumerable<AbstractModel> CollectModels2(CombatState combatState)
     {
-        return combatState.Players.Select(ChampModel.GetStanceModel).Where(stance => stance is not ChampNoStance);
+        foreach (var player in combatState.Players)
+            if (ChampModel.PeekStanceModel(player) is { } stance and not ChampNoStance)
+                yield return stance;
     }
 }

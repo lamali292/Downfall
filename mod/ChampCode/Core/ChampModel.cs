@@ -20,6 +20,10 @@ public class ChampModel() : CustomSingletonModel(HookType.Combat)
     private static readonly PlayerField<ChampStanceModel> ActiveStance =
         new(_ => null);
 
+    /// The player's current stance without creating one: null when they never had a Champ stance this combat.
+    /// For hook collection, which runs for every hook dispatch in every combat (also other characters').
+    public static ChampStanceModel? PeekStanceModel(Player player) => ActiveStance[player];
+
     public static ChampStanceModel GetStanceModel(Player player)
     {
         var stance = ActiveStance[player];

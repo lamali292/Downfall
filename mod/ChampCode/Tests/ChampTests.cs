@@ -1,4 +1,5 @@
-using MegaCrit.Sts2.Core.Models.Cards;
+using MegaCrit.Sts2.Core.Hooks;
+﻿using MegaCrit.Sts2.Core.Models.Cards;
 using MegaCrit.Sts2.Core.Models;
 using Champ.ChampCode.Cards.Basic;
 using Champ.ChampCode.Cards.Uncommon;
@@ -264,5 +265,30 @@ public class ChampTests
             Assert.IsTrue(relic is not SignatureFinisher, "Signature Finisher was rolled without an enchantable Finisher.");
         }
         return Task.CompletedTask;
+    }
+
+    // Regression guard: the stance hook collector only returns stances a player actually has (it must not create a
+    // NoStance model for every player of every character). A non-Champ player who gets a Champ stance (borrowed Champ
+    // card) must still have that stance receive combat hooks: Ultimate stance adds 1 max energy and 1 card draw.
+    [CardTest]
+    public async Task NonChampPlayerStanceStillReceivesHooks(TestContext ctx)
+    {
+        var combat = ctx.Combat;
+        var player = ctx.Player;
+        Assert.IsTrue(player.Character is not Champ.ChampCode.Core.Champ, "Test needs a non-Champ character.");
+        Assert.IsTrue(Champ.ChampCode.Core.ChampModel.PeekStanceModel(player) == null,
+            "Peeking must not create a stance model for a player who never had one.");
+
+        var energyBefore = Hook.ModifyMaxEnergy(combat, player, 3);
+        var drawBefore = Hook.ModifyHandDraw(combat, player, 5, out _);
+
+        await Champ.ChampCode.Core.ChampCmd.EnterUltimateStance(new BlockingPlayerChoiceContext(), player, null!);
+
+        Assert.IsTrue(Champ.ChampCode.Core.ChampModel.PeekStanceModel(player) is Champ.ChampCode.Stance.ChampUltimateStance,
+            "Entering Ultimate stance should store it for the non-Champ player.");
+        Assert.AreEqual(energyBefore + 1, Hook.ModifyMaxEnergy(combat, player, 3),
+            "Ultimate stance should still add max energy for a non-Champ player.");
+        Assert.AreEqual(drawBefore + 1, Hook.ModifyHandDraw(combat, player, 5, out _),
+            "Ultimate stance should still add a card draw for a non-Champ player.");
     }
 }
