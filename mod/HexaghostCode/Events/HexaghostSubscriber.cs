@@ -14,6 +14,8 @@ public static class HexaghostSubscriber
 
     private static IEnumerable<AbstractModel> CollectModels2(CombatState combatState)
     {
-        return combatState.Players.SelectMany(player => HexaghostModel.Wheel.Get(player) ?? []);
+        foreach (var player in combatState.Players)
+            foreach (var flame in HexaghostModel.Wheel.Get(player) ?? [])
+                yield return flame;
     }
 }
