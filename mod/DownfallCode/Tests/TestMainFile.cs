@@ -31,6 +31,7 @@ public static class TestMainFile
 
     public static void Initialize()
     {
+        if (ProfileRun.Armed) { ProfileRun.Start(); return; }
         if (System.Environment.GetEnvironmentVariable(EnvRunTests) != "1") return;
         ModPatcher.Create(ModId, Logger)
             .Add(typeof(BootTimingPatch))
