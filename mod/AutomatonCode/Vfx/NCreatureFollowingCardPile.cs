@@ -19,7 +19,27 @@ public abstract partial class NCreatureFollowingCardPile : NCustomCombatCardPile
     private Tween? _cardBumpTween;
     private NCreature? _creatureNode;
 
-    private bool _followActive = true;
+    private bool _followActiveBacking = true;
+
+    // _Process early-outs unless the pile is following and visible, but Godot still pays a native->managed call per
+    // frame for it. Turning processing off while it can't do anything removes that (hidden piles of other characters).
+    private bool _followActive
+    {
+        get => _followActiveBacking;
+        set
+        {
+            _followActiveBacking = value;
+            UpdateProcessing();
+        }
+    }
+
+    private void UpdateProcessing() => SetProcess(_followActiveBacking && Visible);
+
+    public override void _Notification(int what)
+    {
+        base._Notification(what);
+        if (what == NotificationVisibilityChanged) UpdateProcessing();
+    }
     protected virtual Vector2 BaseCardOffset => new(0, -250);
     protected virtual float IdleRightSpacing => 22f;
     protected virtual float HoverStepDeg => 12f;
@@ -55,6 +75,8 @@ public abstract partial class NCreatureFollowingCardPile : NCustomCombatCardPile
 
         RefreshCardVisual();
         StartBob();
+        // Godot enables processing in _Ready (before Initialize); switch it off again for piles that stay hidden.
+        UpdateProcessing();
     }
     
     public override void _ExitTree()
