@@ -115,7 +115,7 @@
     "SNECKO-SHIFT.title": "Заменить",
     "SNECKO-SLITHER_THROUGH.description": "Наносит {Damage:diff()} урона.\nПонижает стоимость [gold]Внеклассовых[/gold] карт в [gold]руке[/gold] на {Energy:energyIcons()} до конца хода.{InCombat:cond:|\n[gold]Дар[/gold]: Необычный.}",
     "SNECKO-SLITHER_THROUGH.title": "Скользящий удар",
-    "SNECKO-SNAKE_EYES.description": "{SnakeEyesPower:plural:Следующая [gold]Внеклассовая[/gold] карта разыгрывается|Следующие {SnakeEyesPower:diff()} [gold]Внеклассовые[/gold] карты разыгрываются|Следующие {SnakeEyesPower:diff()} [gold]Внеклассовых[/gold] карт разыгрываются} дважды.{InCombat:cond:|\n[gold]Дар[/gold]: Редкий Навык.}",
+    "SNECKO-SNAKE_EYES.description": "{SnakeEyesPower:plural:Следующая [gold]Внеклассовая[/gold] карта в этом ходу разыгрывается|Следующие {SnakeEyesPower:diff()} [gold]Внеклассовые[/gold] карты в этом ходу разыгрываются|Следующие {SnakeEyesPower:diff()} [gold]Внеклассовых[/gold] карт в этом ходу разыгрываются} дважды.{InCombat:cond:|\n[gold]Дар[/gold]: Редкий Навык.}",
     "SNECKO-SNAKE_EYES.title": "Мастер-глаз",
     "SNECKO-SNAKE_RAKE.description": "Наносит {Damage:diff()} урона.\nВы добираете {Cards:diff()} {Cards:plural(ru):карту|карты|карт} и [gold]Спутываете[/gold] {Cards:plural(ru):ее|их|их}.",
     "SNECKO-SNAKE_RAKE.title": "Змеиные царапки",
