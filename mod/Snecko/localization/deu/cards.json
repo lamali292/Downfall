@@ -143,7 +143,7 @@
     "SNECKO-TSUNAMI.title": "Tsunami",
     "SNECKO-TYPHOON_FANG.description": "Füge {Damage:diff()} Schaden zu.\n[gold]Überschuss[/gold]: Immer wenn du in diesem Zug [gold]Überschuss[/gold] aktivierst, spiele eine Kopie dieser Karte.",
     "SNECKO-TYPHOON_FANG.title": "Überbiss",
-    "SNECKO-UNENDING_SUPPLY.description": "Erhalte zu Beginn deines Zuges ein [gold]Echo[/gold] einer zufälligen [gold]Fremden[/gold] Karte auf deine [gold]Hand[/gold].",
+    "SNECKO-UNENDING_SUPPLY.description": "Erhalte zu Beginn deines Zuges eine zufällige [gold]Fremde[/gold] [purple]Echo[/purple]-Karte auf deine [gold]Hand[/gold].",
     "SNECKO-UNENDING_SUPPLY.title": "Exotischer Vorrat",
     "SNECKO-WHACK.description": "Füge {Damage:diff()} Schaden zu.\nFalls diese Karte nicht {Energy:diff()}{energyPrefix:energyIcons(1)} kostet, erhalte [gold]Block[/gold] in Höhe des zugefügten Schadens.",
     "SNECKO-WHACK.title": "Verprügeln",

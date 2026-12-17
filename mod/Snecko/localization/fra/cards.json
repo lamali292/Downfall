@@ -133,7 +133,7 @@
     "SNECKO-TSUNAMI.title": "Tsunami",
     "SNECKO-TYPHOON_FANG.description": "Infligez {Damage:diff()} dégâts.\n[gold]Excédent[/gold]: Ce tour, lorsque vous [gold]Excédez[/gold], jouez une copie de cette carte.",
     "SNECKO-TYPHOON_FANG.title": "Morsure Typhon",
-    "SNECKO-UNENDING_SUPPLY.description": "Au début de votre tour, ajoutez un [gold]Écho[/gold] d'une carte [gold]Hors-classe[/gold] aléatoire dans votre [gold]Main[/gold].",
+    "SNECKO-UNENDING_SUPPLY.description": "Au début de votre tour, ajoutez une carte [gold]Hors-classe[/gold] [purple]Écho[/purple] aléatoire dans votre [gold]Main[/gold].",
     "SNECKO-UNENDING_SUPPLY.title": "Source Inépuisable",
     "SNECKO-WHACK.description": "Infligez {Damage:diff()} dégâts.\nSi cette carte ne coûte pas {Energy:diff()} {energyPrefix:energyIcons(1)}, gagnez de [gold]l'Armure[/gold] égale aux dégâts infligés.",
     "SNECKO-WHACK.title": "Vlan !",

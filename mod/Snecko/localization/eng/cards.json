@@ -143,7 +143,7 @@
   "SNECKO-TSUNAMI.title": "Tsunami",
   "SNECKO-TYPHOON_FANG.description": "Deal {Damage:diff()} damage.\n[gold]Overflow[/gold]: This turn, whenever you [gold]Overflow[/gold], play a copy of this card.",
   "SNECKO-TYPHOON_FANG.title": "Typhoon Fang",
-  "SNECKO-UNENDING_SUPPLY.description": "At the start of your turn, add an [gold]Echo[/gold] of a random [gold]Offclass[/gold] card into your [gold]Hand[/gold].",
+  "SNECKO-UNENDING_SUPPLY.description": "At the start of your turn, add a random [purple]Echo[/purple] [gold]Offclass[/gold] card into your [gold]Hand[/gold].",
   "SNECKO-UNENDING_SUPPLY.title": "Unending Supply",
   "SNECKO-WHACK.description": "Deal {Damage:diff()} damage.\nIf this card doesn't cost {Energy:diff()}{energyPrefix:energyIcons(1)}, gain [gold]Block[/gold] equal to damage dealt.",
   "SNECKO-WHACK.title": "Whack!",

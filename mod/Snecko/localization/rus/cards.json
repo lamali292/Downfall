@@ -143,7 +143,7 @@
     "SNECKO-TSUNAMI.title": "Цунами",
     "SNECKO-TYPHOON_FANG.description": "Наносит {Damage:diff()} урона.\n[gold]Перебор[/gold]:\nВы разыгрываете копию этой карты при [gold]Переборе[/gold] в этом ходу.",
     "SNECKO-TYPHOON_FANG.title": "Клык тайфуна",
-    "SNECKO-UNENDING_SUPPLY.description": "Добавляет в [gold]руку[/gold] [gold]Эхо[/gold] случайной [gold]Внеклассовой[/gold] карты в начале хода.",
+    "SNECKO-UNENDING_SUPPLY.description": "Добавляет в [gold]руку[/gold] случайную [gold]Внеклассовую[/gold] [purple]Эхо[/purple]-карту в начале хода.",
     "SNECKO-UNENDING_SUPPLY.title": "Огромные запасы",
     "SNECKO-WHACK.description": "Наносит {Damage:diff()} урона.\nЕсли стоимость этой карты НЕ равна {Energy:diff()} {energyPrefix:energyIcons(1)}, дает [gold]защиту[/gold], равную незаблокированному урону по врагу.",
     "SNECKO-WHACK.title": "Бах!",

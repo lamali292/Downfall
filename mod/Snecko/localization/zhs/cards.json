@@ -133,7 +133,7 @@
     "SNECKO-TSUNAMI.title": "巨浪",
     "SNECKO-TYPHOON_FANG.description": "造成{Damage:diff()}点伤害。\n[gold]溢出[/gold]：本回合每当你触发[gold]溢出[/gold]效果时，打出一张此牌的复制。",
     "SNECKO-TYPHOON_FANG.title": "台风之牙",
-    "SNECKO-UNENDING_SUPPLY.description": "在你的回合开始时，获得一张随机[gold]异色[/gold]牌的[gold]回响[/gold]。",
+    "SNECKO-UNENDING_SUPPLY.description": "在你的回合开始时，获得一张随机[purple]回响[/purple][gold]异色[/gold]牌。",
     "SNECKO-UNENDING_SUPPLY.title": "无尽供给",
     "SNECKO-WHACK.description": "造成{Damage:diff()}点伤害。\n如果这张牌的耗能不为{Energy:diff()}{energyPrefix:energyIcons(1)}，获得等量于造成伤害的[gold]格挡[/gold]。",
     "SNECKO-WHACK.title": "砰！",

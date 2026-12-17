@@ -143,7 +143,7 @@
   "SNECKO-TSUNAMI.title": "تسونامي",
   "SNECKO-TYPHOON_FANG.description": "ألحق {Damage:diff()} ضررًا.\n[gold]فيض[/gold]: هذا الدور، كلما [gold]فاضت[/gold] يدك، العب نسخة من هذه البطاقة.",
   "SNECKO-TYPHOON_FANG.title": "ناب الإعصار",
-  "SNECKO-UNENDING_SUPPLY.description": "في بداية دورك، أضف [gold]صدى[/gold] بطاقة عشوائية [gold]خارج الصنف[/gold] إلى [gold]يدك[/gold].",
+  "SNECKO-UNENDING_SUPPLY.description": "في بداية دورك، أضف بطاقة [gold]خارج الصنف[/gold] [purple]صدى[/purple] عشوائية إلى [gold]يدك[/gold].",
   "SNECKO-UNENDING_SUPPLY.title": "إمداد لا ينتهي",
   "SNECKO-WHACK.description": "ألحق {Damage:diff()} ضررًا.\nإذا لم تكن تكلفة هذه البطاقة {Energy:diff()}{energyPrefix:energyIcons(1)}، اكسب [gold]درعًا[/gold] بمقدار الضرر الملحق.",
   "SNECKO-WHACK.title": "صفعة!",

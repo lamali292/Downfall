@@ -30,7 +30,7 @@
     "CHAMP-SIGNATURE_FINISHER.description": "取得時、[gold]フィニッシャー[/gold][blue]1[/blue]枚に[purple]奥義[/purple]を[gold]エンチャント[/gold]する。",
     "CHAMP-SIGNATURE_FINISHER.flavor": "さあ、俺のアルティメットムーブの出番だ！",
     "CHAMP-SPECTRES_HAND.title": "幽霊の手",
-    "CHAMP-SPECTRES_HAND.description": "[gold]スタンス[/gold]に入るたび、[gold]ストライク[/gold]または[gold]防御[/gold]の[gold]反響[/gold]を[blue]1[/blue]枚[gold]手札[/gold]に加える。\nこのターン、それはコストを支払わずにプレイできる。",
+    "CHAMP-SPECTRES_HAND.description": "[gold]スタンス[/gold]に入るたび、[purple]反響[/purple][gold]ストライク[/gold]または[purple]反響[/purple][gold]防御[/gold]を[blue]1[/blue]枚[gold]手札[/gold]に加える。\nこのターン、それはコストを支払わずにプレイできる。",
     "CHAMP-SPECTRES_HAND.flavor": "心に残る勝利もある。",
     "CHAMP-VICTORIOUS_CROWN.title": "皇帝の冠",
     "CHAMP-VICTORIOUS_CROWN.description": "戦闘開始時、ランダムな[gold]スタンス[/gold]に入る。その[gold]スタンス[/gold]の[gold]スキルボーナス[/gold]を[blue]1[/blue]回発動し、カードを[blue]1[/blue]枚引く。\n各ターン、初めて[gold]フィニッシャー[/gold]をプレイした時、カードを[blue]2[/blue]枚引いてランダムな[gold]スタンス[/gold]に入る。",
