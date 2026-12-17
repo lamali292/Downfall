@@ -229,6 +229,103 @@
           <color tag="blue" />
         </pinnedColors>
       </module>
+      <module baseDir="CollectorCode" localizationBase="../Collector/localization/eng" projectId="Collector">
+        <presets>
+          <preset id="card" markers="CollectorCardModel,Collectible,ActsFromThePastCard,Ruina2Card">
+            <files>
+              <file name="cards" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+          <preset id="power" markers="TemporaryPower,CollectorPowerModel">
+            <files>
+              <file name="powers" fields="title,description,smartDescription?,selectionScreenPrompt?,remoteDescription?" />
+            </files>
+          </preset>
+          <preset id="character" markers="DownfallCharacterModel">
+            <files>
+              <file name="characters" fields="title,titleObject,pronounSubject,pronounPossessive,pronounObject,possessiveAdjective,goldMonologue,eventDeathPrevention,description,cardsModifierTitle,cardsModifierDescription,banter.dead.endTurnPing,banter.alive.endTurnPing,aromaPrinciple" />
+            </files>
+          </preset>
+          <preset id="relic" markers="CollectorRelicModel">
+            <files>
+              <file name="relics" fields="title,description,flavor" />
+            </files>
+          </preset>
+          <preset id="enchantment" markers="DownfallEnchantmentModel">
+            <files>
+              <file name="enchantments" fields="title,description" />
+            </files>
+          </preset>
+          <preset id="potion" markers="CollectorPotionModel">
+            <files>
+              <file name="potions" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+        </presets>
+      </module>
+      <module baseDir="mod/CollectorCode" localizationBase="../Collector/localization/eng" projectId="Collector">
+        <presets>
+          <preset id="card" markers="CollectorCardModel,Collectible,ActsFromThePastCard,Ruina2Card">
+            <files>
+              <file name="cards" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+          <preset id="power" markers="TemporaryPower,CollectorPowerModel">
+            <files>
+              <file name="powers" fields="title,description,smartDescription?,selectionScreenPrompt?,remoteDescription?" />
+            </files>
+          </preset>
+          <preset id="character" markers="DownfallCharacterModel">
+            <files>
+              <file name="characters" fields="title,titleObject,pronounSubject,pronounPossessive,pronounObject,possessiveAdjective,goldMonologue,eventDeathPrevention,description,cardsModifierTitle,cardsModifierDescription,banter.dead.endTurnPing,banter.alive.endTurnPing,aromaPrinciple" />
+            </files>
+          </preset>
+          <preset id="relic" markers="CollectorRelicModel">
+            <files>
+              <file name="relics" fields="title,description,flavor" />
+            </files>
+          </preset>
+          <preset id="enchantment" markers="DownfallEnchantmentModel">
+            <files>
+              <file name="enchantments" fields="title,description" />
+            </files>
+          </preset>
+          <preset id="potion" markers="CollectorPotionModel">
+            <files>
+              <file name="potions" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+        </presets>
+      </module>
+      <module baseDir="mod/GremlinsCode" localizationBase="../Gremlins/localization/eng" projectId="Gremlins">
+        <presets>
+          <preset id="card" markers="GremlinsCardModel">
+            <files>
+              <file name="cards" fields="title,description,selectionScreenPrompt?" />
+            </files>
+          </preset>
+          <preset id="power" markers="TemporaryPower,GremlinsPowerModel">
+            <files>
+              <file name="powers" fields="title,description,smartDescription?,selectionScreenPrompt?" />
+            </files>
+          </preset>
+          <preset id="character" markers="DownfallCharacterModel">
+            <files>
+              <file name="characters" fields="title,titleObject,pronounSubject,pronounPossessive,pronounObject,possessiveAdjective,goldMonologue,eventDeathPrevention,description,cardsModifierTitle,cardsModifierDescription,banter.dead.endTurnPing,banter.alive.endTurnPing,aromaPrinciple" />
+            </files>
+          </preset>
+          <preset id="relic" markers="GremlinsRelicModel">
+            <files>
+              <file name="relics" fields="title,description,flavor" />
+            </files>
+          </preset>
+          <preset id="enchantment" markers="DownfallEnchantmentModel">
+            <files>
+              <file name="enchantments" fields="title,description" />
+            </files>
+          </preset>
+        </presets>
+      </module>
     </modules>
   </component>
 </project>
