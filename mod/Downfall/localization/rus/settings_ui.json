@@ -6,7 +6,6 @@
     "DOWNFALL-HIDE_SECTION.title": "Отключение персонажей",
     "DOWNFALL-CHARACTER_MISMATCH.title": "Несоответствие настроек Downfall",
     "DOWNFALL-CHARACTER_MISMATCH.combined": "{characters}\n\n{original}",
-    "DOWNFALL-CHARACTER_MISMATCH.body": "У хоста вашей сессии отключены другие персонажи из мода Downfall.\n\n{table}\n\nХотите использовать настройки хоста? Игра перезапустится и переподключится к лобби.",
     "DOWNFALL-CHARACTER_MISMATCH.table.character": "Персонаж",
     "DOWNFALL-CHARACTER_MISMATCH.table.host": "Хост",
     "DOWNFALL-CHARACTER_MISMATCH.table.you": "Вы",
