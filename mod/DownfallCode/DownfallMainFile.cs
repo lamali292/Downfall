@@ -52,16 +52,6 @@ public static class DownfallMainFile
         ModManager.OnMetricsUpload += DownfallMetrics.OnMetricsUpload;
         WorkshopPlaytime.Register();
 
-        CardTitleHooks.Register((card, title) =>
-        {
-            // Echo is only ever added to the card itself (ToEcho). Keywords would allocate a set and run every global keyword
-            // modifier on each Title read, so ask for the local keywords only.
-            if (!card.GetKeywordsWithSources(KeywordSources.Local).Contains(DownfallKeyword.Echo)) return title;
-            var echoLoc = new LocString("card_keywords", "DOWNFALL-ECHO.card_title");
-            echoLoc.Add("card", title);
-            return echoLoc.GetFormattedText();
-        });
-
         // mention downfall sts1 credits somewhere
         ModCredits.Register(ModId,
             new ModCredits.Section("TEAM", ModCredits.Layout.Roles),

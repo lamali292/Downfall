@@ -1,5 +1,5 @@
-﻿using Downfall.DownfallCode.CustomEnums;
-using MegaCrit.Sts2.Core.Entities.Cards;
+﻿using Downfall.DownfallCode.Enchantments;
+using MegaCrit.Sts2.Core.Commands;
 using MegaCrit.Sts2.Core.Models;
 
 namespace Downfall.DownfallCode.Extensions;
@@ -8,7 +8,7 @@ public static class CardModelExtensions
 {
     extension(CardModel card)
     {
-        public bool IsEcho => card.Keywords.Contains(DownfallKeyword.Echo);
+        public bool IsEcho => card.Enchantment is Echo;
 
         public CardModel CreateEcho()
         {
@@ -19,9 +19,10 @@ public static class CardModelExtensions
         {
             if (card.IsEcho)
                 throw new InvalidOperationException($"Card {card.Id} is already an Echo.");
-            card.AddKeyword(CardKeyword.Exhaust);
-            card.AddKeyword(CardKeyword.Ethereal);
-            card.AddKeyword(DownfallKeyword.Echo);
+            // Same rules as any enchantment: skipped when the card already has one (or can't be enchanted).
+            if (!ModelDb.Enchantment<Echo>().CanEnchant(card)) return card;
+
+            CardCmd.Enchant<Echo>(card, 1);
             return card;
         }
     }
