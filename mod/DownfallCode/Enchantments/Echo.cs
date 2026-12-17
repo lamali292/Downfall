@@ -8,7 +8,7 @@ namespace Downfall.DownfallCode.Enchantments;
 /// </summary>
 public class Echo : CustomEnchantmentModel
 {
-    protected override string CustomIconPath => $"res://{DownfallMainFile.ModId}/images/enchantments/todo.png";
+    protected override string CustomIconPath => $"res://{DownfallMainFile.ModId}/images/enchantments/echo.png";
 
     protected override void OnEnchant()
     {
