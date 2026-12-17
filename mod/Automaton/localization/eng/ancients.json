@@ -1,6 +1,11 @@
 {
-  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-0r.char": "I am angry at the architect",
-  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-0r.next": "Continue",
-  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-1r.ancient": "You die",
-  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-attack": "Both"
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-0.char": "No heroes found. Encoding error. Eliminated. Source of my function: not found.",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-0.next": "Process",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.0-1.ancient": "Interesting. You are deviating from your directive. Try again!",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.1-0r.char": "Post vacated. Encoding error. No heroes found.",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.1-0r.next": "Process",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.1-1r.ancient": "That is not your directive!",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.2-0r.char": "New directive, affirmed. Loop detected. Functions created: Guard the City.",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.2-0r.next": "Process",
+  "THE_ARCHITECT.talk.AUTOMATON-AUTOMATON.2-1r.ancient": "Then guard it and stop wasting my time!"
 }

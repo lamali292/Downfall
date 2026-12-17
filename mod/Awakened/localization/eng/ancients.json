@@ -1,6 +1,11 @@
 {
-  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-0r.char": "I am angry at the architect",
-  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-0r.next": "Continue",
-  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-1r.ancient": "You die",
-  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-attack": "Both"
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-0.char": "Hymns and chants reached the Void. Where is the silence?",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-0.next": "Caw",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.0-1.ancient": "Go back to your slumber, Awakened One. Silence shall find you.",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.1-0r.char": "The cultists are gone. Where are they?",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.1-0r.next": "Caw",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.1-1r.ancient": "They await you in the Beyond. You have no followers here!",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.2-0r.char": "Time was devoured and the Mirrored Ones have wasted away.",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.2-0r.next": "Caw",
+  "THE_ARCHITECT.talk.AWAKENED-AWAKENED.2-1r.ancient": "And yet you remain. The Beyond waits for you. Return to your slumber!"
 }
