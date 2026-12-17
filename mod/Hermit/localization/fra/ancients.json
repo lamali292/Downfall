@@ -1,10 +1,4 @@
 {
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-0r.char": "Tu as construit tout ça juste pour mourir dedans ?",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-0r.next": "Continuer",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-1r.ancient": "Tu confonds la ruine avec l'architecture, vagabond.",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-1r.next": "Répondre",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-2r.char": "Non. Je sais reconnaître une tombe quand j'en vois une.",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-attack": "...",
     "DARV.talk.HERMIT-HERMIT.0-0.ancient": "Eh bien, regardez qui la poussière nous a amené !\nChapeau enfoncé, arme à la hanche, le regard aussi sombre qu’une cave fermée à clé.",
     "DARV.talk.HERMIT-HERMIT.0-0.next": "Continuer",
     "DARV.talk.HERMIT-HERMIT.0-1.char": "Je ne fais que passer.",

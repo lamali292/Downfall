@@ -1,10 +1,4 @@
 {
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-0r.char": "Du hast das alles gebaut, nur um darin zu sterben?",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-0r.next": "Weiter",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-1r.ancient": "Du hältst Ruine für Architektur, Herumtreiber.",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-1r.next": "Antworten",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-2r.char": "Nein. Ein Grab erkenne ich, wenn ich eins sehe.",
-    "THE_ARCHITECT.talk.HERMIT-HERMIT.0-attack": "...",
     "DARV.talk.HERMIT-HERMIT.0-0.ancient": "Na sowas, schaut mal, was der Staub angeschleppt hat!\nHut tief im Gesicht, Eisen an der Hüfte, Augen wie ein verschlossener Keller.",
     "DARV.talk.HERMIT-HERMIT.0-0.next": "Weiter",
     "DARV.talk.HERMIT-HERMIT.0-1.char": "Ich komme nur vorbei.",
