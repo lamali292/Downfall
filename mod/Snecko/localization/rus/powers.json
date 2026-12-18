@@ -65,5 +65,9 @@
     "SNECKO-MULLIGAN_POWER.description": "Дает {energyPrefix:energyIcons(1)} в начале следующего хода за каждую разыгранную карту, чья стоимость превышает изначальную, в текущем.",
     "SNECKO-MULLIGAN_POWER.smartDescription": "Дает {Amount:energyIcons()} в начале следующего хода за каждую разыгранную карту, чья стоимость превышает изначальную, в текущем.",
     "SNECKO-PARALYTIC_VENOM_POWER.description": "Накладывает [gold]Отравление[/gold], когда ваши Атаки наносят незаблокированный урон по врагу.",
-    "SNECKO-PARALYTIC_VENOM_POWER.smartDescription": "Накладывает [blue]{Amount}[/blue] [gold]Отравления[/gold], когда ваши Атаки наносят незаблокированный урон по врагу."
+    "SNECKO-PARALYTIC_VENOM_POWER.smartDescription": "Накладывает [blue]{Amount}[/blue] [gold]Отравления[/gold], когда ваши Атаки наносят незаблокированный урон по врагу.",
+    "SNECKO-MUDDY_POWER.description": "В начале хода [gold]Спутывает[/gold] все карты в [gold]руке[/gold].",
+    "SNECKO-VENOMOLOGY_POWER.description": "Накладывает [gold]Отравление[/gold], когда ваши Атаки наносят незаблокированный урон по врагу в этом ходу.",
+    "SNECKO-VENOMOLOGY_POWER.smartDescription": "Накладывает [blue]{Amount}[/blue] [gold]Отравления[/gold], когда ваши Атаки наносят незаблокированный урон по врагу в этом ходу.",
+    "SNECKO-MUDDY_POWER.smartDescription": "{Amount:plural(ru):В начале следующего хода|В начале следующих [blue]{}[/blue] ходов|В начале следующих [blue]{}[/blue] ходов} [gold]Спутывает[/gold] все карты в [gold]руке[/gold]."
 }
