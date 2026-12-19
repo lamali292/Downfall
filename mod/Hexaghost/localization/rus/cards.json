@@ -25,7 +25,7 @@
     "HEXAGHOST-BURNING_TOUCH.title": "Жгучее касание",
     "HEXAGHOST-CATCH_UP.description": "[gold]Зажигает[/gold] предыдущий Огонек {IgniteCount:diff()} {IgniteCount:plural(ru):раз|раза|раз}.",
     "HEXAGHOST-CATCH_UP.title": "Наверстать упущенное",
-    "HEXAGHOST-CAUTERIZE.title": "Прижечь",
+    "HEXAGHOST-CAUTERIZE.title": "Разжигание",
     "HEXAGHOST-CAUTERIZE.description": "Наносит {Damage:diff()} урона X раз.\nНакладывает [gold]Ожог души[/gold], равный нанесенному урону.",
     "HEXAGHOST-CHARGED_BARRAGE.description": "Накладывает {SoulBurnPower:diff()} [gold]Ожога души[/gold].\nПовторяется за каждый [gold]Зажженый[/gold] Огонек.{InCombat:cond:\n(Накладывает {Ignited:diff()} [gold]Ожога души[/gold] {Ignited:plural(ru):раз|раза|раз})|}",
     "HEXAGHOST-CHARGED_BARRAGE.title": "Заряженный залп",
